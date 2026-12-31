@@ -2,7 +2,7 @@
 
 Release 9 went live on 31 December 2026 at 13:46 Central European Time with 204 zones, 2,539 lights, 84 places a visitor can jump to, and 10 deck levels.
 It holds repairs from two blind critics of release 8, who returned 80 findings outside and 69 inside. No blind critic has reviewed release 9.
-The project is paused. The first step when work goes on is a new review by blind critics.
+The next step is a new review by blind critics.
 The speed of release 9 was not measured. Release 8 missed the 100 millisecond worst-frame limit. The red floor test finds 262 red pixels in 35 of 1,728 pictures.
 
 Read [open-faults.md](open-faults.md) and [records/unconfirmed.md](records/unconfirmed.md), which lists 91 bullet points plus tables.

@@ -62,7 +62,7 @@ Release 9 went live at 13:46 with repairs from the findings of the two critics o
 
 It passed 52 of 52 stair walks and 40 of 40 walks at the ends of the ship, and 124 flights of stairs and 4 ladders were walked in the viewer. The red floor test counts 262 red pixels in 35 of 1,728 pictures, and the target is 0. Release 8 had 31,350 in 306 pictures, but that count included stairs, so the two numbers do not compare exactly.
 
-The speed of release 9 was not measured, and no blind critic reviewed it. A new review by blind critics is the first step when work goes on.
+The speed of release 9 was not measured, and no blind critic reviewed it. A new review by blind critics is the next step.
 
 ## What is open
 

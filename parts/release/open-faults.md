@@ -195,11 +195,11 @@ Every measurement comes from photographs of Olympic.
 - The middle rail of the A flight is up to 0.15 ft low in the middle.
 - The photograph shows tall dark panels on the A deck wall under the side flights. The model has a plain wall there.
 
-## B deck of the local ship, to look at after the pause. Not in the scope of release 9
+## B deck of the local ship, to look at later. Not in the scope of release 9
 
 - Turbine casing: the hull has it at X 585.8 to 599.9 (1911 plate), the plain B deck at X 590.4 to 602.4 (trace of the Beveridge plan). Look for two casing walls a few feet apart, and for galley and pantry walls that rest on the wrong line.
 
-## Boat Deck of the local ship, to look at after the pause. Not in the scope of release 9
+## Boat Deck of the local ship, to look at later. Not in the scope of release 9
 
 - Officers' house: on the 1911 plate the captain's sitting room, the navigating room and the chart room run to the casing, Y 10.2 and Y -9.6. The model stops them at Y 12.8 and -12.9 and leaves an open passage in front.
 - Lavatory, bath, oilskins and stewards: X 271.5 to 282 in the model, after a modern plan. The 1911 plate gives X 269.4 to 279.5, about 2 ft further forward.
