@@ -176,7 +176,7 @@ try {
   say(await shown(p, 'card'), 'Enter reads the part in the middle', await p.textContent('#card'))
   await k.press('v'); await k.press('t'); await p.waitForTimeout(700)
   say(await shown(p, 'tools'), 'T opens the research strip')
-  await p.selectOption('#tools select', { index: 1 }); await p.waitForTimeout(1200)
+  await p.selectOption('#tools select', { index: 1 }); await p.waitForSelector('canvas.grid', { timeout: 10000 }).catch(() => {})
   say(await p.evaluate(() => !!document.querySelector('canvas.grid') && window.app.state.manual), 'a straight view with grid opens')
   await k.press('Escape'); await p.evaluate(() => document.activeElement.blur()); await p.selectOption('#tools select', ''); await p.waitForTimeout(400)
   say(await p.evaluate(() => !document.querySelector('canvas.grid') && !window.app.state.manual), 'the straight view closes')

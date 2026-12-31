@@ -339,6 +339,8 @@ export class Daylight {
   private scene: T.Scene
   dome: T.Mesh
   exposure = 0
+  /** The eye has adapted, so a picture at rest can stay as it is. */
+  settled = false
   private lastShadow = new T.Vector3(1e9, 0, 0)
   renderer: T.WebGLRenderer
   constructor(scene: T.Scene, renderer: T.WebGLRenderer) {
@@ -485,11 +487,13 @@ export class Daylight {
   /** Set by the ship view: daylight beside a walkway, and the light at a point there. */
   walk?: { outlook(p: T.Vector3): number; reading(p: T.Vector3): { lamp: number; sky: number } | undefined }
   /** Eyes adapt between lamp light and the open deck in about a second. */
-  adapt(eye: T.Vector3, ahead: T.Vector3, world: World, volume: Volume | undefined, dt: number) {
+  adapt(eye: T.Vector3, ahead: T.Vector3, world: World, volume: Volume | undefined, dt: number, wait = false) {
+    if (wait && this.exposure) return
     let light = 0
     const beside = volume && this.walk ? this.walk.outlook(eye) : 0
     const at = volume ? (volume.at(eye)?.sky ?? 0) : 1
-    indoors.value = 1 - T.MathUtils.smoothstep(at, 0.45, 0.7)
+    const inside = 1 - T.MathUtils.smoothstep(at, 0.45, 0.7)
+    indoors.value = this.exposure ? T.MathUtils.lerp(indoors.value, inside, 1 - Math.exp(-dt * 5)) : inside
     // Meter where the visitor stands, just ahead, and further into the view.
     const far = ahead.clone().sub(eye).multiplyScalar(2.6)
     const reach = far.length()
@@ -515,9 +519,11 @@ export class Daylight {
     // Rooms are held darker than the open deck, by eye against W. H. Rau's 1911 photograph of Olympic's staircase.
     const key = T.MathUtils.lerp(1.9, 2.75, T.MathUtils.smoothstep(light, 90, 400))
     const goal = T.MathUtils.clamp(key / Math.max(light, 1), 0.002, 0.26)
+    // Eyes close faster than they open. A slow change towards the light left the open deck white for a second.
     this.exposure = this.exposure
-      ? this.exposure * Math.pow(goal / this.exposure, 1 - Math.exp(-dt * 2.6))
+      ? this.exposure * Math.pow(goal / this.exposure, 1 - Math.exp(-dt * (goal < this.exposure ? 6 : 2.6)))
       : goal
+    this.settled = Math.abs(Math.log(goal / this.exposure)) < 0.02
     this.renderer.toneMappingExposure = this.exposure
   }
 }

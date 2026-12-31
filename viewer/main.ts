@@ -9,19 +9,27 @@ import { Smooth } from './smooth.ts'
 import { Resolution } from './resolution.ts'
 import { Rides, stopsOf, type Link } from './ride.ts'
 import { Plan, type Place } from './plan.ts'
-import { rows, deckKey, deckName, type Datum } from './datum.ts'
+import { rows, deckName, type Datum } from './datum.ts'
+import { roomAt, tidy, placeLabel, unfinished } from './rooms.ts'
+import { WALK, HURRY, loadWalk, saveWalk, walkSpeed, steps } from './settings.ts'
+import { Progress, json } from './progress.ts'
 
 const $ = <E extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as E
 const query = new URLSearchParams(location.search)
 stills.on = query.has('shot')
-const json = async (url: string) => {
-  const r = await fetch(url)
-  return r.ok && r.headers.get('content-type')?.includes('json') ? r.json() : undefined
-}
 // The ship if it exists, else the staircase zone, else the test structure. ?data=name picks one.
 let data: any
+// Shares of the bar are by size: the list of zones has 5 MB and the first view about 100.
+const loading = new Progress($('loading-bar'), $('loading-words'))
+loading.start('Loading the ship')
+const failed = () => {
+  $('loading-words').textContent = 'The ship could not be loaded. Reload the page to try again.'
+  $('loading-bar').hidden = true
+}
+addEventListener('error', () => { if (!document.documentElement.dataset.ready) failed() })
+addEventListener('unhandledrejection', () => { if (!document.documentElement.dataset.ready) failed() })
 for (const name of query.has('data') ? [query.get('data')!] : ['ship-manifest', 'stair-manifest', 'manifest'])
-  if ((data = await json(name + '.json'))) break
+  if ((data = await json(name + '.json', (v) => loading.to(v * 0.08)))) break
 if (!data) throw Error('No manifest found')
 const mock = !!data.mock
 const datum: Datum | undefined = mock ? undefined : await json('sheet/datum.json')
@@ -54,7 +62,7 @@ const links = (data.links ?? []) as Link[]
 
 type Mode = 'cover' | 'ship' | 'plan'
 const state = {
-  mode: 'cover' as Mode, free: false, speed: 6, yaw: 0, pitch: 0, evidence: false,
+  mode: 'cover' as Mode, free: false, speed: 6, walk: loadWalk(), yaw: 0, pitch: 0, evidence: false,
   ready: false, manual: false, // manual: a tool draws the frames
   drive: undefined as T.Vector3 | undefined,
 }
@@ -63,21 +71,20 @@ const keys = new Set<string>(),
   stick = new T.Vector2()
 let eyeY = 0,
   safe = new T.Vector3()
-const quality = new Resolution(devicePixelRatio)
+const quality = new Resolution(devicePixelRatio, touch && Math.min(screen.width, screen.height) < 600)
 const rest = { since: 0, full: false, revision: -1, feet: new T.Vector3(), yaw: 0, pitch: 0 }
 /** The share of the screen's pixels that is drawn. */
 const ratio = () => renderer.getPixelRatio() * smooth.scale
-function setRatio(v: number) {
-  if (smooth.fixed) smooth.scale = v / renderer.getPixelRatio()
-  else renderer.setPixelRatio(v)
-}
+const setRatio = (v: number) => { smooth.scale = v / renderer.getPixelRatio() }
+/** The canvas is empty, because its size was set. It has to be drawn even while nobody walks. */
+let blank = false
 function wake() { rest.revision = -1 }
 
 function resize() {
   wake()
-  smooth.fixed = query.has('keep') && !state.manual
-  renderer.setPixelRatio(state.manual ? 1 : smooth.fixed ? quality.ceiling : quality.ratio)
-  smooth.scale = smooth.fixed ? quality.ratio / quality.ceiling : 1
+  blank = true
+  renderer.setPixelRatio(state.manual ? 1 : quality.ceiling)
+  smooth.scale = state.manual ? 1 : quality.ratio / quality.ceiling
   renderer.setSize(innerWidth, innerHeight, false)
   // A tool sets its own camera. A late resize used to undo that while the models for a still were loading.
   if (!state.manual) {
@@ -86,60 +93,50 @@ function resize() {
     cam.updateProjectionMatrix()
   }
   if (state.mode === 'plan') plan.draw()
-  if (state.mode === 'cover') cover()
 }
 
 // ---------- Opening sheet
-function cover() {
-  const art = $('profile').getBoundingClientRect(),
-    button = $('aboard'),
-    leader = $('leader')
-  // The line ends on the ship where the visit starts. The test structure has no place on her, so it points at the Boat Deck.
-  const feet = mock ? 330 : places[0][2] / 0.3048,
-    z = mock ? 92 : places[0][4] / 0.3048
-  const narrow = innerWidth < innerHeight || innerWidth <= 760
-  const x = narrow ? Math.min(innerWidth * 0.66, Math.max(innerWidth * 0.34, art.left + ((886 - feet) / 890) * art.width)) : art.left + ((886 - feet) / 890) * art.width
-  const y = art.top + ((246 - z - 3) / 250) * art.height
-  const top = narrow ? innerHeight * 0.265 : innerHeight * 0.13
-  button.style.top = top + 'px'
-  const w = button.offsetWidth
-  button.style.left = Math.max(22, x - w) + 'px'
-  const under = top + button.offsetHeight
-  leader.style.left = x - 1 + 'px'
-  leader.style.top = under + 'px'
-  leader.style.height = Math.max(0, y - under) + 'px'
-}
-const keyHelp = touch
-  ? 'Drag on the left to walk and on the right to look round.'
-  : '<b>W A S D</b> walk, <b>Shift</b> hurry, mouse to look. <b>E</b> uses a door or lift. <b>M</b> opens the plan, <b>F</b> flies, <b>V</b> shows the evidence.'
-$('keys').innerHTML = keyHelp
-$('notice').textContent =
-  data.notice ??
-  (mock
-    ? 'The ship is still being built. For now you walk through a small test structure that is not part of Titanic. The drawing dates from 1911 and shows the design she shared with her sister, Olympic.'
-    : `The ship is still being built. ${places.length === 1 ? 'One place' : places.length + ' places'} can be visited so far. The drawing dates from 1911 and shows the design she shared with her sister, Olympic.`)
+const keyList = [['W A S D', 'Walk'], ['Shift', 'Hurry'], ['Mouse', 'Look round'], ['E', 'Doors and lifts'], ['F', 'Fly'], ['M', 'Plan and settings']]
+  .map(([k, words]) => `<dt>${k}</dt><dd>${words}</dd>`).join('')
+if (!touch) $('keys').innerHTML = keyList
+$('notice').textContent = mock
+  ? 'This is a small test structure, not a part of Titanic.'
+  : 'Work in progress. The graphics are not finished and will become much more realistic. Most rooms are still bare, and a note tells you when you enter one.'
 
 // ---------- Where the visitor is
 function placeName(p = world.feet) {
   const z = zones.at(p.clone().setY(p.y + 0.9)) ?? zones.current
   if (!z) return { deck: '', name: '', id: '' }
   const c = coords(p)
-  // Plain rooms carry a list of what is inside. Passages have wide boxes, so the smallest box that holds the visitor names the room.
-  let tight = Infinity, room = ''
-  for (const { box: [a, b], name } of z.spaces ?? []) {
-    const size = (b[0] - a[0]) * (b[1] - a[1])
-    if (size < tight && c.every((v, k) => v > a[k] - 0.2 && v < b[k])) { tight = size; room = name }
-  }
+  const room = tidy(roomAt(z, c)?.name ?? '')
   if (room || z.name) return { deck: deckName(z.deck), name: room || z.name!, id: z.deck }
   const [x0, y0, z0] = z.bounds[0], [x1, y1, z1] = z.bounds[1]
   let best = Infinity, name = '', deck = z.deck
   for (const q of places) {
     if (q[2] < x0 - 1 || q[2] > x1 + 1 || q[3] < y0 - 1 || q[3] > y1 + 1 || q[4] < z0 - 1 || q[4] > z1) continue
     const d = Math.hypot(q[2] - c[0], q[3] - c[1], (q[4] - c[2]) * 4)
-    if (d < best) { best = d; name = q[1]; deck = q[0] }
+    if (d < best) { best = d; name = placeLabel(q[1]); deck = q[0] }
   }
   return { deck: deckName(deck), name, id: deck }
 }
+/** Tells a visitor who enters a plain room that it is unfinished. The note shrinks after a while and leaves with the visitor. */
+const NOTE = 9000
+let rough = false, roughSeen = false, roughSince = 0, noteAt = 0
+function warn(now: number) {
+  const eyes = world.feet.clone().setY(world.feet.y + eye), zone = zones.at(world.feet.clone().setY(world.feet.y + 0.9))
+  // A zone without its light grid is still loading, so wait for it.
+  const grid = zone && zones.active.get(zone.id)?.volume
+  const seen = !state.free && !!grid && unfinished(zone, coords(world.feet), grid.at(eyes)?.sky ?? 0, !!world.blocked(eyes, new T.Vector3(0, 1, 0), 60))
+  if (seen !== roughSeen) { roughSeen = seen; roughSince = now }
+  // A doorway must not make the note come and go.
+  if (rough !== seen && now - roughSince >= (seen ? 300 : 1200)) {
+    rough = seen
+    noteAt = now
+    chrome()
+  }
+  $('unfinished').classList.toggle('small', now - noteAt > NOTE)
+}
+$('unfinished').innerHTML = '<b>Unfinished area</b><span>These rooms have only walls, floors, doors and lamps. Furniture and details are still missing.</span>'
 let shown = '', candidate = '', since = 0, fade = 0
 function announce(now: number, force = false) {
   const { deck, name } = placeName(),
@@ -171,13 +168,13 @@ function outlook(p: T.Vector3) {
   }
   return yaw
 }
-async function visit(i: number) {
+async function visit(i: number, heard?: (share: number) => void) {
   state.ready = false
   rides.legs = []
   const p = places[i]
   world.teleport(ship([p[2], p[3], p[4]]))
   setFree(false)
-  await zones.settle(world.feet)
+  await zones.settle(world.feet, undefined, undefined, heard)
   world.teleport(world.feet)
   rides.settle()
   // heading: 0 looks aft, 90 to starboard
@@ -189,20 +186,35 @@ async function visit(i: number) {
   daylight.exposure = 0
   zones.changed = true
   shown = ''
+  // Say it again at every arrival, even from one plain room to another.
+  rough = roughSeen = false
   state.ready = true
+}
+/** Goes to a place of the plan. The last picture stays until the new one is ready. */
+async function travel(i: number) {
+  setMode('ship')
+  lock()
+  const box = $('travel'), bar = new Progress($('travel-bar'), $('travel-words'))
+  bar.start('Going to ' + placeLabel(places[i][1]))
+  // A place that is there at once needs no bar.
+  const late = setTimeout(() => (box.hidden = false), 250)
+  chrome()
+  try { await visit(i, (v) => bar.to(v)) } finally {
+    clearTimeout(late)
+    box.hidden = true
+    chrome()
+  }
 }
 
 // ---------- Modes
-const plan = new Plan(data.zones, places, mock, levels, async (i) => {
-  setMode('ship')
-  lock()
-  await visit(i)
-})
+const plan = new Plan(data.zones, places, mock, levels, (i) => void travel(i))
 function setMode(mode: Mode) {
   wake()
   state.mode = mode
   keys.clear()
   stick.set(0, 0)
+  fingers.clear()
+  showStick()
   $('plan').hidden = mode !== 'plan'
   $('cover').classList.toggle('gone', mode !== 'cover')
   $('cover').inert = mode !== 'cover'
@@ -210,12 +222,12 @@ function setMode(mode: Mode) {
   if (mode === 'plan') {
     document.exitPointerLock?.()
     const at = placeName()
-    $('here').textContent = !at.name ? `You are on ${at.deck}` : `You are here: ${at.name}${at.name.toLowerCase().includes(at.deck.toLowerCase()) ? '' : ', ' + at.deck}`
-    $('do-fly').textContent = state.free ? 'Walk again' : 'Fly freely round the ship'
-    $('do-evidence').textContent = state.evidence ? 'Hide the evidence' : 'Show how each part is known'
+    $('here').textContent = !at.name ? at.deck : `${at.name}${at.name.toLowerCase().includes(at.deck.toLowerCase()) ? '' : ', ' + at.deck}`
+    $('do-fly').textContent = state.free ? 'Walk again' : 'Fly round the ship'
+    $('do-evidence').textContent = state.evidence ? 'Hide the evidence' : 'Show the evidence for each part'
     const [x, y, z] = coords(world.feet)
     plan.open({ x, y, z, heading: ((state.yaw + Math.PI / 2) * 180) / Math.PI }, at.id || places[0][0])
-    ;($('decks').querySelector('[aria-pressed=true]') as HTMLElement | null)?.focus()
+    $('plan').focus()
   } else if (mode === 'ship') canvas.focus()
   chrome()
 }
@@ -239,17 +251,21 @@ function chrome() {
   const ship = state.mode === 'ship'
   $('evidence').hidden = !(ship && state.evidence)
   ;($('legend').lastElementChild as HTMLElement).hidden = !unrecorded.any
-  $('rough').hidden = !(data.zones as Zone[]).some((z) => z.detail === 'plain')
+  $('where').hidden = !ship || state.evidence || state.manual
+  $('unfinished').hidden = !rough || state.free
   $('aim').hidden = !(ship && state.evidence && locked())
   $('flying').hidden = !(ship && state.free)
-  $('flying').textContent = `Free camera, ${state.speed < 10 ? state.speed.toFixed(1) : Math.round(state.speed)} metres a second`
-  $('corner').hidden = !(ship && touch)
-  $('pause').hidden = !ship || touch || locked() || state.evidence || state.manual || hinted
+  $('flying').innerHTML = touch ? 'Stop flying' : `Flying at ${state.speed < 10 ? state.speed.toFixed(1) : Math.round(state.speed)} m/s. Wheel changes it, <b>F</b> lands.`
+  $('corner').hidden = !ship || state.manual
+  $('stick').hidden = !(ship && touch) || state.manual
+  $('pause').hidden = !ship || !state.ready || locked() || state.evidence || state.manual || hinted
   if (!ship) $('prompt').hidden = true
 }
 let hinted = false // the first look by dragging removes the notice for good
-$('pause').innerHTML = `<strong>Click to look round</strong><span class="keys">${keyHelp} <b>Esc</b> frees the mouse.</span>`
-$('pause').style.pointerEvents = 'none'
+$('pause').innerHTML = touch
+  ? '<strong>Left thumb walks</strong><strong>Right thumb looks round</strong>'
+  : `<strong>Click to look round</strong><dl class="keys">${keyList}<dt>Esc</dt><dd>Frees the mouse</dd></dl>`
+$('corner').innerHTML = touch ? 'Menu' : '<b>M</b>Menu'
 $('evidence-help').textContent = touch ? 'Touch any part to read its source.' : 'Click any part to read its source.'
 $('legend').innerHTML = Object.entries(certainty)
   .concat([['', { colour: '#9a9a9a', words: 'Not recorded yet' }]])
@@ -277,7 +293,7 @@ async function openTools() {
   tools.toggle()
 }
 function act(code: string) {
-  if (state.mode === 'cover' || state.manual) return
+  if (state.mode === 'cover' || state.manual || !state.ready) return
   if (code === 'KeyM') { setMode(state.mode === 'plan' ? 'ship' : 'plan'); if (state.mode === 'ship') lock() }
   else if (code === 'KeyF' || code === 'KeyV') {
     if (state.mode === 'plan') { setMode('ship'); lock() }
@@ -299,7 +315,26 @@ function pace(f: number) {
   chrome()
 }
 $('aboard').onclick = () => { setMode('ship'); lock(); shown = '' }
-$('corner').onclick = () => setMode('plan')
+$('corner').onclick = () => act('KeyM')
+$('flying').onclick = () => act('KeyF')
+// ---------- Settings
+const walk = $<HTMLInputElement>('walk')
+Object.assign(walk, { min: WALK.min, max: WALK.max, step: WALK.step })
+function setWalk(v: number) {
+  state.walk = walkSpeed(v)
+  walk.value = String(state.walk)
+  $('walk-now').textContent = `${state.walk.toFixed(1)} m/s`
+}
+setWalk(state.walk)
+walk.oninput = () => { setWalk(walk.valueAsNumber); saveWalk(state.walk) }
+$('walk-help').textContent = touch ? 'A real stroll is 1.5.' : 'A real stroll is 1.5. Shift doubles the speed.'
+function showTab(name: string) {
+  $('plan').dataset.tab = name
+  document.querySelectorAll<HTMLElement>('[data-tab]').forEach((b) => { if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', String(b.dataset.tab === name)) })
+  if (name === 'places' && state.mode === 'plan') plan.draw()
+}
+document.querySelectorAll<HTMLElement>('button[data-tab]').forEach((b) => (b.onclick = () => showTab(b.dataset.tab!)))
+showTab('places')
 $('evidence-close').onclick = () => { setEvidence(false); lock() }
 $('prompt').onclick = () => use?.run()
 document.querySelectorAll<HTMLElement>('[data-do]').forEach((b) => (b.onclick = () => act(b.dataset.do!)))
@@ -318,11 +353,21 @@ const turn = (x: number, y: number, k: number) => {
   state.yaw -= x * k
   state.pitch = T.MathUtils.clamp(state.pitch - y * k, -1.5, 1.5)
 }
+/** The ring follows the thumb and goes back to its corner. */
+function showStick(at?: { x: number; y: number }) {
+  const ring = $('stick')
+  ring.style.left = at ? at.x + 'px' : ''
+  ring.style.bottom = at ? innerHeight - at.y + 'px' : ''
+  ;(ring.firstElementChild as HTMLElement).style.translate = `${stick.x * 46}px ${stick.y * 46}px`
+}
 const fingers = new Map<number, { walk: boolean; x: number; y: number; moved: number }>()
 canvas.addEventListener('pointerdown', (e) => {
   if (state.mode !== 'ship') return
   if (!locked()) canvas.setPointerCapture(e.pointerId)
-  fingers.set(e.pointerId, { walk: e.pointerType === 'touch' && e.clientX < innerWidth * 0.42, x: e.clientX, y: e.clientY, moved: 0 })
+  const thumb = e.pointerType === 'touch' && e.clientX < innerWidth * 0.45 && e.clientY > innerHeight * 0.4 && ![...fingers.values()].some((f) => f.walk)
+  fingers.set(e.pointerId, { walk: thumb, x: e.clientX, y: e.clientY, moved: 0 })
+  if (thumb) showStick({ x: e.clientX, y: e.clientY })
+  if (touch && !hinted) { hinted = true; chrome() }
   dragging = false
 })
 canvas.addEventListener('pointermove', (e) => {
@@ -333,6 +378,7 @@ canvas.addEventListener('pointermove', (e) => {
   if (f.walk) {
     stick.set(e.clientX - f.x, e.clientY - f.y).divideScalar(55).clampLength(0, 1)
     f.moved += 1
+    showStick(f)
     return
   }
   const dx = e.clientX - f.x, dy = e.clientY - f.y
@@ -347,7 +393,7 @@ const lift = (e: PointerEvent) => {
   const f = fingers.get(e.pointerId)
   if (!f) return
   fingers.delete(e.pointerId)
-  if (f.walk) stick.set(0, 0)
+  if (f.walk) { stick.set(0, 0); showStick() }
   if (f.moved > 5 || state.mode !== 'ship' || e.type === 'pointercancel') return
   if (state.evidence) {
     if (locked()) inspect(0, 0)
@@ -471,7 +517,7 @@ function move(dt: number) {
   else want.applyAxisAngle(new T.Vector3(0, 1, 0), state.yaw)
   if (state.free) want.y += held('Space') - held('KeyQ')
   if (state.drive) want.copy(state.drive).sub(world.feet).setY(0).clampLength(0, 1)
-  want.multiplyScalar((state.free ? state.speed : 1.4) * (held('ShiftLeft', 'ShiftRight') ? 2.1 : 1))
+  want.multiplyScalar((state.free ? state.speed : state.walk) * (held('ShiftLeft', 'ShiftRight') ? HURRY : 1))
   velocity.lerp(want, 1 - Math.exp(-dt * (state.free ? 7 : 11)))
   if (velocity.lengthSq() < 1e-5) velocity.set(0, 0, 0)
   const d = velocity.clone().multiplyScalar(dt)
@@ -503,8 +549,10 @@ function lens() {
   pixel.value = 1 / (cam.projectionMatrix.elements[5] * renderer.domElement.height * smooth.scale)
 }
 function light(dt: number) {
+  // A room whose light has not arrived must not be measured as the open air.
+  const loading = !zones.volume(cam.position) && !!zones.at(cam.position)
   cam.getWorldDirection(ahead).multiplyScalar(2.5).add(cam.position)
-  daylight.adapt(cam.position, ahead, world, zones.volume(cam.position), dt)
+  daylight.adapt(cam.position, ahead, world, zones.volume(cam.position), dt, loading)
   zones.shadowChanges(cam, daylight.sun.shadow.getFrustum())
   // Coalesce changes to visible outer zones. Interior arrivals never dirty the whole map.
   if (zones.arrived && last - drawn > 1000) { zones.arrived = false; drawn = last; daylight.redraw() }
@@ -520,9 +568,13 @@ function frame(now: number) {
   last = now
   const dt = Math.min(0.07, ms / 1000)
   zones.tick(dt, still.matches)
-  if (state.manual || !state.ready || state.mode !== 'ship') { wake(); return }
+  if (state.manual || !state.ready || state.mode !== 'ship') {
+    wake()
+    if (blank && !state.manual && state.ready) paint(0)
+    return
+  }
   stats.frames?.push(ms)
-  const n = Math.ceil(dt * 90)
+  const n = steps(dt, state.free ? 0 : state.walk * (held('ShiftLeft', 'ShiftRight') ? HURRY : 1))
   for (let i = 0; i < n; i++) move(dt / n)
   // Steps are climbed one by one by the feet. The eyes follow a little softer, as they do in a body.
   eyeY = Math.abs(world.feet.y - eyeY) > 0.6 ? world.feet.y : eyeY + (world.feet.y - eyeY) * (1 - Math.exp(-dt * 13))
@@ -544,14 +596,28 @@ function frame(now: number) {
     rest.full = false
   } else if (rest.full && !zones.busy && !zones.arrived) {
     // Nothing to draw, but the room's name still has to catch up with a visitor who has stopped.
-    if ((tick += dt) > 0.15) { tick = 0; announce(now) }
+    if ((tick += dt) > 0.15) { tick = 0; announce(now); warn(now) }
     return
   }
-  else if (!zones.busy && !zones.arrived && now - rest.since >= 1000/3) {
+  else if (!zones.busy && !zones.arrived && now - rest.since >= 1000/3 && (daylight.settled || now - rest.since > 2000)) {
     rest.full = true
     if (ratio() !== quality.ceiling) setRatio(quality.ceiling)
-    daylight.exposure = 0
   }
+  paint(dt)
+  stats.ms = ms
+  if ((tick += dt) > 0.15) {
+    tick = 0
+    zones.update(world.feet)
+    rides.settle()
+    announce(now)
+    warn(now)
+    reach()
+  }
+  // A slow machine gets fewer pixels before it gets fewer frames.
+  if (!stats.frames && !rest.full && quality.sample(ms)) setRatio(quality.ratio)
+}
+function paint(dt: number) {
+  blank = false
   place()
   zones.show(cam.position)
   light(dt)
@@ -561,19 +627,9 @@ function frame(now: number) {
   smooth.render(scene, cam, !rest.full && !stats.frames && !stills.on)
   if (nearShadow && !daylight.sun.shadow.needsUpdate)
     zones.shadowDrawn(wholeShadow && !daylight.whole.shadow.needsUpdate)
-  stats.ms = ms
   // What the visitor sees, without the shadow map.
   stats.calls = renderer.info.render.calls - zones.shadow.calls
   stats.triangles = renderer.info.render.triangles - zones.shadow.triangles
-  if ((tick += dt) > 0.15) {
-    tick = 0
-    zones.update(world.feet)
-    rides.settle()
-    announce(now)
-    reach()
-  }
-  // A slow machine gets fewer pixels before it gets fewer frames.
-  if (!stats.frames && !rest.full && quality.sample(ms)) setRatio(quality.ratio)
 }
 /** Moves the ship to another hour of the voyage. */
 function setMoment(id: string) {
@@ -595,19 +651,15 @@ const api = { T, smooth, lens, setMoment, moments, data, datum, levels, scene, c
 export type Api = typeof api
 Object.assign(window, { app: api })
 
-addEventListener('error', () => { if (!state.ready) $('aboard').textContent = 'The ship could not be loaded' })
 resize()
 await document.fonts.ready
-cover()
-$('profile').addEventListener('load', cover)
 requestAnimationFrame(frame)
-await visit(0)
+await visit(0, (v) => loading.to(0.08 + v * 0.92))
 if (query.has('shot')) (await import('./shot.ts')).shot(api)
 else {
-  const go = $<HTMLButtonElement>('aboard')
-  go.disabled = false
-  go.textContent = 'Go aboard'
-  cover()
+  loading.to(1)
+  $('loading').hidden = true
+  $('aboard').hidden = false
   if (query.get('tools') === '1') void openTools()
 }
 document.documentElement.dataset.ready = '1'

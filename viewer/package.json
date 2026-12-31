@@ -6,7 +6,7 @@
     "build": "tsc && vite build --outDir next --emptyOutDir",
     "mock": "node mock.mjs && node --experimental-strip-types sky.mjs public/manifest.json",
     "test": "node --experimental-strip-types route.ts",
-    "units": "node --experimental-strip-types --test swing.test.mjs detail.test.mjs solids.test.mjs ride.test.mjs serve.test.mjs compose.test.mjs join.test.mjs rays.test.mjs performance.test.mjs",
+    "units": "node --experimental-strip-types --test swing.test.mjs detail.test.mjs solids.test.mjs ride.test.mjs serve.test.mjs compose.test.mjs join.test.mjs rays.test.mjs performance.test.mjs rooms.test.mjs",
     "bench": "node bench.mjs"
   },
   "dependencies": {

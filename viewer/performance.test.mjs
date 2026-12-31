@@ -6,30 +6,34 @@ import { assess } from './rates.mjs'
 import { Zones } from './zones.ts'
 import { Scene, Frustum, PerspectiveCamera, Vector3 } from 'three'
 
-test('Resolution ignores one missed frame, falls quickly and recovers only after sustained headroom', () => {
+test('Resolution ignores one missed frame, falls when that helps and recovers after sustained headroom', () => {
   const q = new Resolution(1)
-  for(const ms of [250,...Array(11).fill(16.7)]) q.sample(ms)
-  assert.equal(q.ratio,1)
-  for(let i=0;i<12;i++) q.sample(80)
-  assert.ok(q.ratio<=.7)
+  for (const ms of [250, ...Array(11).fill(16.7)]) q.sample(ms)
+  assert.equal(q.ratio, 1)
+  for (let i = 0; i < 12; i++) q.sample(50)
   const low = q.ratio
-  for(let i=0;i<120;i++) q.sample(16.7)
-  assert.equal(q.ratio,low)
-  for(let i=0;i<25;i++) q.sample(16.7)
-  assert.ok(q.ratio>low && q.ratio<=low*1.08)
-  for(let i=0;i<1000;i++) q.sample(80)
-  assert.equal(q.ratio,q.floor)
+  assert.ok(low < 0.8 && low >= q.floor)
+  for (let i = 0; i < 84; i++) q.sample(16.7)
+  assert.equal(q.ratio, low)
+  for (let i = 0; i < 400; i++) q.sample(16.7)
+  assert.equal(q.ratio, 1)
 })
-test('Automatic resolution reserves sub-540p for sustained overload, then recovers 720p', () => {
+test('Resolution gives the pixels back when a cut does not make frames faster', () => {
   const q = new Resolution(1)
-  for(let i=0;i<120;i++) q.sample(39)
-  assert.equal(q.ratio,.5)
-  for(let i=0;i<12;i++) q.sample(52)
-  assert.equal(q.ratio,.5)
-  for(let i=0;i<12;i++) q.sample(52)
-  assert.ok(q.ratio<.5)
-  for(let i=0;i<228;i++) q.sample(17)
-  assert.equal(q.ratio,2/3)
+  for (let i = 0; i < 12; i++) q.sample(40)
+  assert.ok(q.ratio < 1)
+  for (let i = 0; i < 12; i++) q.sample(39)
+  assert.equal(q.ratio, 1)
+  for (let i = 0; i < 240; i++) q.sample(39)
+  assert.equal(q.ratio, 1)
+})
+test('Resolution never leaves its limits, and a phone keeps at least one pixel for each point', () => {
+  for (const q of [new Resolution(1), new Resolution(3, true)]) {
+    for (let i = 0, ms = 200; i < 2000; i++, ms = Math.max(35, ms * 0.99)) q.sample(ms)
+    assert.ok(q.ratio >= q.floor && q.ratio <= q.ceiling)
+  }
+  assert.equal(new Resolution(3, true).ceiling, 2)
+  assert.equal(new Resolution(3, true).floor, 1)
 })
 const frame=(ms,limited=false)=>({ms,width:1280,height:720,mhz:limited?100:500,throttle:limited?['pl1','status']:[],calls:400,triangles:100000})
 test('Release uses separate power states, including the worst clear frame', () => {
@@ -150,14 +154,18 @@ test('A turn after drawing both maps needs no new shadows for previously hidden 
  assert.equal(zones.arrived,false)
 })
 
-test('The first moving frame starts at 720p on a laptop and keeps the full idle ceiling', () => {
+test('A laptop and a phone start sharp, and a large screen starts with the pixels of 1080p', () => {
   const laptop = new Resolution(1)
   laptop.start(1920,1080)
-  assert.equal(laptop.ratio,2/3)
+  assert.equal(laptop.ratio,1)
   assert.equal(laptop.ceiling,1)
-  const phone = new Resolution(2)
+  const phone = new Resolution(3,true)
   phone.start(390,844)
-  assert.equal(phone.ratio,1.5)
+  assert.equal(phone.ratio,2)
+  const large = new Resolution(1)
+  large.start(3840,2160)
+  assert.equal(large.ratio,.6)
+  assert.equal(large.ceiling,1)
 })
 
 test('Empty plain cells over an open deck use the hull light without brightening enclosed rooms', () => {

@@ -2,6 +2,8 @@
 
 This project is work in progress. You can walk through a 3D model of RMS Titanic as she was in April 1912 at real size in a browser at an eye height of 1.65 metres, ride three lifts, climb 124 flights of stairs and 4 ladders, or fly around the ship.
 
+**The graphics are not finished.** Light, materials and reflections are still simple, so rooms can look like plastic models. Future versions will look much more realistic.
+
 The ship is 882 feet 9 inches long across 10 deck levels. The aim is every room on every deck, crew and machinery spaces included. AI agents built the model, code, and records under human direction, and separate agents checked renders as blind critics.
 
 ![Port quarter view of the Titanic model at sea](docs/images/hero-whole-ship.jpg)

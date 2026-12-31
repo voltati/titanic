@@ -2,6 +2,8 @@
 // Use the real controller, collision mesh and doors, even in a dry run.
 export async function walkPath(points) {
   const {world,zones,state,T}=window.app
+  // The checks keep a stroll of 1.4 m/s, whatever a visitor's own setting is.
+  state.walk=1.4
   const at = ([x,y,z]) => new T.Vector3(x,z,-y)
   const missed=[]
   let stuck=0

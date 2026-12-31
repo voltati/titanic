@@ -12,51 +12,72 @@
   <body>
     <canvas id="ship" inert tabindex="0" aria-label="View from where you stand on the ship"></canvas>
     <div id="aim" hidden></div>
-    <p id="place" class="tag" role="status"></p>
+    <div id="where">
+      <p id="place" class="tag" role="status"></p>
+      <p id="unfinished" class="tag" role="status" hidden></p>
+    </div>
+    <button id="corner" class="tag" hidden></button>
     <button id="prompt" class="tag" hidden></button>
     <nav id="decklist" class="tag" aria-label="Decks the lift goes to" hidden></nav>
-    <p id="pause" class="tag" hidden></p>
-    <p id="flying" class="tag" hidden></p>
-    <button id="corner" class="tag" hidden>Plan</button>
+    <div id="pause" class="tag" hidden></div>
+    <button id="flying" class="tag" hidden></button>
+    <div id="stick" hidden><i></i></div>
+    <div id="travel" class="tag" hidden>
+      <p id="travel-words"></p>
+      <div id="travel-bar" class="bar" role="progressbar" aria-label="Loading the place" aria-valuemin="0" aria-valuemax="100"></div>
+    </div>
     <section id="evidence" aria-label="How certain is it?" hidden>
       <h2>How do we know?</h2>
       <ul id="legend"></ul>
-      <p id="rough" hidden>Paler parts belong to rooms that are not detailed yet.</p>
       <p id="evidence-help"></p>
-      <button id="evidence-close">Leave this view</button>
+      <button id="evidence-close" class="link">Leave this view</button>
     </section>
     <aside id="card" aria-live="polite" hidden></aside>
 
     <main id="cover">
       <h1>Titanic</h1>
       <p class="dates">as she was from the 10th to the 15th of April, 1912</p>
+      <div id="gate">
+        <button id="aboard" class="solid" hidden>Go aboard</button>
+        <div id="loading">
+          <p id="loading-words">Loading the ship</p>
+          <div id="loading-bar" class="bar" role="progressbar" aria-label="Loading the ship" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+        </div>
+      </div>
       <img id="profile" src="/sheet/profile.png" alt="Side view of the ship, drawn in 1911, bow to the right" />
-      <button id="aboard" disabled>One moment</button>
-      <i id="leader"></i>
       <div class="foot">
         <p id="notice"></p>
-        <p class="keys" id="keys"></p>
+        <dl class="keys" id="keys"></dl>
       </div>
     </main>
 
-    <section id="plan" role="dialog" aria-label="Plan of the ship" hidden>
+    <section id="plan" role="dialog" aria-label="Plan and settings" tabindex="-1" hidden>
       <header>
         <h2>Plan of the ship</h2>
         <p id="here"></p>
+        <button data-do="KeyM" class="solid">Back to the ship</button>
       </header>
-      <svg id="side" role="img" aria-label="Side view. The red mark is your position."></svg>
-      <nav id="decks" aria-label="Decks"></nav>
-      <svg id="deck" role="group" aria-label="Deck plan"></svg>
-      <div class="below">
-        <ol id="index"></ol>
+      <div id="tabs" role="group" aria-label="Part of the menu">
+        <button data-tab="places" aria-pressed="true">Places</button>
+        <button data-tab="settings" aria-pressed="false">Settings</button>
+      </div>
+      <div id="places">
+        <svg id="side" role="img" aria-label="Side view. The red mark is your position."></svg>
+        <nav id="decks" aria-label="Decks"></nav>
+        <div id="sheet"><svg id="deck" role="group" aria-label="Deck plan"></svg></div>
+        <div id="index"></div>
         <p id="source"></p>
       </div>
-      <div id="moments" role="group" aria-label="Where the ship is"></div>
-      <footer>
-        <button data-do="KeyM">Back to the ship</button>
-        <button data-do="KeyF" id="do-fly"></button>
-        <button data-do="KeyV" id="do-evidence"></button>
-      </footer>
+      <div id="settings">
+        <h3><label for="walk">Walking speed</label> <output id="walk-now" for="walk"></output></h3>
+        <input id="walk" type="range" />
+        <p class="hint" id="walk-help"></p>
+        <h3 id="moment-title">Time and place</h3>
+        <div id="moments" role="group" aria-labelledby="moment-title"></div>
+        <h3>View</h3>
+        <button data-do="KeyF" id="do-fly" class="link"></button>
+        <button data-do="KeyV" id="do-evidence" class="link"></button>
+      </div>
     </section>
     <script type="module" src="/main.ts"></script>
   </body>

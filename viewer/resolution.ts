@@ -1,20 +1,25 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-/** Adapt the backing buffer only. A single upload or missed refresh must not resize it. */
+/**
+ * Chooses how many pixels are drawn. The canvas keeps its size, only the picture drawn for it changes.
+ * On the reference laptop most of a frame goes into geometry: half the width and height saved 1 to 11 ms of 20 to 31.
+ * So a picture starts sharp, and a cut that does not make the frames faster is taken back.
+ */
 export class Resolution {
   readonly ceiling: number
   readonly floor: number
   ratio: number
   private samples: number[] = []
   private clear = 0
-  private slow = 0
-  constructor(device: number) {
-    this.ratio = this.ceiling = Math.min(device, 1.5)
-    this.floor = Math.min(this.ceiling, 0.42)
+  private tried?: { ratio: number; mean: number }
+  private hold = 0
+  /** `small` is a phone held in the hand, where the pixels are fine and the picture is small. */
+  constructor(device: number, small = false) {
+    this.ratio = this.ceiling = Math.min(device, small ? 2 : 1.5)
+    this.floor = Math.min(this.ceiling, small ? 1 : 0.6)
   }
-  // Start the adaptive pass with at most a 720p frame on large displays.
-  // The idle picture and fixed-size tools still use the full screen.
+  /** Large screens start with no more pixels than 1920 by 1080 has. The picture at rest still uses all of them. */
   start(width: number, height: number) {
-    this.ratio = Math.min(this.ceiling, Math.max(2/3, Math.sqrt(1280*720 / (width*height))))
+    this.ratio = Math.min(this.ceiling, Math.max(this.floor, Math.sqrt((1920 * 1080) / (width * height))))
   }
   sample(ms: number) {
     this.samples.push(ms)
@@ -24,20 +29,25 @@ export class Resolution {
     const before = this.ratio
     // Trim one pause at each end. At 60 Hz a median alone cannot tell
     // 35 fps from 30, and a single long upload must not shrink the image.
-    const mean = sorted.slice(1,-1).reduce((a,b) => a+b,0)/10
-    const lower = Math.min(this.ceiling, 0.5), normal = Math.min(this.ceiling, 2/3)
-    if (mean > 31) {
-      this.slow = mean > 47 && before <= lower ? this.slow + 1 : 0
-      const floor = this.slow >= 2 ? this.floor : Math.min(before,lower)
-      const aim = before * Math.max(.65, Math.sqrt(26/mean))
-      this.ratio = Math.max(floor, before > normal && aim < normal ? normal : aim)
+    const mean = sorted.slice(1, -1).reduce((a, b) => a + b, 0) / 10
+    if (this.hold) this.hold--
+    const tried = this.tried
+    this.tried = undefined
+    if (tried && mean > tried.mean * 0.92) {
+      // Fewer pixels did not help, so the time goes elsewhere. Give them back and leave it for about 15 seconds.
+      this.ratio = tried.ratio
+      this.hold = 40
       this.clear = 0
+    } else if (mean > 34) {
+      this.clear = 0
+      if (!this.hold && before > this.floor) {
+        this.tried = { ratio: before, mean }
+        this.ratio = Math.max(this.floor, before * Math.max(0.75, Math.sqrt(28 / mean)))
+      }
     } else {
-      this.slow = 0
-      const below = before < normal
-      this.clear = mean < (below ? 25 : 22) ? this.clear + mean*12 : 0
-      if (this.clear > (below ? 600 : 2200)) {
-        this.ratio = Math.min(below ? normal : this.ceiling, before*(below ? 1.11 : 1.08))
+      this.clear = mean < 24 ? this.clear + mean * 12 : 0
+      if (this.clear > 1500) {
+        this.ratio = Math.min(this.ceiling, before * 1.1)
         this.clear = 0
       }
     }

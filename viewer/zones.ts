@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import * as T from 'three'
+import { picture } from './smooth.ts'
 import { ahead, seatRoom, stairFloor, useFine } from './detail.ts'
 import { pack, rigging } from './pack.ts'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
@@ -295,7 +296,7 @@ export class Zones {
     const loader = new GLTFLoader()
     const volume = new Volume()
     const [{ scene: root }, tree] = await Promise.all([
-      loader.loadAsync(mode === 'near' ? z.light : z[mode]),
+      loader.loadAsync(mode === 'near' ? z.light : z[mode], (e) => { if (e.total) this.heard?.(z.id, e.loaded / e.total) }),
       mode !== 'light' ? this.solid(z.collision) : null,
       volume.load(z.probe, z.outside, z.widened),
       z.outside && mode !== 'full' ? loadPlanks() : null,
@@ -345,6 +346,8 @@ export class Zones {
     this.activate(entry)
   }
   /** Compiles shaders and uploads textures and geometry in small portions, one per frame. */
+  /** Models are drawn once in here before they are shown. In the page's canvas that left an empty, black picture. */
+  private bench = picture(1, 1, 0)
   private async stage(root: T.Group, volume: Volume, stale: () => boolean) {
     const meshes: T.Mesh[] = [],
       textures = new Set<T.Texture>()
@@ -399,8 +402,10 @@ export class Zones {
             const shadow = r.shadowMap.needsUpdate, clear = r.autoClear
             try {
               r.autoClear = r.shadowMap.needsUpdate = false
+              r.setRenderTarget(this.bench)
               r.render(probe,this.stageCamera)
             } finally {
+              r.setRenderTarget(null)
               r.autoClear = clear
               r.shadowMap.needsUpdate = shadow
             }
@@ -432,16 +437,12 @@ export class Zones {
       }
       const culled = now.map((m) => m.frustumCulled)
       now.forEach((m) => { m.visible = true; m.frustumCulled = false })
-      r.setScissorTest(true)
-      r.setScissor(0, 0, 1, 1)
-      r.setViewport(0, 0, 1, 1)
       const env = r.shadowMap.needsUpdate
       r.shadowMap.needsUpdate = false
+      r.setRenderTarget(this.bench)
       r.render(this.scene, this.stageCamera)
+      r.setRenderTarget(null)
       r.shadowMap.needsUpdate = env
-      const size = r.getSize(new T.Vector2())
-      r.setScissorTest(false)
-      r.setViewport(0, 0, size.x, size.y)
       now.forEach((m, k) => (m.frustumCulled = culled[k]))
     }
     meshes.forEach((m) => (m.visible = true))
@@ -556,6 +557,8 @@ export class Zones {
     return this.pending.size > 0
   }
   private waiting: (() => void)[] = []
+  /** Told how much of a zone's model has arrived. */
+  private heard?: (id: string, share: number) => void
   private settling = 0
   private lastTick = 0
   private sliceStart = 0
@@ -572,12 +575,26 @@ export class Zones {
     })
   }
   /** Loads until everything wanted is there. */
-  async settle(p: T.Vector3, plan?: T.Frustum, within?: number) {
+  async settle(p: T.Vector3, plan?: T.Frustum, within?: number, tell?: (share: number) => void) {
     this.settling++
     try {
       do {
         this.update(p, plan, within)
+        if (tell) {
+          // Zones that were there before do not count, or the bar would start half full.
+          const parts = new Map([...this.wanted].filter(([id, m]) => this.active.get(id)?.mode !== m).map(([id]) => [id, 0])), all = parts.size
+          // The last tenth of each zone is the work after its file has arrived.
+          this.heard = (id, share) => {
+            if (!parts.has(id)) return
+            parts.set(id, Math.max(parts.get(id)!, share * 0.9))
+            tell([...parts.values()].reduce((a, b) => a + b, 0) / all)
+          }
+          for (const id of parts.keys()) for (const m of ['full', 'near', 'light'])
+            void this.pending.get(id + m)?.then(() => this.heard?.(id, 1 / 0.9))
+          tell(all ? 0 : 1)
+        }
         await Promise.all(this.pending.values())
+        this.heard = undefined
       } while ([...this.wanted].some(([id, m]) => this.active.get(id)?.mode !== m && !this.failed.has(id + m)))
     } finally { this.settling-- }
   }

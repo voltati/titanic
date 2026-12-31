@@ -2,6 +2,7 @@
 // The ship's plan: a side view and one deck, drawn from the manifest's zone bounds.
 // The 1911 drawing lies underneath when the zones are in real ship coordinates.
 import { deckKey, deckName, deckOrder, type Rows } from './datum.ts'
+import { placeLabel, unfinished } from './rooms.ts'
 import type { Zone } from './zones.ts'
 export type Place = [deck: string, name: string, x: number, y: number, z: number, heading?: number]
 const NS = 'http://www.w3.org/2000/svg',
@@ -16,6 +17,12 @@ const $ = (id: string) => document.getElementById(id)!
 /** A zone can hold more than one deck: its own, and those of the places inside it. */
 export const decksOf = (z: Zone, places: Place[]) =>
   new Set([deckKey(z.deck), ...places.filter((p) => [2, 3, 4].every((k) => (p[k] as number) >= z.bounds[0][k - 2] - 0.05 && (p[k] as number) <= z.bounds[1][k - 2])).map((p) => deckKey(p[0]))])
+/** Does a place lead to a plain room? No light grid is loaded here, so the open Boat Deck is told by its name. */
+export function roughPlace(zones: Zone[], [, name, x, y, z]: Place) {
+  const c = [x, y, z], at = [x, y, z + 0.9]
+  const zone = zones.find((q) => at.every((v, k) => v >= q.bounds[0][k] && v <= q.bounds[1][k]))
+  return unfinished(zone, c, 0, !/(^open |: )boat deck\b/i.test(name))
+}
 export class Plan {
   deck = 'boat'
   zones: Zone[]
@@ -24,215 +31,172 @@ export class Plan {
   levels: Rows
   go: (i: number) => void
   you = { x: 0, y: 0, z: 0, heading: 0 }
+  private rough: boolean[]
   private zoom = 1
   private centre?: [number, number]
   private box: number[] // x0 x1 y0 y1 z0 z1 in metres
+  private k = 1
   constructor(zones: Zone[], places: Place[], mock: boolean, levels: Rows, go: (i: number) => void) {
-    Object.assign(this, { zones, places, mock, levels, go })
     this.zones = zones
     this.places = places
     this.mock = mock
     this.levels = levels
     this.go = go
+    this.rough = places.map((p) => roughPlace(zones, p))
     const all = (k: number, pick: (...n: number[]) => number) => pick(...zones.flatMap((z) => z.bounds.map((b) => b[k])))
     this.box = mock
       ? [all(0, Math.min) - 1, all(0, Math.max) + 1, all(1, Math.min) - 1, all(1, Math.max) + 1, all(2, Math.min) - 1, all(2, Math.max) + 1]
       : [-4 * FT, 888 * FT, -52 * FT, 52 * FT, -3 * FT, 245 * FT]
     const deck = $('deck')
     deck.addEventListener('wheel', (e) => {
+      if (this.small) return
       e.preventDefault()
       this.scale(e.deltaY < 0 ? 1.25 : 0.8, e as WheelEvent)
     }, { passive: false })
     let from: [number, number] | undefined, start: [number, number] | undefined
-    const fingers = new Map<number, [number, number]>()
-    let spread = 0
-    const gap = () => { const [a, b] = [...fingers.values()]; return Math.hypot(a[0] - b[0], a[1] - b[1]) }
     deck.addEventListener('pointerdown', (e) => {
-      if (e.pointerType === 'touch') fingers.set(e.pointerId, [e.clientX, e.clientY])
-      if (fingers.size === 2) { spread = gap(); from = undefined; return }
       if ((e.target as Element).closest('.spot') || this.zoom === 1) return
       from = [e.clientX, e.clientY]
       start = this.centre
       deck.setPointerCapture(e.pointerId)
     })
-    for (const end of ['pointerup', 'pointercancel']) addEventListener(end, (e) => fingers.delete((e as PointerEvent).pointerId))
     deck.addEventListener('pointermove', (e) => {
-      if (fingers.has(e.pointerId)) fingers.set(e.pointerId, [e.clientX, e.clientY])
-      if (fingers.size === 2) {
-        const now = gap(), [a, b] = [...fingers.values()]
-        this.scale(now / Math.max(spread, 1), { clientX: (a[0] + b[0]) / 2, clientY: (a[1] + b[1]) / 2 })
-        spread = now
-        return
-      }
       if (!from || !start) return
-      const [a, b] = this.upright ? [from[1] - e.clientY, e.clientX - from[0]] : [e.clientX - from[0], e.clientY - from[1]]
-      this.centre = [start[0] + a / this.k, start[1] - b / this.k]
+      this.centre = [start[0] + (e.clientX - from[0]) / this.k, start[1] - (e.clientY - from[1]) / this.k]
       this.draw()
     })
     deck.addEventListener('lostpointercapture', () => (from = undefined))
   }
-  private k = 1
-  get upright() {
-    return matchMedia('(max-width: 760px), (orientation: portrait)').matches
+  /** A phone shows no side view, and a deck that is wider than the screen and moves sideways under the finger. */
+  get small() {
+    return matchMedia('(max-width: 760px), (max-height: 560px)').matches
   }
-  private scale(f: number, e?: { clientX: number; clientY: number }) {
+  private scale(f: number, e: { clientX: number; clientY: number }) {
     const before = this.zoom
     this.zoom = Math.min(24, Math.max(1, this.zoom * f))
     const [x0, x1, y0, y1] = this.box
     if (this.zoom === 1) this.centre = undefined
     else {
       const c = (this.centre ??= [(x0 + x1) / 2, (y0 + y1) / 2])
-      if (e) {
-        const r = $('deck').getBoundingClientRect()
-        const dx = e.clientX - r.left - r.width / 2, dy = e.clientY - r.top - r.height / 2
-        const [a, b] = this.upright ? [-dy, dx] : [dx, dy]
-        const shift = (1 - before / this.zoom) / this.k
-        c[0] -= a * shift
-        c[1] += b * shift
-      }
+      const r = $('deck').getBoundingClientRect()
+      const shift = (1 - before / this.zoom) / this.k
+      c[0] -= (e.clientX - r.left - r.width / 2) * shift
+      c[1] += (e.clientY - r.top - r.height / 2) * shift
     }
     this.draw()
   }
   open(you: Plan['you'], deck: string) {
     this.you = you
     this.deck = deckKey(deck)
-    // A phone shows the part of the deck round the visitor, large enough to read.
-    const near = this.upright && !this.mock
-    this.zoom = near ? 4 : 1
-    this.centre = near ? [you.x, 0] : undefined
+    this.zoom = 1
+    this.centre = undefined
     this.draw()
+    $('index').scrollTop = 0
+    const sheet = $('sheet')
+    sheet.scrollLeft = ((this.box[1] - you.x) / (this.box[1] - this.box[0])) * sheet.scrollWidth - sheet.clientWidth / 2
+    // By hand, because scrollIntoView would also move the page round it.
+    const tab = $('decks').querySelector<HTMLElement>('[aria-pressed=true]')
+    if (tab) $('decks').scrollLeft = tab.offsetLeft - $('decks').offsetLeft - ($('decks').clientWidth - tab.offsetWidth) / 2
   }
-  /** Height left for the drawings on an upright screen. */
-  private room() {
-    const rest = ['header', '#decks', '.below', 'footer'].reduce((s, q) => s + ($('plan').querySelector(q) as HTMLElement).offsetHeight, 0)
-    return Math.max(180, innerHeight - rest - 40 - 36)
-  }
-  draw(again = true) {
+  draw() {
+    const page = $('places').clientWidth
+    if (!page) return // the settings are open in its place
     const [x0, x1, y0, y1, z0, z1] = this.box
-    const up = this.upright
     const L = x1 - x0, B = y1 - y0, H = z1 - z0
-    const side = $('side') as unknown as SVGSVGElement, deck = $('deck') as unknown as SVGSVGElement
-    // Landscape: both drawings share one scale and the bow is at the right. Portrait: the bow is up.
-    let k: number, length: number, width: number
-    if (up) {
-      const room = this.room()
-      k = Math.min(room / L, (innerWidth - 56) / (B + H))
-      length = L * k
-      width = innerWidth - 56 - H * k
-    } else {
-      const page = $('plan').clientWidth - 2 * Math.max(innerWidth * 0.05, 22)
-      k = Math.min(page / L, Math.max(130, innerHeight - (innerHeight < 640 ? 215 : 380)) / (B + H))
-      length = page
-      width = B * k
-    }
-    const size = (svg: SVGSVGElement, across: number) => {
-      const [w, h] = up ? [across, length] : [length, across]
-      svg.setAttribute('viewBox', `0 0 ${w} ${h}`)
-      svg.style.width = w + 'px'
-      svg.style.height = h + 'px'
+    // Both drawings share one scale, and the bow is at the right.
+    const length = this.small ? Math.max(page, 1000) : page
+    const k = this.small ? length / L : Math.min(page / L, Math.max(120, innerHeight - 480) / (B + H))
+    const size = (id: string, height: number) => {
+      const svg = $(id)
+      svg.setAttribute('viewBox', `0 0 ${length} ${height}`)
+      svg.style.width = length + 'px'
+      svg.style.height = height + 'px'
       svg.replaceChildren()
-      // Coordinates below: a runs from stern to bow, b runs from the top of the sheet down.
-      const g = el('g', {}, svg)
-      return { g, at: (a: number, b: number) => (up ? [b, length - a] : [a, b]) }
+      return svg
     }
-    const rect = (s: ReturnType<typeof size>, a0: number, b0: number, a1: number, b1: number, cls: string) => {
-      const p = s.at(a0, b0), q = s.at(a1, b1)
-      return el('rect', { x: Math.min(p[0], q[0]), y: Math.min(p[1], q[1]), width: Math.abs(q[0] - p[0]), height: Math.abs(q[1] - p[1]), class: cls }, s.g)
-    }
-    const sheet = (s: ReturnType<typeof size>, href: string, a: number, b: number, w: number, h: number, opacity: number) =>
-      el('image', { href, width: w, height: h, opacity, preserveAspectRatio: 'none', transform: up ? `matrix(0 -1 1 0 ${b} ${length - a})` : `translate(${a} ${b})` }, s.g)
-    const off = (length - L * k) / 2
+    const rect = (svg: Element, a: number, b: number, c: number, d: number, cls: string) =>
+      el('rect', { x: Math.min(a, c), y: Math.min(b, d), width: Math.abs(c - a), height: Math.abs(d - b), class: cls }, svg)
+    const sheet = (svg: Element, href: string, x: number, y: number, width: number, height: number, opacity: number) =>
+      el('image', { href, x, y, width, height, opacity, preserveAspectRatio: 'none' }, svg)
+    // The rooms worth a visit on this deck. Everything else is left to the drawing.
+    const fine = this.zones.filter((z) => !z.outside && (this.mock || z.detail !== 'plain') && !/-seats-|-lifts$/.test(z.id) && this.on(z))
     // Side view
-    const S = size(side, H * k), sa = (x: number) => off + (x1 - x) * k, sb = (z: number) => (z1 - z) * k
+    const off = (length - L * k) / 2
+    const S = size('side', H * k), sa = (x: number) => off + (x1 - x) * k, sb = (z: number) => (z1 - z) * k
     if (!this.mock) sheet(S, '/sheet/profile.png', sa(886 * FT), sb(246 * FT), 890 * FT * k, 250 * FT * k, 0.75)
     else
-      for (const l of this.levels) {
-        const p = S.at(sa(x1), sb(l.z(0))), q = S.at(sa(x0), sb(l.z(0)))
-        el('line', { x1: p[0], y1: p[1], x2: q[0], y2: q[1], stroke: '#15181c', 'stroke-width': 0.6, 'stroke-dasharray': '7 5' }, S.g)
-      }
+      for (const l of this.levels)
+        el('line', { x1: sa(x1), y1: sb(l.z(0)), x2: sa(x0), y2: sb(l.z(0)), stroke: '#15181c', 'stroke-width': 0.6, 'stroke-dasharray': '7 5' }, S)
+    for (const z of fine) rect(S, sa(z.bounds[1][0]), sb(z.bounds[1][2]), sa(z.bounds[0][0]), sb(z.bounds[0][2]), 'zone')
     for (const z of this.zones) {
-      const [a, b] = z.bounds
-      const r = rect(S, sa(b[0]), sb(b[2]), sa(a[0]), sb(a[2]), 'zone' + (this.on(z) ? '' : ' off') + (z.detail === 'plain' ? ' plain' : ''))
-      r.addEventListener('click', () => this.show(z.deck))
-      r.setAttribute('style', 'cursor:pointer;pointer-events:all')
+      if (z.outside) continue
+      rect(S, sa(z.bounds[1][0]), sb(z.bounds[1][2]), sa(z.bounds[0][0]), sb(z.bounds[0][2]), 'pick').addEventListener('click', () => this.show(z.deck))
     }
-    this.mark(S.g, S.at(sa(this.you.x), sb(this.you.z + 1)))
+    this.mark(S, sa(this.you.x), sb(this.you.z + 1))
     // Deck names
     const present = new Set(this.zones.flatMap((z) => [...decksOf(z, this.places)]))
     $('decks').replaceChildren(
-      ...(this.mock ? deckOrder.filter((d) => present.has(d)) : deckOrder).map((d) => {
+      ...deckOrder.filter((d) => present.has(d)).map((d) => {
         const b = document.createElement('button')
-        b.textContent = up && !this.mock ? (d === 'boat' ? 'Boat' : d) : deckName(d)
-        b.disabled = !present.has(d)
-        b.title = b.disabled ? 'Not built yet' : ''
-        b.setAttribute('aria-label', deckName(d))
+        b.textContent = deckName(d)
         b.setAttribute('aria-pressed', String(d === this.deck))
-        b.onclick = () => { this.show(d); ($('decks').querySelector('[aria-pressed=true]') as HTMLElement).focus() }
+        b.onclick = () => { this.show(d); $('decks').querySelector<HTMLElement>('[aria-pressed=true]')?.focus({ preventScroll: true }) }
         return b
       }),
     )
     // Deck plan
-    this.k = k * this.zoom
-    const c = this.centre ?? [(x0 + x1) / 2, (y0 + y1) / 2],
-      kk = this.k
-    const D = size(deck, width), da = (x: number) => length / 2 + (c[0] - x) * kk, db = (y: number) => width / 2 + (y - c[1]) * kk
+    const kk = (this.k = k * this.zoom), height = B * k
+    const c = this.centre ?? [(x0 + x1) / 2, (y0 + y1) / 2]
+    const D = size('deck', height), da = (x: number) => length / 2 + (c[0] - x) * kk, db = (y: number) => height / 2 + (y - c[1]) * kk
     if (!this.mock) sheet(D, `/sheet/deck-${this.deck === 'boat' ? 'BOAT' : this.deck}.png`, da(888 * FT), db(-52 * FT), 893 * FT * kk, 104 * FT * kk, 0.7)
-    for (const z of this.zones)
-      if (this.on(z)) rect(D, da(z.bounds[1][0]), db(z.bounds[0][1]), da(z.bounds[0][0]), db(z.bounds[1][1]), 'zone' + (z.detail === 'plain' ? ' plain' : ''))
-    const taken: number[][] = [], index = $('index')
-    index.replaceChildren()
-    const here = this.places.map((p, i) => ({ p, i })).filter(({ p }) => deckKey(p[0]) === this.deck)
-    const [W, HH] = up ? [width, length] : [length, width]
-    for (const { p } of here) {
-      const [x, y] = D.at(da(p[2]), db(p[3]))
-      taken.push([x - 6, y - 6, x + 6, y + 6])
-    }
-    here.forEach(({ p, i }, n) => {
-      const [x, y] = D.at(da(p[2]), db(p[3]))
-      const li = document.createElement('li'), b = document.createElement('button')
-      b.innerHTML = '<b></b><span></span>'
-      b.firstElementChild!.textContent = String(n + 1)
-      b.lastElementChild!.textContent = p[1]
-      b.onclick = () => this.go(i)
-      li.append(b)
-      index.append(li)
-      if (x < 0 || y < 0 || x > W || y > HH) return
-      const g = el('g', { class: 'spot' }, D.g)
-      el('circle', { class: 'hit', cx: x, cy: y, r: 20 }, g)
-      el('circle', { class: 'dot', cx: x, cy: y, r: 4.5 }, g)
-      // The name stands beside its point if there is room, otherwise its number does.
-      const length_ = p[1].length * 9.2
-      const tries: [number, number, string, string][] = [
-        [x + 11, y, 'start', p[1]], [x - 11, y, 'end', p[1]], [x, y - 18, 'middle', p[1]], [x, y + 19, 'middle', p[1]], [x + 8, y - 8, 'start', String(n + 1)],
-      ]
-      for (const [tx, ty, anchor, text] of tries) {
-        const w = text === p[1] ? length_ : 16
-        const l = anchor === 'start' ? tx : anchor === 'end' ? tx - w : tx - w / 2
-        const r = [l, ty - 12, l + w, ty + 12]
-        const last = text !== p[1]
-        if (!last && (r[0] < 0 || r[2] > W || r[1] < 0 || r[3] > HH || taken.some((o) => r[0] < o[2] && r[2] > o[0] && r[1] < o[3] && r[3] > o[1]))) continue
-        taken.push(r)
-        el('text', { x: tx, y: ty + 6, 'text-anchor': anchor, 'font-size': 19 }, g).textContent = text
-        break
-      }
-      g.addEventListener('click', () => this.go(i))
-      const hot = (on: boolean) => () => { g.classList.toggle('hot', on); b.classList.toggle('hot', on) }
-      for (const e of [g, b] as Element[]) {
-        e.addEventListener('pointerenter', hot(true))
-        e.addEventListener('pointerleave', hot(false))
-      }
-      b.addEventListener('focus', hot(true))
-      b.addEventListener('blur', hot(false))
-    })
-    if (!here.length) index.textContent = 'No place to visit on this deck yet.'
-    const mine = this.zones.some((z) => this.on(z) && this.you.z > z.bounds[0][2] - 0.5 && this.you.z < z.bounds[1][2] && this.you.x > z.bounds[0][0] - 1 && this.you.x < z.bounds[1][0] + 1)
-    if (mine) this.mark(D.g, D.at(da(this.you.x), db(this.you.y)), this.you.heading)
-    const rough = this.zones.some((z) => z.detail === 'plain' && this.on(z)) ? ' Dashed ones are not detailed yet.' : ''
+    for (const z of fine) rect(D, da(z.bounds[1][0]), db(z.bounds[0][1]), da(z.bounds[0][0]), db(z.bounds[1][1]), 'zone')
+    this.list(D, da, db, length, height)
+    if (this.zones.some((z) => this.on(z) && this.you.z > z.bounds[0][2] - 0.5 && this.you.z < z.bounds[1][2] && this.you.x > z.bounds[0][0] - 1 && this.you.x < z.bounds[1][0] + 1))
+      this.mark(D, da(this.you.x), db(this.you.y), this.you.heading)
     $('source').textContent = this.mock
-      ? 'A test structure, not a part of Titanic.' + rough
-      : 'Shaded spaces can be visited.' + rough + ' Drawing: The Shipbuilder, June 1911, for Olympic and Titanic. Titanic differed on B deck and in parts of A, C and D. ' + (matchMedia('(pointer: coarse)').matches ? 'Spread two fingers to enlarge.' : 'Turn the wheel to enlarge.')
-    // The list may have changed height.
-    if (up && again && Math.abs(this.room() - length) > 3) this.draw(false)
+      ? 'A test structure, not a part of Titanic.'
+      : 'Red rooms are finished. Drawing: The Shipbuilder, June 1911, for Olympic and Titanic. Titanic differed on B deck and in parts of A, C and D.' + (this.small ? '' : ' Turn the wheel over a deck to enlarge it.')
+  }
+  /** Numbers on the deck and the same numbers with names below it, finished rooms first. */
+  private list(svg: Element, da: (x: number) => number, db: (y: number) => number, width: number, height: number) {
+    const index = $('index'), here = this.places.map((p, i) => ({ p, i, rough: this.rough[i] })).filter(({ p }) => deckKey(p[0]) === this.deck)
+    index.replaceChildren()
+    let n = 0
+    for (const rough of [false, true]) {
+      const part = here.filter((q) => q.rough === rough)
+      if (!part.length) continue
+      const head = document.createElement('h3'), list = document.createElement('ol')
+      head.innerHTML = rough ? 'Unfinished <small>walls, floors, doors and lamps only</small>' : 'Finished'
+      list.className = rough ? 'rough' : ''
+      if (!this.mock) index.append(head)
+      index.append(list)
+      for (const { p, i } of part) {
+        const number = String(++n), name = placeLabel(p[1])
+        const li = document.createElement('li'), b = document.createElement('button')
+        b.innerHTML = '<b></b><span></span>'
+        b.firstElementChild!.textContent = number
+        b.lastElementChild!.textContent = name
+        b.onclick = () => this.go(i)
+        li.append(b)
+        list.append(li)
+        const x = da(p[2]), y = db(p[3])
+        if (x < 0 || y < 0 || x > width || y > height) continue
+        const g = el('g', { class: 'spot' + (rough ? ' rough' : '') }, svg)
+        el('title', {}, g).textContent = name
+        el('circle', { class: 'hit', cx: x, cy: y, r: 16 }, g)
+        el('circle', { class: 'dot', cx: x, cy: y, r: 9.5 }, g)
+        el('text', { x, y: y + 4.5 }, g).textContent = number
+        g.addEventListener('click', () => this.go(i))
+        const hot = (on: boolean) => () => { g.classList.toggle('hot', on); b.classList.toggle('hot', on) }
+        for (const e of [g, b] as Element[]) {
+          e.addEventListener('pointerenter', hot(true))
+          e.addEventListener('pointerleave', hot(false))
+        }
+        b.addEventListener('focus', hot(true))
+        b.addEventListener('blur', hot(false))
+      }
+    }
+    if (!here.length) index.textContent = 'No place to visit on this deck yet.'
   }
   private on(z: Zone) {
     return decksOf(z, this.places).has(this.deck)
@@ -240,13 +204,13 @@ export class Plan {
   private show(deck: string) {
     this.deck = deckKey(deck)
     this.draw()
+    $('index').scrollTop = 0
   }
   /** A red point, with a tick towards where the visitor looks. */
-  private mark(g: Element, [x, y]: number[], heading?: number) {
+  private mark(g: Element, x: number, y: number, heading?: number) {
     if (heading !== undefined) {
       // heading: 0 looks aft, 90 looks to starboard
-      const h = (heading * Math.PI) / 180, a = -Math.cos(h), b = Math.sin(h)
-      const [dx, dy] = this.upright ? [b, -a] : [a, b]
+      const h = (heading * Math.PI) / 180, dx = -Math.cos(h), dy = Math.sin(h)
       el('path', { class: 'you', d: `M${x + dx * 27} ${y + dy * 27}L${x - dy * 9} ${y + dx * 9}L${x + dy * 9} ${y - dx * 9}Z` }, g)
     }
     el('circle', { class: 'you', cx: x, cy: y, r: 8 }, g)
