@@ -1,6 +1,6 @@
 # RMS Titanic 3D model
 
-This project is work in progress and paused after publication. You can walk through a 3D model of RMS Titanic as she was in April 1912 at real size in a browser at an eye height of 1.65 metres, ride three lifts, climb 124 flights of stairs and 4 ladders, or fly around the ship.
+This project is work in progress. You can walk through a 3D model of RMS Titanic as she was in April 1912 at real size in a browser at an eye height of 1.65 metres, ride three lifts, climb 124 flights of stairs and 4 ladders, or fly around the ship.
 
 The ship is 882 feet 9 inches long across 10 deck levels. The aim is every room on every deck, crew and machinery spaces included. AI agents built the model, code, and records under human direction, and separate agents checked renders as blind critics.
 
@@ -86,7 +86,7 @@ The most visible faults of release 9 come first. Full lists are in [open-faults.
 
 ## Progress
 
-Work ran from 20:48 Central European Time on 30 December 2026 to release 9 at 13:46 on 31 December 2026. Release 9 holds repairs from the findings of two blind critics of release 8. The project is paused after this release.
+Work ran from 20:48 Central European Time on 30 December 2026 to release 9 at 13:46 on 31 December 2026. Release 9 holds repairs from the findings of two blind critics of release 8.
 
 ![Starboard bow from the photograph and the first draft to releases 3, 7, 8, and 9](docs/images/series-starboard-bow.jpg)
 
