@@ -1,0 +1,78 @@
+{
+ "image": "../work/photo-smoking.jpg",
+ "view": "ROOM-smoking/ELEV-aft",
+ "model": "homography",
+ "origin": [
+  -30,
+  0
+ ],
+ "extent": [
+  -10,
+  0,
+  10,
+  12.5
+ ],
+ "points": [
+  {
+   "name": "fire wall corner stbd, ceiling",
+   "px": [
+    1063,
+    388
+   ],
+   "ship": [
+    9.919297324196698,
+    12.25
+   ],
+   "check": false
+  },
+  {
+   "name": "fire wall corner stbd, floor",
+   "px": [
+    1063,
+    810
+   ],
+   "ship": [
+    9.919297324196698,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "fire wall corner port, ceiling",
+   "px": [
+    1803,
+    350
+   ],
+   "ship": [
+    -10.19317335473108,
+    12.25
+   ],
+   "check": false
+  },
+  {
+   "name": "fire wall corner port, floor",
+   "px": [
+    1803,
+    900
+   ],
+   "ship": [
+    -10.19317335473108,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "fireplace centre, floor",
+   "px": [
+    1428,
+    870
+   ],
+   "ship": [
+    0,
+    0
+   ],
+   "check": true
+  }
+ ],
+ "note": "Approximate wall grid. Camera looks aft, starboard at left. Corners from Fig 83, height 12 ft 3 in from the text. Floor line partly hidden by chairs."
+}

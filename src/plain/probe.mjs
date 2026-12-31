@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// lists what the walker touches at a place: probe.mjs X Y Z(ft above lower deck) deck deck2
+import { readFileSync, readdirSync } from 'node:fs'; import { pathToFileURL } from 'node:url'; import { ROOT, S, KEY } from './rooms.mjs'; import { Vector3 as V, Ray, DoubleSide } from '../../viewer/node_modules/three/build/three.module.js';
+process.chdir(ROOT + 'viewer'); const { World, collider, ship, STEP, radius } = await import(pathToFileURL(ROOT + 'viewer/physics.ts')), { GLTFLoader } = await import(pathToFileURL(ROOT + 'viewer/node_modules/three/examples/jsm/loaders/GLTFLoader.js'));
+const [D, U, ...P] = process.argv.slice(2), FT = .3048, w = new World(), tag = D => ({ O: 'orlop', T: 'tank', BOAT: 'boat' })[D] || D;
+for (const f of readdirSync(ROOT + 'export/plain')) for (const d of [D, U]) if (f.endsWith(`-${tag(d)}-collision.glb`)) { const b = readFileSync(ROOT + 'export/plain/' + f); const t = collider((await new GLTFLoader().parseAsync(Uint8Array.from(b).buffer, '')).scene); w.solids.add(t); t.nm = f; }
+for (const Q of P) { const [x, y, h] = Q.split('/'); console.log('##', Q); const z0 = S.deckZ(KEY[D], +x, +y), p = ship([x * FT, y * FT, (z0 + +h) * FT]);
+for (const t of w.solids) t.shapecast({ intersectsBounds: b => b.distanceToPoint(p.clone().setY(p.y + 1)) < 1.4, intersectsTriangle: q => { const a = new V(), b = new V(), L = { start: p.clone(), end: p.clone() }; const pts = [q.a, q.b, q.c].map(v => [v.x / FT, -v.z / FT, v.y / FT - z0].map(n => +n.toFixed(2)).join(',')); let d = 9; for (let k = 0; k <= 20; k++) { const c = p.clone(); c.y += STEP + radius + (1.8 - 2 * radius - STEP) * k / 20; d = Math.min(d, q.closestPointToPoint(c, a).distanceTo(c)); } if (d < .25) console.log(t.nm, 'd', d.toFixed(3), pts.join(' | ')); return false; } });
+console.log('clearance', w.clearance(p), 'floor', w.floor(p, .24, .5) / FT - z0); }

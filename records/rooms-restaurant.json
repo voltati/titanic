@@ -1,0 +1,418 @@
+{
+ "room": "restaurant",
+ "title": "A la Carte Restaurant",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "olympic_1911_plan": {
+   "deck": "B",
+   "x_ft": [
+    602.9,
+    647.9
+   ],
+   "y_ft": [
+    -28.0,
+    28.0
+   ],
+   "x_m": [
+    183.76,
+    197.48
+   ],
+   "y_m": [
+    -8.53,
+    8.53
+   ],
+   "length_ft": 45.0,
+   "breadth_ft": 56.0,
+   "floor_z_ft_at_centre_line": 74.88,
+   "floor_z_m": 22.82
+  },
+  "titanic": {
+   "id": "titanic-box",
+   "what": "on Titanic the room runs from the port shell to the cafe wall, with a bow on the starboard side",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     603.0,
+     648.0
+    ],
+    "y_ft": [
+     -45.4,
+     27.7
+    ],
+    "x_m": [
+     183.79,
+     197.51
+    ],
+    "y_m": [
+     -13.84,
+     8.44
+    ],
+    "length_ft": 45.0,
+    "breadth_ft": 73.1,
+    "floor_z_ft_at_centre_line": 74.88,
+    "floor_z_m": 22.82,
+    "error_ft": 1.5
+   },
+   "bow_to_y_ft": 30.4,
+   "note": "The first pass estimate of X 602 to 648, Y -45 to 28 agrees"
+  }
+ },
+ "geometry": [
+  {
+   "id": "size",
+   "what": "60 x 45 ft on Olympic. On the plate this is 45 ft fore and aft by 56 ft athwart plus bays",
+   "conf": "B",
+   "src": [
+    "SB",
+    "GA"
+   ]
+  },
+  {
+   "id": "neighbours",
+   "what": "galley, scullery, larders and wine room lie forward of the restaurant round the turbine casing",
+   "conf": "C",
+   "src": [
+    "TRMA",
+    "GA"
+   ]
+  },
+  {
+   "id": "columns",
+   "what": "fluted columns with gilt ribbon",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "column-places",
+   "what": "round posts on the Titanic plan, X and Y in ship feet",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "error_ft": 1.5,
+   "xy_ft": [
+    [
+     632.9,
+     -38.9
+    ],
+    [
+     618.0,
+     -38.9
+    ],
+    [
+     635.9,
+     -27.4
+    ],
+    [
+     632.9,
+     -27.4
+    ],
+    [
+     611.8,
+     -27.4
+    ],
+    [
+     632.9,
+     -11.8
+    ],
+    [
+     618.0,
+     -11.8
+    ],
+    [
+     635.9,
+     -9.5
+    ],
+    [
+     632.9,
+     -9.5
+    ],
+    [
+     618.0,
+     -9.5
+    ],
+    [
+     632.9,
+     0.0
+    ],
+    [
+     624.0,
+     0.0
+    ],
+    [
+     614.9,
+     0.0
+    ],
+    [
+     635.9,
+     9.5
+    ],
+    [
+     632.9,
+     9.5
+    ],
+    [
+     618.0,
+     9.5
+    ],
+    [
+     632.9,
+     15.1
+    ],
+    [
+     618.0,
+     15.1
+    ],
+    [
+     632.9,
+     21.4
+    ],
+    [
+     618.0,
+     21.4
+    ]
+   ],
+   "note": "Read by eye from the symbols. I did not check each one against a photograph."
+  }
+ ],
+ "items": [
+  {
+   "id": "buffet-titanic",
+   "what": "buffet and sideboard on the centre line at the forward end",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     603.0,
+     608.9
+    ],
+    "y_ft": [
+     -9.5,
+     9.3
+    ],
+    "x_m": [
+     183.79,
+     185.59
+    ],
+    "y_m": [
+     -2.9,
+     2.83
+    ],
+    "length_ft": 5.9,
+    "breadth_ft": 18.8,
+    "floor_z_ft_at_centre_line": 74.72,
+    "floor_z_m": 22.77,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "entry",
+   "what": "way in from the reception room: a passage on the starboard side past the wine room, with a coat recess and double doors",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     573.0,
+     603.0
+    ],
+    "y_ft": [
+     22.2,
+     27.7
+    ],
+    "x_m": [
+     174.65,
+     183.79
+    ],
+    "y_m": [
+     6.77,
+     8.44
+    ],
+    "length_ft": 30.0,
+    "breadth_ft": 5.5,
+    "floor_z_ft_at_centre_line": 74.58,
+    "floor_z_m": 22.73,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "colour-view",
+   "what": "colour view: fawn and brown walnut panels with gilt, rose red carpet, pink lamp shades, pale chairs with flowers, garlands on a white ceiling",
+   "conf": "C",
+   "src": [
+    "ILL"
+   ],
+   "note": "Artist view. It agrees with the Shipbuilder text on the rose carpet and shades."
+  },
+  {
+   "id": "style",
+   "what": "Louis Seize, French walnut of a light fawn brown, gilt mouldings",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "buffet",
+   "what": "buffet with a fleur de peche marble top, on the forward wall beside the entrance",
+   "conf": "B",
+   "src": [
+    "SB",
+    "TRMA"
+   ]
+  },
+  {
+   "id": "bandstand",
+   "what": "raised bandstand at the after end, buffet either side",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "windows",
+   "what": "large windows in the outer wall, fawn silk curtains with flowered borders",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "what": "plaster with trellis and flower garlands in low relief",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "Axminster carpet, small trellis pattern",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "carpet-colour",
+   "what": "Rose du Barri, a deep pink",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "chairs",
+   "what": "walnut chairs, oval and square backs, covered in Aubusson with treillage and roses",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "dumb-waiters",
+   "what": "round dumb waiters built round some columns",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "table-lamps",
+   "what": "crystal table lamps with rose shades",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "ceiling-lights",
+   "what": "gilt and crystal fittings close to the ceiling, bunches of three to six",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "brackets",
+   "what": "large gilt brass wall brackets with candle lamps",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "tables",
+   "what": "49 small tables for two to eight on Olympic. Titanic seated about 137 to 140",
+   "conf": "C",
+   "src": [
+    "BRY",
+    "WFC"
+   ]
+  },
+  {
+   "id": "table-places",
+   "what": "positions of the tables on Titanic",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "The Titanic plan in the Chirnside paper draws them. I did not digitise them"
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-269.jpg",
+   "ship": "Olympic"
+  }
+ ],
+ "grids": {
+  "plan": {
+   "cal": "refs/rooms/cal/restaurant-plan.json",
+   "image": "refs/rooms/grids/restaurant-plan.png",
+   "error": {
+    "rms_fit_ft": 0.003,
+    "max_fit_ft": 0.003,
+    "rms_check_ft": 0.008,
+    "max_check_ft": 0.008,
+    "n_fit": 4,
+    "n_check": 1
+   },
+   "cells": {
+    "ROOM-restaurant/PLAN": "Olympic layout only. The restaurant fills the cells X 602 to 648. Not valid for Titanic port and starboard limits"
+   }
+  }
+ },
+ "titanic_differences": [
+  "Larger than on Olympic, to the port shell.",
+  "Opens to the Cafe Parisien on the starboard side."
+ ],
+ "gaps": [
+  "No wall grid: no wall in Fig 78 has a known width."
+ ],
+ "sources": {
+  "BEV": "Plan \"Titanic's B-deck as she was completed in 1912\", Bruce Beveridge collection, printed in M. Chirnside, Titanic's A-deck promenade enclosure, page 3 (markchirnside.co.uk). Modern reconstruction, copyright. Measured for positions only, not stored",
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "ILL": "White Star colour illustration of the restaurant, about 1911, Wikimedia title says Titanic (Wikimedia Commons)",
+  "INF": "Inference by the rooms worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "TRMA": "Titanic general arrangement by B. Beveridge, preview at trmaarchive.com. Viewed only, copyright, not copied",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "room": "marconi-rooms",
+ "title": "Marconi rooms",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "items": [
+  {
+   "id": "olympic",
+   "what": "Marconi room on the 1911 plan, port side",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "boat",
+    "x_ft": [
+     284.2,
+     300.2
+    ],
+    "y_ft": [
+     -22.0,
+     -9.9
+    ],
+    "x_m": [
+     86.62,
+     91.5
+    ],
+    "y_m": [
+     -6.71,
+     -3.02
+    ],
+    "length_ft": 16.0,
+    "breadth_ft": 12.1,
+    "floor_z_ft_at_centre_line": 93.64,
+    "floor_z_m": 28.54
+   }
+  },
+  {
+   "id": "olympic-bed",
+   "what": "bed room on the 1911 plan",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "boat",
+    "x_ft": [
+     300.2,
+     308.4
+    ],
+    "y_ft": [
+     -22.1,
+     -10.0
+    ],
+    "x_m": [
+     91.5,
+     94.0
+    ],
+    "y_m": [
+     -6.74,
+     -3.05
+    ],
+    "length_ft": 8.2,
+    "breadth_ft": 12.1,
+    "floor_z_ft_at_centre_line": 93.44,
+    "floor_z_m": 28.48
+   }
+  },
+  {
+   "id": "place",
+   "what": "at the middle line abaft the forward funnel casing, with the operators' quarters",
+   "conf": "A",
+   "src": [
+    "BI"
+   ]
+  },
+  {
+   "id": "order",
+   "what": "three rooms in a row athwart: silent room to port, operating room in the middle, sleeping room to starboard with a door between",
+   "conf": "C",
+   "src": [
+    "NAVB",
+    "RAD"
+   ]
+  },
+  {
+   "id": "silent",
+   "what": "silent room, double walls",
+   "conf": "C",
+   "src": [
+    "KERR"
+   ],
+   "box": {
+    "deck": "boat",
+    "x_ft": [
+     285.0,
+     294.4
+    ],
+    "y_ft": [
+     -12.9,
+     -4.1
+    ],
+    "x_m": [
+     86.87,
+     89.73
+    ],
+    "y_m": [
+     -3.93,
+     -1.25
+    ],
+    "length_ft": 9.4,
+    "breadth_ft": 8.8,
+    "floor_z_ft_at_centre_line": 93.68,
+    "floor_z_m": 28.55,
+    "error_ft": 1.0
+   }
+  },
+  {
+   "id": "operating",
+   "what": "Marconi operating room, door on the forward side, operating table along the after wall",
+   "conf": "C",
+   "src": [
+    "KERR"
+   ],
+   "box": {
+    "deck": "boat",
+    "x_ft": [
+     285.0,
+     294.4
+    ],
+    "y_ft": [
+     -4.1,
+     3.4
+    ],
+    "x_m": [
+     86.87,
+     89.73
+    ],
+    "y_m": [
+     -1.25,
+     1.04
+    ],
+    "length_ft": 9.4,
+    "breadth_ft": 7.5,
+    "floor_z_ft_at_centre_line": 93.68,
+    "floor_z_m": 28.55,
+    "error_ft": 1.0
+   },
+   "table": {
+    "deck": "boat",
+    "x_ft": [
+     291.9,
+     294.4
+    ],
+    "y_ft": [
+     -4.1,
+     3.4
+    ],
+    "x_m": [
+     88.97,
+     89.73
+    ],
+    "y_m": [
+     -1.25,
+     1.04
+    ],
+    "length_ft": 2.5,
+    "breadth_ft": 7.5,
+    "floor_z_ft_at_centre_line": 93.62,
+    "floor_z_m": 28.54,
+    "error_ft": 1.0
+   }
+  },
+  {
+   "id": "bedroom",
+   "what": "operators' bed room",
+   "conf": "C",
+   "src": [
+    "KERR"
+   ],
+   "box": {
+    "deck": "boat",
+    "x_ft": [
+     285.0,
+     294.4
+    ],
+    "y_ft": [
+     3.4,
+     9.8
+    ],
+    "x_m": [
+     86.87,
+     89.73
+    ],
+    "y_m": [
+     1.04,
+     2.99
+    ],
+    "length_ft": 9.4,
+    "breadth_ft": 6.4,
+    "floor_z_ft_at_centre_line": 93.68,
+    "floor_z_m": 28.55,
+    "error_ft": 1.0
+   },
+   "frames": "The suite runs from frame 45F to 48F"
+  },
+  {
+   "id": "box-conflict",
+   "what": "two web accounts put the room 40 ft from the bridge, about X 230",
+   "conf": "C",
+   "src": [
+    "RAD"
+   ],
+   "conflict": "That falls inside the funnel casing. The plan and the British report agree with each other, so I follow them."
+  },
+  {
+   "id": "no-windows",
+   "what": "no side window. Daylight from a skylight",
+   "conf": "C",
+   "src": [
+    "RAD"
+   ]
+  },
+  {
+   "id": "gear",
+   "what": "transmitter in the silent room, receiver and key on the operating table",
+   "conf": "C",
+   "src": [
+    "NAVB"
+   ]
+  },
+  {
+   "id": "telephone",
+   "what": "joined to the ship telephone exchange, with no direct line to the bridge",
+   "conf": "C",
+   "src": [
+    "RAD"
+   ]
+  },
+  {
+   "id": "gear-layout",
+   "what": "motor generator set by the inboard wall of the silent room, operating table along the after wall. Places of the smaller sets are open",
+   "conf": "C",
+   "src": [
+    "KERR"
+   ]
+  },
+  {
+   "id": "finish",
+   "what": "white panelling",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "The Father Browne photograph"
+  }
+ ],
+ "lighting": [],
+ "furniture": [],
+ "photos": [],
+ "titanic_differences": [
+  "Olympic had the rooms on the port side of the house. Titanic had them inboard."
+ ],
+ "gaps": [
+  "The only Titanic photograph, by Father Browne, was not obtained."
+ ],
+ "sources": {
+  "BI": "British Wreck Commissioner report, 1912, description of the ship (refs/exterior/text/accomo.txt) and evidence (refs/below/inquiry/BritishInquiry.txt)",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "KERR": "Plan of the Titanic Marconi suite from Beveridge et al., The Ship Magnificent, printed in D. Kerr, The wireless installation of R.M.S. Titanic, Figure 2 (dougkerr.net). Copyright. Measured for positions only, not stored",
+  "NAVB": "Wikipedia, navigating bridge of the Titanic (en.wikipedia.org), secondary",
+  "RAD": "Web page on the Titanic radio room, users.netinfo.com.au/anars, secondary"
+ }
+}

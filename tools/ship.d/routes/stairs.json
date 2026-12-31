@@ -1,0 +1,478 @@
+[
+ {
+  "name": "B to A forward starboard, out by the side opening",
+  "points": [
+   [
+    "B",
+    191,
+    33.3
+   ],
+   [
+    "B",
+    195.6,
+    33.3
+   ],
+   [
+    "A",
+    206.8,
+    33.3
+   ],
+   [
+    "A",
+    206.8,
+    40
+   ]
+  ]
+ },
+ {
+  "name": "A to Boat forward starboard, in by the open after end",
+  "points": [
+   [
+    "A",
+    206.8,
+    40
+   ],
+   [
+    "A",
+    220,
+    40
+   ],
+   [
+    "A",
+    217.8,
+    33.3
+   ],
+   [
+    "boat",
+    207.7,
+    33.3
+   ]
+  ]
+ },
+ {
+  "name": "B to A forward port, out by the side opening",
+  "points": [
+   [
+    "B",
+    191,
+    -33.3
+   ],
+   [
+    "B",
+    195.6,
+    -33.3
+   ],
+   [
+    "A",
+    206.8,
+    -33.3
+   ],
+   [
+    "A",
+    206.8,
+    -40
+   ]
+  ]
+ },
+ {
+  "name": "A to Boat forward port, in by the open after end",
+  "points": [
+   [
+    "A",
+    206.8,
+    -40
+   ],
+   [
+    "A",
+    220,
+    -40
+   ],
+   [
+    "A",
+    217.8,
+    -33.3
+   ],
+   [
+    "boat",
+    207.7,
+    -33.3
+   ]
+  ]
+ },
+ {
+  "name": "A to Boat amidships starboard",
+  "points": [
+   [
+    "A",
+    486.2,
+    22.0,
+    0
+   ],
+   [
+    "boat",
+    474.3,
+    22.0,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "well to forecastle starboard",
+  "why": "Start moved from X 133.7 to 137.5 for release 9, approved by the captain. The forecastle ladders are longer now and the old start stood inside them. Passes on r8e too.",
+  "points": [
+   [
+    "C",
+    137.5,
+    16.8,
+    0
+   ],
+   [
+    "B",
+    122.8,
+    16.8,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "after well to poop starboard",
+  "points": [
+   [
+    "C",
+    763.8,
+    22.8,
+    0
+   ],
+   [
+    "B",
+    777.7,
+    22.8,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "after well to B starboard",
+  "points": [
+   [
+    "C",
+    737.075,
+    23.797,
+    0
+   ],
+   [
+    "B",
+    731.151,
+    14.636,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "A to Boat amidships port",
+  "points": [
+   [
+    "A",
+    486.2,
+    -18.2,
+    0
+   ],
+   [
+    "boat",
+    474.3,
+    -18.2,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "well to forecastle port",
+  "why": "Start moved from X 133.7 to 137.5 for release 9, approved by the captain. The forecastle ladders are longer now and the old start stood inside them. Passes on r8e too.",
+  "points": [
+   [
+    "C",
+    137.5,
+    -18.2,
+    0
+   ],
+   [
+    "B",
+    122.8,
+    -18.2,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "after well to poop port",
+  "points": [
+   [
+    "C",
+    763.8,
+    -22.8,
+    0
+   ],
+   [
+    "B",
+    777.7,
+    -22.8,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "after well to B port",
+  "points": [
+   [
+    "C",
+    737.075,
+    -23.797,
+    0
+   ],
+   [
+    "B",
+    731.151,
+    -14.636,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "forward well to B",
+  "points": [
+   [
+    "C",
+    169.3,
+    -11.5,
+    0
+   ],
+   [
+    "B",
+    179.2,
+    -11.5,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "lounge or smoke roof ladder 568.7 starboard",
+  "points": [
+   [
+    "boat",
+    566.7,
+    16.2,
+    0
+   ],
+   [
+    "boat",
+    573.5,
+    16.2,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "smoke roof ladder 568.7 port",
+  "points": [
+   [
+    "boat",
+    566.7,
+    -17.2,
+    0
+   ],
+   [
+    "boat",
+    573.5,
+    -17.2,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "smoke roof ladder 639.9 starboard",
+  "points": [
+   [
+    "boat",
+    641.9,
+    15.8,
+    0
+   ],
+   [
+    "boat",
+    635.0,
+    15.8,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "smoke roof ladder 639.9 port",
+  "points": [
+   [
+    "boat",
+    641.9,
+    -16.25,
+    0
+   ],
+   [
+    "boat",
+    635.0,
+    -16.25,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "lounge roof ladder 408.4 starboard",
+  "points": [
+   [
+    "boat",
+    406.4,
+    22.0,
+    0
+   ],
+   [
+    "boat",
+    413.0,
+    22.0,
+    3.55
+   ]
+  ]
+ },
+ {
+  "name": "lounge roof ladder 469.5 port, athwart",
+  "points": [
+   [
+    "boat",
+    469.5,
+    -33.2,
+    0
+   ],
+   [
+    "boat",
+    469.5,
+    -26.6,
+    3.55
+   ]
+  ]
+ },
+ {
+  "name": "docking bridge ladder",
+  "points": [
+   [
+    "B",
+    855.0,
+    14.0,
+    0
+   ],
+   [
+    "B",
+    844.5,
+    14.0,
+    6.45
+   ]
+  ]
+ },
+ {
+  "name": "raised deck starboard side fore and aft",
+  "points": [
+   [
+    "boat",
+    574.0,
+    25.0,
+    2.7
+   ],
+   [
+    "boat",
+    634.0,
+    25.0,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "raised deck port side fore and aft",
+  "points": [
+   [
+    "boat",
+    574.0,
+    -25.0,
+    2.7
+   ],
+   [
+    "boat",
+    634.0,
+    -25.0,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "raised deck across abaft the casing",
+  "points": [
+   [
+    "boat",
+    620.0,
+    -25.0,
+    2.7
+   ],
+   [
+    "boat",
+    620.0,
+    25.0,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "raised deck across forward of the after ladders",
+  "points": [
+   [
+    "boat",
+    634.5,
+    -20.0,
+    2.7
+   ],
+   [
+    "boat",
+    634.5,
+    20.0,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "raised deck, forward ladder head to the starboard side",
+  "points": [
+   [
+    "boat",
+    573.5,
+    16.2,
+    2.7
+   ],
+   [
+    "boat",
+    574.0,
+    25.0,
+    2.7
+   ]
+  ]
+ },
+ {
+  "name": "raised deck, starboard side to the foot of the casing ladder",
+  "points": [
+   [
+    "boat",
+    621.0,
+    25.0,
+    2.7
+   ],
+   [
+    "boat",
+    618.0,
+    7.3,
+    2.7
+   ]
+  ]
+ }
+]

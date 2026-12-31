@@ -1,0 +1,54 @@
+{
+ "image": "../work/saloon-elev-src.png",
+ "view": "ROOM-saloon/ELEV-aft",
+ "model": "affine",
+ "origin": [
+  10,
+  0
+ ],
+ "extent": [
+  10,
+  0,
+  34,
+  10
+ ],
+ "points": [
+  {
+   "name": "door, inboard jamb, floor",
+   "px": [
+    585,
+    400
+   ],
+   "ship": [
+    11.1,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "door, outboard jamb, floor",
+   "px": [
+    400,
+    400
+   ],
+   "ship": [
+    17.9,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "ceiling over the door",
+   "px": [
+    400,
+    125
+   ],
+   "ship": [
+    17.9,
+    10
+   ],
+   "check": false
+  }
+ ],
+ "note": "Approximate wall grid. u is the distance from the centre line. Door width from Fig 76, height inferred. End and side of the saloon not settled. Expect +-20 percent. Image is sb-267.jpg cropped to [80, 780, 1700, 1450] and enlarged 1x."
+}

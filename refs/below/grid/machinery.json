@@ -1,0 +1,889 @@
+{
+"plate8:LP aft P": {
+"c": [
+576.4,
+-16.8
+],
+"dia": 9.2
+},
+"plate8:IP P": {
+"c": [
+561.1,
+-16.7
+],
+"dia": 8.7
+},
+"plate8:HP P": {
+"c": [
+541.0,
+-16.4
+],
+"dia": 6.2
+},
+"plate8:LP fwd P": {
+"c": [
+525.4,
+-16.2
+],
+"dia": 9.4
+},
+"plate8:LP aft S": {
+"c": [
+576.4,
+16.7
+],
+"dia": 9.2
+},
+"plate8:IP S": {
+"c": [
+561.2,
+16.7
+],
+"dia": 8.6
+},
+"plate8:HP S": {
+"c": [
+541.0,
+16.5
+],
+"dia": 6.1
+},
+"plate8:LP fwd S": {
+"c": [
+525.5,
+16.4
+],
+"dia": 9.2
+},
+"plate8:IP valve P": [
+553.9,
+-16.5
+],
+"plate8:HP valve P": [
+548.0,
+-16.5
+],
+"plate8:LP aft valves P": [
+569.5,
+-16.6
+],
+"plate8:LP fwd valves P": [
+532.4,
+-16.3
+],
+"plate8:bedplate P": [
+519.6,
+581.8,
+-26.6,
+-6.9
+],
+"plate8:bedplate S": [
+519.9,
+581.9,
+6.7,
+26.5
+],
+"plate8:turbine casing": [
+604.0,
+627.9,
+-12.7,
+12.6
+],
+"plate8:turbine fwd bearing and thrust": [
+589.5,
+602.9,
+-4.0,
+3.6
+],
+"plate8:turbine aft bearing": [
+624.1,
+631.3,
+-4.8,
+4.6
+],
+"plate8:main condenser P": [
+611.8,
+629.6,
+-30.3,
+-16.0
+],
+"plate8:main condenser S": [
+611.8,
+629.4,
+15.6,
+30.1
+],
+"plate8:thrust block P": [
+585.9,
+608.2,
+-19.9,
+-14.0
+],
+"plate8:thrust block S": [
+586.0,
+608.1,
+14.3,
+19.7
+],
+"plate8:change valve P": {
+"c": [
+591.1,
+-8.1
+],
+"dia": 9.7
+},
+"plate8:change valve S": {
+"c": [
+591.3,
+8.3
+],
+"dia": 9.7
+},
+"plate8:air pump P aft": [
+627.7,
+-13.8
+],
+"plate8:air pump P fwd": [
+612.4,
+-13.8
+],
+"plate8:air pump S aft": [
+627.5,
+13.8
+],
+"plate8:air pump S fwd": [
+612.3,
+13.8
+],
+"plate8:circ pump P aft": [
+609.7,
+621.7,
+-36.6,
+-31.5
+],
+"plate8:circ pump P fwd": [
+595.9,
+608.0,
+-36.6,
+-31.6
+],
+"plate8:circ pump S aft": [
+609.8,
+621.7,
+31.6,
+36.5
+],
+"plate8:circ pump S fwd": [
+595.7,
+607.9,
+31.7,
+36.4
+],
+"plate8:feed tank P": [
+587.2,
+592.9,
+-29.6,
+-21.7
+],
+"plate8:feed tank S": [
+587.2,
+592.9,
+21.7,
+29.7
+],
+"plate8:evaporator 1": {
+"c": [
+635.5,
+21.8
+],
+"dia": 4.5
+},
+"plate8:evaporator 2": {
+"c": [
+635.5,
+28.8
+],
+"dia": 4.5
+},
+"plate8:evaporator 3": {
+"c": [
+635.5,
+34.9
+],
+"dia": 4.5
+},
+"plate8:refrigerating engine aft": [
+567.4,
+580.8,
+-36.9,
+-29.5
+],
+"plate8:refrigerating engine fwd": [
+550.6,
+564.3,
+-37.3,
+-29.9
+],
+"plate8:hotwell pump P1": [
+545.5,
+-39.7
+],
+"plate8:hotwell pump P2": [
+540.1,
+-39.8
+],
+"plate8:hotwell pump S1": [
+545.8,
+39.6
+],
+"plate8:hotwell pump S2": [
+540.4,
+39.9
+],
+"plate8:hotwell tank P": [
+540.5,
+544.5,
+-37.5,
+-34.6
+],
+"plate8:hotwell tank S": [
+540.8,
+544.9,
+34.5,
+37.5
+],
+"plate8:main feed pump P1": [
+535.7,
+-39.7
+],
+"plate8:main feed pump P2": [
+530.4,
+-39.7
+],
+"plate8:main feed pump P3": [
+524.2,
+-39.7
+],
+"plate8:main feed pump P4": [
+518.8,
+-39.8
+],
+"plate8:main feed pump S1": [
+536.1,
+39.5
+],
+"plate8:main feed pump S2": [
+530.9,
+39.5
+],
+"plate8:main feed pump S3": [
+524.7,
+39.5
+],
+"plate8:main feed pump S4": [
+519.5,
+39.5
+],
+"plate8:feed filters P": [
+517.2,
+523.5,
+-34.0,
+-28.3
+],
+"plate8:feed filters S": [
+517.3,
+523.7,
+28.3,
+34.0
+],
+"plate8:aux condenser": [
+549.2,
+560.6,
+37.6,
+42.7
+],
+"plate8:aux circ pump": [
+558.4,
+36.5
+],
+"plate8:aux air pump": [
+550.9,
+36.2
+],
+"plate8:aux pump S1": [
+578.8,
+30.7
+],
+"plate8:aux pump S2": [
+570.0,
+30.7
+],
+"plate8:aux pump S3": [
+562.2,
+29.6
+],
+"plate8:aux pump S4": [
+549.8,
+30.8
+],
+"plate8:aux pump S5": [
+578.9,
+38.6
+],
+"plate8:aux pump S6": [
+569.9,
+38.7
+],
+"plate8:small pump S1": [
+537.8,
+30.4
+],
+"plate8:small pump S2": [
+534.7,
+30.4
+],
+"plate8:small pump S3": [
+531.7,
+30.4
+],
+"plate8:pump P1": [
+545.9,
+-29.7
+],
+"plate8:pump P2": [
+531.9,
+-29.6
+],
+"plate8:pump P3": [
+566.1,
+-41.2
+],
+"plate8:turbine room pump 1": [
+598.6,
+-28.5
+],
+"plate8:turbine room pump 2": [
+598.5,
+-22.5
+],
+"plate8:turbine room pump 3": [
+598.6,
+22.6
+],
+"plate8:turbine room pump 4": [
+598.6,
+28.6
+],
+"plate8:contact heater": {
+"c": [
+519.6,
+0.0
+],
+"dia": 5.7
+},
+"plate8:main stop valve P": [
+519.3,
+-8.3
+],
+"plate8:main stop valve S": [
+519.4,
+8.5
+],
+"plate8:pillar 1": [
+564.8,
+0.1
+],
+"plate8:pillar 2": [
+549.7,
+0.0
+],
+"plate8:pillar 3": [
+534.7,
+0.1
+],
+"plate8:pillar 4": [
+564.6,
+-28.0
+],
+"plate8:pillar 5": [
+549.5,
+-28.0
+],
+"plate8:pillar 6": [
+534.5,
+-28.1
+],
+"plate8:pillar 7": [
+564.8,
+27.9
+],
+"plate8:pillar 8": [
+549.7,
+27.9
+],
+"plate8:pillar 9": [
+534.8,
+28.0
+],
+"plate8:pillar 10": [
+608.9,
+-31.8
+],
+"plate8:pillar 11": [
+605.9,
+-12.7
+],
+"plate8:pillar 12": [
+605.9,
+12.9
+],
+"plate8:pillar 13": [
+608.8,
+31.8
+],
+"plate8:exhaust pipe P": [
+526.9,
+582.1,
+-9.8,
+-5.4
+],
+"plate8:exhaust pipe S": [
+526.8,
+582.0,
+5.7,
+10.7
+],
+"plate8:bulkhead L": [
+585.2,
+0.2
+],
+"plate8:bulkhead M outboard P": [
+638.2,
+-27.1
+],
+"plate8:bulkhead M centre": [
+641.0,
+-0.0
+],
+"plate8:bulkhead K": [
+516.4,
+-0.1
+],
+"plate7:LP aft cyl": [
+566.7,
+581.3,
+33.9,
+42.9
+],
+"plate7:IP cyl": [
+551.7,
+565.4,
+33.5,
+42.9
+],
+"plate7:HP cyl": [
+537.8,
+550.3,
+33.5,
+42.8
+],
+"plate7:LP fwd cyl": [
+520.5,
+535.2,
+33.4,
+42.8
+],
+"plate7:crank line fwd": [
+520.5,
+12.2
+],
+"plate7:crank line aft": [
+584.0,
+12.5
+],
+"plate7:bedplate": [
+520.1,
+582.2,
+6.7,
+11.5
+],
+"plate7:working platform": [
+519.3,
+582.8,
+22.9,
+23.3
+],
+"plate7:change valve": [
+587.9,
+594.7,
+31.3,
+40.8
+],
+"plate7:emergency dynamo": [
+603.5,
+611.9,
+55.0,
+61.0
+],
+"plate7:direct contact heater": [
+516.3,
+522.2,
+54.6,
+66.3
+],
+"plate7:surface heater": [
+518.0,
+523.4,
+20.0,
+23.6
+],
+"plate7:turning wheel": {
+"c": [
+583.5,
+12.5
+],
+"dia": 10.2
+},
+"plate7:turbine casing": [
+604.7,
+628.8,
+17.9,
+29.5
+],
+"plate7:condenser exhaust trunk": [
+614.1,
+627.9,
+29.5,
+35.6
+],
+"plate7:gallery kitchen funnel duct": [
+593.0,
+596.4,
+66.0,
+93.3
+],
+"plate7:crane beam": [
+516.0,
+585.5,
+52.1,
+53.2
+],
+"plate7:shaft at M": [
+639.9,
+16.0
+],
+"plate7:line shaft at M": [
+638.2,
+13.2
+],
+"plate6:boiler BR1": [
+501.0,
+513.0,
+8.0,
+24.1
+],
+"plate6:boiler BR2": [
+441.1,
+461.6,
+7.8,
+24.2
+],
+"plate6:fan BR1": [
+505.2,
+40.7
+],
+"plate6:fan BR2": [
+440.5,
+41.5
+],
+"plate6:uptake BR1 foot": [
+501.2,
+28.5
+],
+"plate6:uptake BR2 foot": [
+439.1,
+28.0
+],
+"plate6:smoke box joint D deck": [
+472.0,
+491.8,
+53.6,
+54.2
+],
+"plate6:funnel casing inner": [
+472.3,
+491.7,
+54.2,
+95.4
+],
+"plate6:fan air shaft fwd": [
+464.6,
+469.2,
+55.1,
+95.3
+],
+"plate6:fan air shaft aft": [
+494.3,
+499.3,
+37.0,
+95.5
+],
+"plate6:bunker": [
+467.5,
+492.3,
+5.4,
+36.9
+],
+"plate6:pump room": [
+471.3,
+480.0,
+5.4,
+15.5
+],
+"plate6:bulkhead J": [
+479.9,
+21.0
+],
+"plate6:fidley opening at E between uptakes": [
+479.8,
+486.3,
+36.9,
+45.4
+],
+"fig44:boiler 1": {
+"c": [
+-34.3,
+15.9
+],
+"dia": 16.0
+},
+"fig44:boiler 2": {
+"c": [
+-17.1,
+15.8
+],
+"dia": 16.0
+},
+"fig44:boiler 3": {
+"c": [
+0.3,
+15.8
+],
+"dia": 16.0
+},
+"fig44:boiler 4": {
+"c": [
+17.5,
+15.7
+],
+"dia": 16.0
+},
+"fig44:boiler 5": {
+"c": [
+34.5,
+15.7
+],
+"dia": 16.0
+},
+"fig44:casing at C": [
+-9.9,
+9.6,
+54.7,
+73.3
+],
+"fig44:side bunker top": [
+35.8,
+43.4,
+28.9,
+36.0
+],
+"fig44:furnace low": {
+"c": [
+34.5,
+10.1
+],
+"dia": 4.3
+},
+"fig44:furnace inboard": {
+"c": [
+30.4,
+12.5
+],
+"dia": 4.3
+},
+"fig44:furnace outboard": {
+"c": [
+38.7,
+12.5
+],
+"dia": 4.3
+},
+"fig44:uptake foot": [
+36.8,
+24.0
+],
+"fig44:uptake at F deck": [
+21.1,
+36.1
+],
+"fig44:dining saloon wall": [
+19.9,
+40.4
+],
+"fig44:fan casing at D-E": [
+-6.8,
+6.8,
+47.4,
+53.4
+],
+"fig53:engine S axis at crank": [
+16.9,
+12.9
+],
+"fig53:engine P axis at crank": [
+-16.9,
+12.9
+],
+"fig53:cylinder S": [
+11.7,
+22.2,
+33.7,
+43.9
+],
+"fig53:cylinder P": [
+-22.0,
+-11.5,
+33.7,
+43.9
+],
+"fig53:exhaust pipe S": {
+"c": [
+7.7,
+39.0
+],
+"dia": 6.7
+},
+"fig53:exhaust pipe P": {
+"c": [
+-7.7,
+39.0
+],
+"dia": 6.7
+},
+"fig53:bedplate S": [
+6.9,
+26.7,
+7.2,
+11.9
+],
+"fig53:casing C-D": [
+-10.1,
+10.1,
+55.4,
+66.1
+],
+"fig53:casing D-E": [
+-22.6,
+22.6,
+46.2,
+55.4
+],
+"fig53:casing E-F": [
+-26.1,
+26.1,
+37.5,
+46.2
+],
+"fig53:casing F-G": [
+-28.2,
+28.1,
+29.1,
+37.5
+],
+"fig53:platform": [
+-0.0,
+12.1
+],
+"fig53:refrig engine": [
+-37.3,
+-30.0,
+11.9,
+18.9
+],
+"fig53:workshop flat P": [
+-36.3,
+21.1
+],
+"fig53:direct contact heater": [
+-2.8,
+2.8,
+56.0,
+67.4
+],
+"fig53:floor plates": [
+-0.2,
+12.1
+],
+"fig51:turbine axis": [
+-0.1,
+16.4
+],
+"fig51:turbine casing": [
+-10.4,
+10.5,
+6.2,
+29.5
+],
+"fig51:shaft P": [
+-17.3,
+13.0
+],
+"fig51:shaft S": [
+17.3,
+13.2
+],
+"fig51:condenser P": [
+-30.7,
+-17.2,
+14.6,
+35.6
+],
+"fig51:condenser S": [
+17.3,
+30.8,
+14.6,
+36.0
+],
+"fig51:emergency dynamo P": [
+-7.7,
+-4.5,
+56.4,
+62.1
+],
+"fig51:emergency dynamo S": [
+4.6,
+7.4,
+56.4,
+62.1
+],
+"fig51:casing C-E": [
+-10.1,
+10.2,
+46.8,
+66.6
+],
+"fig51:circulating engine P": [
+-36.7,
+-33.1,
+17.6,
+25.4
+],
+"fig51:change valve P": [
+-6.7,
+36.8
+],
+"fig51:change valve S": [
+7.0,
+36.8
+]
+}

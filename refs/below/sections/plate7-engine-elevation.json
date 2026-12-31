@@ -1,0 +1,134 @@
+{
+ "image": "plate7-engine-elevation.png",
+ "view": "PROFILE",
+ "model": "affine",
+ "extent": [
+  510,
+  -2,
+  645,
+  102
+ ],
+ "points": [
+  {
+   "name": "frame 53 L deck G",
+   "px": [
+    1789,
+    1884
+   ],
+   "ship": [
+    585,
+    29.7
+   ],
+   "check": false
+  },
+  {
+   "name": "boat 72",
+   "px": [
+    270,
+    169
+   ],
+   "ship": [
+    642,
+    93.53
+   ],
+   "check": false
+  },
+  {
+   "name": "boat 31",
+   "px": [
+    3604,
+    167
+   ],
+   "ship": [
+    519,
+    92.69
+   ],
+   "check": false
+  },
+  {
+   "name": "E 72",
+   "px": [
+    270,
+    1427
+   ],
+   "ship": [
+    642,
+    46.79
+   ],
+   "check": true
+  },
+  {
+   "name": "C 53",
+   "px": [
+    1796,
+    913
+   ],
+   "ship": [
+    585,
+    65.56
+   ],
+   "check": true
+  },
+  {
+   "name": "D 41",
+   "px": [
+    2769,
+    1202
+   ],
+   "ship": [
+    549,
+    54.92
+   ],
+   "check": true
+  },
+  {
+   "name": "E 31",
+   "px": [
+    3597,
+    1455
+   ],
+   "ship": [
+    519,
+    45.74
+   ],
+   "check": false
+  },
+  {
+   "name": "F 31",
+   "px": [
+    3597,
+    1686
+   ],
+   "ship": [
+    519,
+    37.24
+   ],
+   "check": true
+  },
+  {
+   "name": "tank top 31",
+   "px": [
+    3597,
+    2497
+   ],
+   "ship": [
+    519,
+    6.5
+   ],
+   "check": false
+  },
+  {
+   "name": "tank top 64",
+   "px": [
+    905,
+    2492
+   ],
+   "ship": [
+    618,
+    5.25
+   ],
+   "check": false
+  }
+ ],
+ "note": "Shipbuilder June 1911 Plate VII."
+}

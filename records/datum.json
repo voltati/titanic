@@ -1,0 +1,2190 @@
+{
+ "meta": {
+  "owner": "exterior",
+  "version": "0.6",
+  "generated": "2026-12-30T20:34",
+  "generator": "tools/make_datum.py",
+  "units": "ft from the foremost point of the stem for x, ft above base for z; *_m keys are metres",
+  "axes": "X aft of stem, Y to starboard, Z up",
+  "base_line": "Z=0 is the underside of the keel plating at the centre line amidships. The bottom rises towards the bilge (rise of floor), see hull section.",
+  "log": [
+   "0.1 first issue: frames from Read, decks from Wilding, sheer measured on the 1911 plan, bulkheads measured on the plan and snapped to a frame",
+   "0.2 sheer now from the British report and the builder body plan (was read off the 1911 sketch, 2 ft low at the bow). Bulkheads E to K moved by one frame",
+   "0.3 bulkhead frames corrected from the evidence found by below: D 77F, A 133F, B 113F, L 53A, M 72A, N 93A",
+   "0.4 funnels, masts, stairs, deck ends, expansion joints and boats measured on Shipbuilder 1911 Plates III and IV. Old values: funnels 249, 366, 483, 600, foremast 118, mainmast 728",
+   "0.5 funnel rim 173 changed to 165 ft: best fit of four photographs of Titanic, conf B, conflict with the 1911 drawing recorded. Mast trucks 239.5",
+   "0.6 bulkhead M given its step: 639 at the sides, 642 at the centre. Notes added on the names of the forward frames and on the 1 ft offset against the British report. No existing x value changed"
+  ]
+ },
+ "principal": {
+  "length_overall": {
+   "ft": 882.75,
+   "m": 269.0622,
+   "conf": "A",
+   "src": "British report, registered particulars; 882 ft 9 in. Plan measures 882.7"
+  },
+  "length_between_perpendiculars": {
+   "ft": 850,
+   "m": 259.08,
+   "conf": "A",
+   "src": "Harland & Wolff lines plan title, NMNI HOYFM.2010.73.12 (catalogue entry)"
+  },
+  "breadth_moulded": {
+   "ft": 92,
+   "m": 28.0416,
+   "conf": "A",
+   "src": "same NMNI title"
+  },
+  "breadth_extreme": {
+   "ft": 92.5,
+   "m": 28.194,
+   "conf": "A",
+   "src": "British report, 92 ft 6 in"
+  },
+  "depth_keel_to_C_side": {
+   "ft": 64.75,
+   "m": 19.7358,
+   "conf": "B",
+   "src": "British report: 64 ft 9 in, top of keel to top of beam at lowest point of sheer of C deck"
+  },
+  "stem_x": {
+   "ft": 0
+  },
+  "fore_perpendicular_x": {
+   "ft": 1.0,
+   "conf": "C",
+   "src": "Halpern, Stability and Trim: stem rakes 1 ft, FP meets it at E deck"
+  },
+  "midship_x": {
+   "ft": 426.0,
+   "conf": "C"
+  },
+  "aft_perpendicular_x": {
+   "ft": 851.0,
+   "conf": "C",
+   "src": "forward side of rudder post, Halpern"
+  },
+  "stern_end_x": {
+   "ft": 882.75,
+   "conf": "A"
+  }
+ },
+ "frames": {
+  "rule": "Numbered from amidships. nF is forward, nA is aft. Midship frame has no number (key MS).",
+  "spacing_in": {
+   "95F-111A": 36,
+   "107F-95F": 33,
+   "119F-107F": 30,
+   "134F-119F": 27,
+   "154F-134F": 24,
+   "111A-121A": 33,
+   "121A-133A": 30,
+   "133A-148A": 27,
+   "note": "154F-156F assumed 24"
+  },
+  "conf": "C",
+  "src": "Bob Read shell plating expansion, refs/exterior/cad/Titanic9.pdf. Sums to 421.75 ft at 154F and 424.25 ft at 148A, which fits 850 ft BP",
+  "naming_note": {
+   "conf": "D",
+   "text": "Two published Titanic plans number 1F and 1A next to each other, with no midship frame between them (records/rooms-spec.md). This table has one, MS. If those plans are right, every forward frame NAME here is one too low: the frame standing at x 306 is called 40F here and would be 41F, and the name 40F would belong at 309. Bulkhead positions do not depend on this. H to J is 60 ft in the British report and here, and moving the forward bulkheads 3 ft aft would make it 57.",
+   "use": "Place forward parts by x. A forward part known only by its frame number has an uncertainty of 3 ft, towards aft. After frames are not affected.",
+   "settled_by": "A builder frame plan that shows the numbers on both sides of amidships"
+  },
+  "table": {
+   "156F": {
+    "x_ft": 0.25,
+    "x_m": 0.0762
+   },
+   "155F": {
+    "x_ft": 2.25,
+    "x_m": 0.6858
+   },
+   "154F": {
+    "x_ft": 4.25,
+    "x_m": 1.2954
+   },
+   "153F": {
+    "x_ft": 6.25,
+    "x_m": 1.905
+   },
+   "152F": {
+    "x_ft": 8.25,
+    "x_m": 2.5146
+   },
+   "151F": {
+    "x_ft": 10.25,
+    "x_m": 3.1242
+   },
+   "150F": {
+    "x_ft": 12.25,
+    "x_m": 3.7338
+   },
+   "149F": {
+    "x_ft": 14.25,
+    "x_m": 4.3434
+   },
+   "148F": {
+    "x_ft": 16.25,
+    "x_m": 4.953
+   },
+   "147F": {
+    "x_ft": 18.25,
+    "x_m": 5.5626
+   },
+   "146F": {
+    "x_ft": 20.25,
+    "x_m": 6.1722
+   },
+   "145F": {
+    "x_ft": 22.25,
+    "x_m": 6.7818
+   },
+   "144F": {
+    "x_ft": 24.25,
+    "x_m": 7.3914
+   },
+   "143F": {
+    "x_ft": 26.25,
+    "x_m": 8.001
+   },
+   "142F": {
+    "x_ft": 28.25,
+    "x_m": 8.6106
+   },
+   "141F": {
+    "x_ft": 30.25,
+    "x_m": 9.2202
+   },
+   "140F": {
+    "x_ft": 32.25,
+    "x_m": 9.8298
+   },
+   "139F": {
+    "x_ft": 34.25,
+    "x_m": 10.4394
+   },
+   "138F": {
+    "x_ft": 36.25,
+    "x_m": 11.049
+   },
+   "137F": {
+    "x_ft": 38.25,
+    "x_m": 11.6586
+   },
+   "136F": {
+    "x_ft": 40.25,
+    "x_m": 12.2682
+   },
+   "135F": {
+    "x_ft": 42.25,
+    "x_m": 12.8778
+   },
+   "134F": {
+    "x_ft": 44.25,
+    "x_m": 13.4874
+   },
+   "133F": {
+    "x_ft": 46.5,
+    "x_m": 14.1732
+   },
+   "132F": {
+    "x_ft": 48.75,
+    "x_m": 14.859
+   },
+   "131F": {
+    "x_ft": 51.0,
+    "x_m": 15.5448
+   },
+   "130F": {
+    "x_ft": 53.25,
+    "x_m": 16.2306
+   },
+   "129F": {
+    "x_ft": 55.5,
+    "x_m": 16.9164
+   },
+   "128F": {
+    "x_ft": 57.75,
+    "x_m": 17.6022
+   },
+   "127F": {
+    "x_ft": 60.0,
+    "x_m": 18.288
+   },
+   "126F": {
+    "x_ft": 62.25,
+    "x_m": 18.9738
+   },
+   "125F": {
+    "x_ft": 64.5,
+    "x_m": 19.6596
+   },
+   "124F": {
+    "x_ft": 66.75,
+    "x_m": 20.3454
+   },
+   "123F": {
+    "x_ft": 69.0,
+    "x_m": 21.0312
+   },
+   "122F": {
+    "x_ft": 71.25,
+    "x_m": 21.717
+   },
+   "121F": {
+    "x_ft": 73.5,
+    "x_m": 22.4028
+   },
+   "120F": {
+    "x_ft": 75.75,
+    "x_m": 23.0886
+   },
+   "119F": {
+    "x_ft": 78.0,
+    "x_m": 23.7744
+   },
+   "118F": {
+    "x_ft": 80.5,
+    "x_m": 24.5364
+   },
+   "117F": {
+    "x_ft": 83.0,
+    "x_m": 25.2984
+   },
+   "116F": {
+    "x_ft": 85.5,
+    "x_m": 26.0604
+   },
+   "115F": {
+    "x_ft": 88.0,
+    "x_m": 26.8224
+   },
+   "114F": {
+    "x_ft": 90.5,
+    "x_m": 27.5844
+   },
+   "113F": {
+    "x_ft": 93.0,
+    "x_m": 28.3464
+   },
+   "112F": {
+    "x_ft": 95.5,
+    "x_m": 29.1084
+   },
+   "111F": {
+    "x_ft": 98.0,
+    "x_m": 29.8704
+   },
+   "110F": {
+    "x_ft": 100.5,
+    "x_m": 30.6324
+   },
+   "109F": {
+    "x_ft": 103.0,
+    "x_m": 31.3944
+   },
+   "108F": {
+    "x_ft": 105.5,
+    "x_m": 32.1564
+   },
+   "107F": {
+    "x_ft": 108.0,
+    "x_m": 32.9184
+   },
+   "106F": {
+    "x_ft": 110.75,
+    "x_m": 33.7566
+   },
+   "105F": {
+    "x_ft": 113.5,
+    "x_m": 34.5948
+   },
+   "104F": {
+    "x_ft": 116.25,
+    "x_m": 35.433
+   },
+   "103F": {
+    "x_ft": 119.0,
+    "x_m": 36.2712
+   },
+   "102F": {
+    "x_ft": 121.75,
+    "x_m": 37.1094
+   },
+   "101F": {
+    "x_ft": 124.5,
+    "x_m": 37.9476
+   },
+   "100F": {
+    "x_ft": 127.25,
+    "x_m": 38.7858
+   },
+   "99F": {
+    "x_ft": 130.0,
+    "x_m": 39.624
+   },
+   "98F": {
+    "x_ft": 132.75,
+    "x_m": 40.4622
+   },
+   "97F": {
+    "x_ft": 135.5,
+    "x_m": 41.3004
+   },
+   "96F": {
+    "x_ft": 138.25,
+    "x_m": 42.1386
+   },
+   "95F": {
+    "x_ft": 141.0,
+    "x_m": 42.9768
+   },
+   "94F": {
+    "x_ft": 144.0,
+    "x_m": 43.8912
+   },
+   "93F": {
+    "x_ft": 147.0,
+    "x_m": 44.8056
+   },
+   "92F": {
+    "x_ft": 150.0,
+    "x_m": 45.72
+   },
+   "91F": {
+    "x_ft": 153.0,
+    "x_m": 46.6344
+   },
+   "90F": {
+    "x_ft": 156.0,
+    "x_m": 47.5488
+   },
+   "89F": {
+    "x_ft": 159.0,
+    "x_m": 48.4632
+   },
+   "88F": {
+    "x_ft": 162.0,
+    "x_m": 49.3776
+   },
+   "87F": {
+    "x_ft": 165.0,
+    "x_m": 50.292
+   },
+   "86F": {
+    "x_ft": 168.0,
+    "x_m": 51.2064
+   },
+   "85F": {
+    "x_ft": 171.0,
+    "x_m": 52.1208
+   },
+   "84F": {
+    "x_ft": 174.0,
+    "x_m": 53.0352
+   },
+   "83F": {
+    "x_ft": 177.0,
+    "x_m": 53.9496
+   },
+   "82F": {
+    "x_ft": 180.0,
+    "x_m": 54.864
+   },
+   "81F": {
+    "x_ft": 183.0,
+    "x_m": 55.7784
+   },
+   "80F": {
+    "x_ft": 186.0,
+    "x_m": 56.6928
+   },
+   "79F": {
+    "x_ft": 189.0,
+    "x_m": 57.6072
+   },
+   "78F": {
+    "x_ft": 192.0,
+    "x_m": 58.5216
+   },
+   "77F": {
+    "x_ft": 195.0,
+    "x_m": 59.436
+   },
+   "76F": {
+    "x_ft": 198.0,
+    "x_m": 60.3504
+   },
+   "75F": {
+    "x_ft": 201.0,
+    "x_m": 61.2648
+   },
+   "74F": {
+    "x_ft": 204.0,
+    "x_m": 62.1792
+   },
+   "73F": {
+    "x_ft": 207.0,
+    "x_m": 63.0936
+   },
+   "72F": {
+    "x_ft": 210.0,
+    "x_m": 64.008
+   },
+   "71F": {
+    "x_ft": 213.0,
+    "x_m": 64.9224
+   },
+   "70F": {
+    "x_ft": 216.0,
+    "x_m": 65.8368
+   },
+   "69F": {
+    "x_ft": 219.0,
+    "x_m": 66.7512
+   },
+   "68F": {
+    "x_ft": 222.0,
+    "x_m": 67.6656
+   },
+   "67F": {
+    "x_ft": 225.0,
+    "x_m": 68.58
+   },
+   "66F": {
+    "x_ft": 228.0,
+    "x_m": 69.4944
+   },
+   "65F": {
+    "x_ft": 231.0,
+    "x_m": 70.4088
+   },
+   "64F": {
+    "x_ft": 234.0,
+    "x_m": 71.3232
+   },
+   "63F": {
+    "x_ft": 237.0,
+    "x_m": 72.2376
+   },
+   "62F": {
+    "x_ft": 240.0,
+    "x_m": 73.152
+   },
+   "61F": {
+    "x_ft": 243.0,
+    "x_m": 74.0664
+   },
+   "60F": {
+    "x_ft": 246.0,
+    "x_m": 74.9808
+   },
+   "59F": {
+    "x_ft": 249.0,
+    "x_m": 75.8952
+   },
+   "58F": {
+    "x_ft": 252.0,
+    "x_m": 76.8096
+   },
+   "57F": {
+    "x_ft": 255.0,
+    "x_m": 77.724
+   },
+   "56F": {
+    "x_ft": 258.0,
+    "x_m": 78.6384
+   },
+   "55F": {
+    "x_ft": 261.0,
+    "x_m": 79.5528
+   },
+   "54F": {
+    "x_ft": 264.0,
+    "x_m": 80.4672
+   },
+   "53F": {
+    "x_ft": 267.0,
+    "x_m": 81.3816
+   },
+   "52F": {
+    "x_ft": 270.0,
+    "x_m": 82.296
+   },
+   "51F": {
+    "x_ft": 273.0,
+    "x_m": 83.2104
+   },
+   "50F": {
+    "x_ft": 276.0,
+    "x_m": 84.1248
+   },
+   "49F": {
+    "x_ft": 279.0,
+    "x_m": 85.0392
+   },
+   "48F": {
+    "x_ft": 282.0,
+    "x_m": 85.9536
+   },
+   "47F": {
+    "x_ft": 285.0,
+    "x_m": 86.868
+   },
+   "46F": {
+    "x_ft": 288.0,
+    "x_m": 87.7824
+   },
+   "45F": {
+    "x_ft": 291.0,
+    "x_m": 88.6968
+   },
+   "44F": {
+    "x_ft": 294.0,
+    "x_m": 89.6112
+   },
+   "43F": {
+    "x_ft": 297.0,
+    "x_m": 90.5256
+   },
+   "42F": {
+    "x_ft": 300.0,
+    "x_m": 91.44
+   },
+   "41F": {
+    "x_ft": 303.0,
+    "x_m": 92.3544
+   },
+   "40F": {
+    "x_ft": 306.0,
+    "x_m": 93.2688
+   },
+   "39F": {
+    "x_ft": 309.0,
+    "x_m": 94.1832
+   },
+   "38F": {
+    "x_ft": 312.0,
+    "x_m": 95.0976
+   },
+   "37F": {
+    "x_ft": 315.0,
+    "x_m": 96.012
+   },
+   "36F": {
+    "x_ft": 318.0,
+    "x_m": 96.9264
+   },
+   "35F": {
+    "x_ft": 321.0,
+    "x_m": 97.8408
+   },
+   "34F": {
+    "x_ft": 324.0,
+    "x_m": 98.7552
+   },
+   "33F": {
+    "x_ft": 327.0,
+    "x_m": 99.6696
+   },
+   "32F": {
+    "x_ft": 330.0,
+    "x_m": 100.584
+   },
+   "31F": {
+    "x_ft": 333.0,
+    "x_m": 101.4984
+   },
+   "30F": {
+    "x_ft": 336.0,
+    "x_m": 102.4128
+   },
+   "29F": {
+    "x_ft": 339.0,
+    "x_m": 103.3272
+   },
+   "28F": {
+    "x_ft": 342.0,
+    "x_m": 104.2416
+   },
+   "27F": {
+    "x_ft": 345.0,
+    "x_m": 105.156
+   },
+   "26F": {
+    "x_ft": 348.0,
+    "x_m": 106.0704
+   },
+   "25F": {
+    "x_ft": 351.0,
+    "x_m": 106.9848
+   },
+   "24F": {
+    "x_ft": 354.0,
+    "x_m": 107.8992
+   },
+   "23F": {
+    "x_ft": 357.0,
+    "x_m": 108.8136
+   },
+   "22F": {
+    "x_ft": 360.0,
+    "x_m": 109.728
+   },
+   "21F": {
+    "x_ft": 363.0,
+    "x_m": 110.6424
+   },
+   "20F": {
+    "x_ft": 366.0,
+    "x_m": 111.5568
+   },
+   "19F": {
+    "x_ft": 369.0,
+    "x_m": 112.4712
+   },
+   "18F": {
+    "x_ft": 372.0,
+    "x_m": 113.3856
+   },
+   "17F": {
+    "x_ft": 375.0,
+    "x_m": 114.3
+   },
+   "16F": {
+    "x_ft": 378.0,
+    "x_m": 115.2144
+   },
+   "15F": {
+    "x_ft": 381.0,
+    "x_m": 116.1288
+   },
+   "14F": {
+    "x_ft": 384.0,
+    "x_m": 117.0432
+   },
+   "13F": {
+    "x_ft": 387.0,
+    "x_m": 117.9576
+   },
+   "12F": {
+    "x_ft": 390.0,
+    "x_m": 118.872
+   },
+   "11F": {
+    "x_ft": 393.0,
+    "x_m": 119.7864
+   },
+   "10F": {
+    "x_ft": 396.0,
+    "x_m": 120.7008
+   },
+   "9F": {
+    "x_ft": 399.0,
+    "x_m": 121.6152
+   },
+   "8F": {
+    "x_ft": 402.0,
+    "x_m": 122.5296
+   },
+   "7F": {
+    "x_ft": 405.0,
+    "x_m": 123.444
+   },
+   "6F": {
+    "x_ft": 408.0,
+    "x_m": 124.3584
+   },
+   "5F": {
+    "x_ft": 411.0,
+    "x_m": 125.2728
+   },
+   "4F": {
+    "x_ft": 414.0,
+    "x_m": 126.1872
+   },
+   "3F": {
+    "x_ft": 417.0,
+    "x_m": 127.1016
+   },
+   "2F": {
+    "x_ft": 420.0,
+    "x_m": 128.016
+   },
+   "1F": {
+    "x_ft": 423.0,
+    "x_m": 128.9304
+   },
+   "MS": {
+    "x_ft": 426.0,
+    "x_m": 129.8448
+   },
+   "1A": {
+    "x_ft": 429.0,
+    "x_m": 130.7592
+   },
+   "2A": {
+    "x_ft": 432.0,
+    "x_m": 131.6736
+   },
+   "3A": {
+    "x_ft": 435.0,
+    "x_m": 132.588
+   },
+   "4A": {
+    "x_ft": 438.0,
+    "x_m": 133.5024
+   },
+   "5A": {
+    "x_ft": 441.0,
+    "x_m": 134.4168
+   },
+   "6A": {
+    "x_ft": 444.0,
+    "x_m": 135.3312
+   },
+   "7A": {
+    "x_ft": 447.0,
+    "x_m": 136.2456
+   },
+   "8A": {
+    "x_ft": 450.0,
+    "x_m": 137.16
+   },
+   "9A": {
+    "x_ft": 453.0,
+    "x_m": 138.0744
+   },
+   "10A": {
+    "x_ft": 456.0,
+    "x_m": 138.9888
+   },
+   "11A": {
+    "x_ft": 459.0,
+    "x_m": 139.9032
+   },
+   "12A": {
+    "x_ft": 462.0,
+    "x_m": 140.8176
+   },
+   "13A": {
+    "x_ft": 465.0,
+    "x_m": 141.732
+   },
+   "14A": {
+    "x_ft": 468.0,
+    "x_m": 142.6464
+   },
+   "15A": {
+    "x_ft": 471.0,
+    "x_m": 143.5608
+   },
+   "16A": {
+    "x_ft": 474.0,
+    "x_m": 144.4752
+   },
+   "17A": {
+    "x_ft": 477.0,
+    "x_m": 145.3896
+   },
+   "18A": {
+    "x_ft": 480.0,
+    "x_m": 146.304
+   },
+   "19A": {
+    "x_ft": 483.0,
+    "x_m": 147.2184
+   },
+   "20A": {
+    "x_ft": 486.0,
+    "x_m": 148.1328
+   },
+   "21A": {
+    "x_ft": 489.0,
+    "x_m": 149.0472
+   },
+   "22A": {
+    "x_ft": 492.0,
+    "x_m": 149.9616
+   },
+   "23A": {
+    "x_ft": 495.0,
+    "x_m": 150.876
+   },
+   "24A": {
+    "x_ft": 498.0,
+    "x_m": 151.7904
+   },
+   "25A": {
+    "x_ft": 501.0,
+    "x_m": 152.7048
+   },
+   "26A": {
+    "x_ft": 504.0,
+    "x_m": 153.6192
+   },
+   "27A": {
+    "x_ft": 507.0,
+    "x_m": 154.5336
+   },
+   "28A": {
+    "x_ft": 510.0,
+    "x_m": 155.448
+   },
+   "29A": {
+    "x_ft": 513.0,
+    "x_m": 156.3624
+   },
+   "30A": {
+    "x_ft": 516.0,
+    "x_m": 157.2768
+   },
+   "31A": {
+    "x_ft": 519.0,
+    "x_m": 158.1912
+   },
+   "32A": {
+    "x_ft": 522.0,
+    "x_m": 159.1056
+   },
+   "33A": {
+    "x_ft": 525.0,
+    "x_m": 160.02
+   },
+   "34A": {
+    "x_ft": 528.0,
+    "x_m": 160.9344
+   },
+   "35A": {
+    "x_ft": 531.0,
+    "x_m": 161.8488
+   },
+   "36A": {
+    "x_ft": 534.0,
+    "x_m": 162.7632
+   },
+   "37A": {
+    "x_ft": 537.0,
+    "x_m": 163.6776
+   },
+   "38A": {
+    "x_ft": 540.0,
+    "x_m": 164.592
+   },
+   "39A": {
+    "x_ft": 543.0,
+    "x_m": 165.5064
+   },
+   "40A": {
+    "x_ft": 546.0,
+    "x_m": 166.4208
+   },
+   "41A": {
+    "x_ft": 549.0,
+    "x_m": 167.3352
+   },
+   "42A": {
+    "x_ft": 552.0,
+    "x_m": 168.2496
+   },
+   "43A": {
+    "x_ft": 555.0,
+    "x_m": 169.164
+   },
+   "44A": {
+    "x_ft": 558.0,
+    "x_m": 170.0784
+   },
+   "45A": {
+    "x_ft": 561.0,
+    "x_m": 170.9928
+   },
+   "46A": {
+    "x_ft": 564.0,
+    "x_m": 171.9072
+   },
+   "47A": {
+    "x_ft": 567.0,
+    "x_m": 172.8216
+   },
+   "48A": {
+    "x_ft": 570.0,
+    "x_m": 173.736
+   },
+   "49A": {
+    "x_ft": 573.0,
+    "x_m": 174.6504
+   },
+   "50A": {
+    "x_ft": 576.0,
+    "x_m": 175.5648
+   },
+   "51A": {
+    "x_ft": 579.0,
+    "x_m": 176.4792
+   },
+   "52A": {
+    "x_ft": 582.0,
+    "x_m": 177.3936
+   },
+   "53A": {
+    "x_ft": 585.0,
+    "x_m": 178.308
+   },
+   "54A": {
+    "x_ft": 588.0,
+    "x_m": 179.2224
+   },
+   "55A": {
+    "x_ft": 591.0,
+    "x_m": 180.1368
+   },
+   "56A": {
+    "x_ft": 594.0,
+    "x_m": 181.0512
+   },
+   "57A": {
+    "x_ft": 597.0,
+    "x_m": 181.9656
+   },
+   "58A": {
+    "x_ft": 600.0,
+    "x_m": 182.88
+   },
+   "59A": {
+    "x_ft": 603.0,
+    "x_m": 183.7944
+   },
+   "60A": {
+    "x_ft": 606.0,
+    "x_m": 184.7088
+   },
+   "61A": {
+    "x_ft": 609.0,
+    "x_m": 185.6232
+   },
+   "62A": {
+    "x_ft": 612.0,
+    "x_m": 186.5376
+   },
+   "63A": {
+    "x_ft": 615.0,
+    "x_m": 187.452
+   },
+   "64A": {
+    "x_ft": 618.0,
+    "x_m": 188.3664
+   },
+   "65A": {
+    "x_ft": 621.0,
+    "x_m": 189.2808
+   },
+   "66A": {
+    "x_ft": 624.0,
+    "x_m": 190.1952
+   },
+   "67A": {
+    "x_ft": 627.0,
+    "x_m": 191.1096
+   },
+   "68A": {
+    "x_ft": 630.0,
+    "x_m": 192.024
+   },
+   "69A": {
+    "x_ft": 633.0,
+    "x_m": 192.9384
+   },
+   "70A": {
+    "x_ft": 636.0,
+    "x_m": 193.8528
+   },
+   "71A": {
+    "x_ft": 639.0,
+    "x_m": 194.7672
+   },
+   "72A": {
+    "x_ft": 642.0,
+    "x_m": 195.6816
+   },
+   "73A": {
+    "x_ft": 645.0,
+    "x_m": 196.596
+   },
+   "74A": {
+    "x_ft": 648.0,
+    "x_m": 197.5104
+   },
+   "75A": {
+    "x_ft": 651.0,
+    "x_m": 198.4248
+   },
+   "76A": {
+    "x_ft": 654.0,
+    "x_m": 199.3392
+   },
+   "77A": {
+    "x_ft": 657.0,
+    "x_m": 200.2536
+   },
+   "78A": {
+    "x_ft": 660.0,
+    "x_m": 201.168
+   },
+   "79A": {
+    "x_ft": 663.0,
+    "x_m": 202.0824
+   },
+   "80A": {
+    "x_ft": 666.0,
+    "x_m": 202.9968
+   },
+   "81A": {
+    "x_ft": 669.0,
+    "x_m": 203.9112
+   },
+   "82A": {
+    "x_ft": 672.0,
+    "x_m": 204.8256
+   },
+   "83A": {
+    "x_ft": 675.0,
+    "x_m": 205.74
+   },
+   "84A": {
+    "x_ft": 678.0,
+    "x_m": 206.6544
+   },
+   "85A": {
+    "x_ft": 681.0,
+    "x_m": 207.5688
+   },
+   "86A": {
+    "x_ft": 684.0,
+    "x_m": 208.4832
+   },
+   "87A": {
+    "x_ft": 687.0,
+    "x_m": 209.3976
+   },
+   "88A": {
+    "x_ft": 690.0,
+    "x_m": 210.312
+   },
+   "89A": {
+    "x_ft": 693.0,
+    "x_m": 211.2264
+   },
+   "90A": {
+    "x_ft": 696.0,
+    "x_m": 212.1408
+   },
+   "91A": {
+    "x_ft": 699.0,
+    "x_m": 213.0552
+   },
+   "92A": {
+    "x_ft": 702.0,
+    "x_m": 213.9696
+   },
+   "93A": {
+    "x_ft": 705.0,
+    "x_m": 214.884
+   },
+   "94A": {
+    "x_ft": 708.0,
+    "x_m": 215.7984
+   },
+   "95A": {
+    "x_ft": 711.0,
+    "x_m": 216.7128
+   },
+   "96A": {
+    "x_ft": 714.0,
+    "x_m": 217.6272
+   },
+   "97A": {
+    "x_ft": 717.0,
+    "x_m": 218.5416
+   },
+   "98A": {
+    "x_ft": 720.0,
+    "x_m": 219.456
+   },
+   "99A": {
+    "x_ft": 723.0,
+    "x_m": 220.3704
+   },
+   "100A": {
+    "x_ft": 726.0,
+    "x_m": 221.2848
+   },
+   "101A": {
+    "x_ft": 729.0,
+    "x_m": 222.1992
+   },
+   "102A": {
+    "x_ft": 732.0,
+    "x_m": 223.1136
+   },
+   "103A": {
+    "x_ft": 735.0,
+    "x_m": 224.028
+   },
+   "104A": {
+    "x_ft": 738.0,
+    "x_m": 224.9424
+   },
+   "105A": {
+    "x_ft": 741.0,
+    "x_m": 225.8568
+   },
+   "106A": {
+    "x_ft": 744.0,
+    "x_m": 226.7712
+   },
+   "107A": {
+    "x_ft": 747.0,
+    "x_m": 227.6856
+   },
+   "108A": {
+    "x_ft": 750.0,
+    "x_m": 228.6
+   },
+   "109A": {
+    "x_ft": 753.0,
+    "x_m": 229.5144
+   },
+   "110A": {
+    "x_ft": 756.0,
+    "x_m": 230.4288
+   },
+   "111A": {
+    "x_ft": 759.0,
+    "x_m": 231.3432
+   },
+   "112A": {
+    "x_ft": 761.75,
+    "x_m": 232.1814
+   },
+   "113A": {
+    "x_ft": 764.5,
+    "x_m": 233.0196
+   },
+   "114A": {
+    "x_ft": 767.25,
+    "x_m": 233.8578
+   },
+   "115A": {
+    "x_ft": 770.0,
+    "x_m": 234.696
+   },
+   "116A": {
+    "x_ft": 772.75,
+    "x_m": 235.5342
+   },
+   "117A": {
+    "x_ft": 775.5,
+    "x_m": 236.3724
+   },
+   "118A": {
+    "x_ft": 778.25,
+    "x_m": 237.2106
+   },
+   "119A": {
+    "x_ft": 781.0,
+    "x_m": 238.0488
+   },
+   "120A": {
+    "x_ft": 783.75,
+    "x_m": 238.887
+   },
+   "121A": {
+    "x_ft": 786.5,
+    "x_m": 239.7252
+   },
+   "122A": {
+    "x_ft": 789.0,
+    "x_m": 240.4872
+   },
+   "123A": {
+    "x_ft": 791.5,
+    "x_m": 241.2492
+   },
+   "124A": {
+    "x_ft": 794.0,
+    "x_m": 242.0112
+   },
+   "125A": {
+    "x_ft": 796.5,
+    "x_m": 242.7732
+   },
+   "126A": {
+    "x_ft": 799.0,
+    "x_m": 243.5352
+   },
+   "127A": {
+    "x_ft": 801.5,
+    "x_m": 244.2972
+   },
+   "128A": {
+    "x_ft": 804.0,
+    "x_m": 245.0592
+   },
+   "129A": {
+    "x_ft": 806.5,
+    "x_m": 245.8212
+   },
+   "130A": {
+    "x_ft": 809.0,
+    "x_m": 246.5832
+   },
+   "131A": {
+    "x_ft": 811.5,
+    "x_m": 247.3452
+   },
+   "132A": {
+    "x_ft": 814.0,
+    "x_m": 248.1072
+   },
+   "133A": {
+    "x_ft": 816.5,
+    "x_m": 248.8692
+   },
+   "134A": {
+    "x_ft": 818.75,
+    "x_m": 249.555
+   },
+   "135A": {
+    "x_ft": 821.0,
+    "x_m": 250.2408
+   },
+   "136A": {
+    "x_ft": 823.25,
+    "x_m": 250.9266
+   },
+   "137A": {
+    "x_ft": 825.5,
+    "x_m": 251.6124
+   },
+   "138A": {
+    "x_ft": 827.75,
+    "x_m": 252.2982
+   },
+   "139A": {
+    "x_ft": 830.0,
+    "x_m": 252.984
+   },
+   "140A": {
+    "x_ft": 832.25,
+    "x_m": 253.6698
+   },
+   "141A": {
+    "x_ft": 834.5,
+    "x_m": 254.3556
+   },
+   "142A": {
+    "x_ft": 836.75,
+    "x_m": 255.0414
+   },
+   "143A": {
+    "x_ft": 839.0,
+    "x_m": 255.7272
+   },
+   "144A": {
+    "x_ft": 841.25,
+    "x_m": 256.413
+   },
+   "145A": {
+    "x_ft": 843.5,
+    "x_m": 257.0988
+   },
+   "146A": {
+    "x_ft": 845.75,
+    "x_m": 257.7846
+   },
+   "147A": {
+    "x_ft": 848.0,
+    "x_m": 258.4704
+   },
+   "148A": {
+    "x_ft": 850.25,
+    "x_m": 259.1562
+   }
+  }
+ },
+ "camber": {
+  "in": 3,
+  "m": 0.0762,
+  "per": "full breadth of 92 ft on every deck, parabolic: z(y)=z_centre-0.25*(y/46)^2 ft",
+  "conf": "A",
+  "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+ },
+ "tween_heights_ft": {
+  "orlop-G": 8,
+  "G-F": 8,
+  "F-E": 8.5,
+  "E-D": 9,
+  "D-C": 10.5,
+  "C-B": 9,
+  "B-A": 9,
+  "A-boat": 9.5,
+  "D-C_fore_end": 9,
+  "D-C_after_end": 9.5,
+  "conf": "A",
+  "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt; ends from British report, D deck"
+ },
+ "decks_amidships": {
+  "boat": {
+   "name": "Boat deck",
+   "z_side_ft": 92.25,
+   "z_centre_ft": 92.5,
+   "z_side_m": 28.1178,
+   "z_centre_m": 28.194,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  },
+  "A": {
+   "name": "Promenade (A)",
+   "z_side_ft": 82.75,
+   "z_centre_ft": 83.0,
+   "z_side_m": 25.2222,
+   "z_centre_m": 25.2984,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  },
+  "B": {
+   "name": "Bridge deck (B), also forecastle and poop deck level",
+   "z_side_ft": 73.75,
+   "z_centre_ft": 74.0,
+   "z_side_m": 22.479,
+   "z_centre_m": 22.5552,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  },
+  "C": {
+   "name": "Shelter (C)",
+   "z_side_ft": 64.75,
+   "z_centre_ft": 65.0,
+   "z_side_m": 19.7358,
+   "z_centre_m": 19.812,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  },
+  "D": {
+   "name": "Saloon (D)",
+   "z_side_ft": 54.25,
+   "z_centre_ft": 54.5,
+   "z_side_m": 16.5354,
+   "z_centre_m": 16.6116,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  },
+  "E": {
+   "name": "Upper (E)",
+   "z_side_ft": 45.25,
+   "z_centre_ft": 45.5,
+   "z_side_m": 13.7922,
+   "z_centre_m": 13.8684,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  },
+  "F": {
+   "name": "Middle (F)",
+   "z_side_ft": 36.75,
+   "z_centre_ft": 37.0,
+   "z_side_m": 11.2014,
+   "z_centre_m": 11.2776,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  },
+  "G": {
+   "name": "Lower (G)",
+   "z_side_ft": 28.75,
+   "z_centre_ft": 29.0,
+   "z_side_m": 8.763,
+   "z_centre_m": 8.8392,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  },
+  "orlop": {
+   "name": "Orlop",
+   "z_side_ft": 20.75,
+   "z_centre_ft": 21.0,
+   "z_side_m": 6.3246,
+   "z_centre_m": 6.4008,
+   "conf": "A",
+   "src": "BOT inquiry Day 18, Wilding Q19802-19811, 19839, refs/exterior/text/w1.txt"
+  }
+ },
+ "tank_top": {
+  "z_centre_ft": 5.25,
+  "z_centre_m": 1.6002,
+  "z_engine_room_ft": 6.5,
+  "conf": "A",
+  "src": "British report, Structure: 63 in, 78 in under the reciprocating engines"
+ },
+ "sheer": {
+  "rule": "z_side(deck,x)=z_side_amidships+sheer. sheer=k*((x-426)/425)^2. CBA (C, B, A, boat, forecastle, poop): k 11.5 forward, 4.0 aft. DEFG: k 13.0 forward, 5.0 aft",
+  "k": {
+   "CBA": {
+    "fwd": 11.5,
+    "aft": 4.0
+   },
+   "DEFG": {
+    "fwd": 13.0,
+    "aft": 5.0
+   }
+  },
+  "table": [
+   {
+    "x_ft": 0,
+    "x_m": 0.0,
+    "sheer_CBA_ft": 11.55,
+    "sheer_DEFG_ft": 13.06,
+    "sheer_CBA_m": 3.5217,
+    "sheer_DEFG_m": 3.9811
+   },
+   {
+    "x_ft": 1,
+    "x_m": 0.3048,
+    "sheer_CBA_ft": 11.5,
+    "sheer_DEFG_ft": 13.0,
+    "sheer_CBA_m": 3.5052,
+    "sheer_DEFG_m": 3.9624
+   },
+   {
+    "x_ft": 25,
+    "x_m": 7.62,
+    "sheer_CBA_ft": 10.24,
+    "sheer_DEFG_ft": 11.57,
+    "sheer_CBA_m": 3.1205,
+    "sheer_DEFG_m": 3.5275
+   },
+   {
+    "x_ft": 50,
+    "x_m": 15.24,
+    "sheer_CBA_ft": 9.0,
+    "sheer_DEFG_ft": 10.18,
+    "sheer_CBA_m": 2.7435,
+    "sheer_DEFG_m": 3.1014
+   },
+   {
+    "x_ft": 75,
+    "x_m": 22.86,
+    "sheer_CBA_ft": 7.84,
+    "sheer_DEFG_ft": 8.87,
+    "sheer_CBA_m": 2.3908,
+    "sheer_DEFG_m": 2.7027
+   },
+   {
+    "x_ft": 100,
+    "x_m": 30.48,
+    "sheer_CBA_ft": 6.77,
+    "sheer_DEFG_ft": 7.65,
+    "sheer_CBA_m": 2.0624,
+    "sheer_DEFG_m": 2.3314
+   },
+   {
+    "x_ft": 125,
+    "x_m": 38.1,
+    "sheer_CBA_ft": 5.77,
+    "sheer_DEFG_ft": 6.52,
+    "sheer_CBA_m": 1.7582,
+    "sheer_DEFG_m": 1.9875
+   },
+   {
+    "x_ft": 150,
+    "x_m": 45.72,
+    "sheer_CBA_ft": 4.85,
+    "sheer_DEFG_ft": 5.48,
+    "sheer_CBA_m": 1.4783,
+    "sheer_DEFG_m": 1.6711
+   },
+   {
+    "x_ft": 175,
+    "x_m": 53.34,
+    "sheer_CBA_ft": 4.01,
+    "sheer_DEFG_ft": 4.53,
+    "sheer_CBA_m": 1.2226,
+    "sheer_DEFG_m": 1.3821
+   },
+   {
+    "x_ft": 200,
+    "x_m": 60.96,
+    "sheer_CBA_ft": 3.25,
+    "sheer_DEFG_ft": 3.68,
+    "sheer_CBA_m": 0.9912,
+    "sheer_DEFG_m": 1.1205
+   },
+   {
+    "x_ft": 225,
+    "x_m": 68.58,
+    "sheer_CBA_ft": 2.57,
+    "sheer_DEFG_ft": 2.91,
+    "sheer_CBA_m": 0.784,
+    "sheer_DEFG_m": 0.8863
+   },
+   {
+    "x_ft": 250,
+    "x_m": 76.2,
+    "sheer_CBA_ft": 1.97,
+    "sheer_DEFG_ft": 2.23,
+    "sheer_CBA_m": 0.6011,
+    "sheer_DEFG_m": 0.6795
+   },
+   {
+    "x_ft": 275,
+    "x_m": 83.82,
+    "sheer_CBA_ft": 1.45,
+    "sheer_DEFG_ft": 1.64,
+    "sheer_CBA_m": 0.4425,
+    "sheer_DEFG_m": 0.5002
+   },
+   {
+    "x_ft": 300,
+    "x_m": 91.44,
+    "sheer_CBA_ft": 1.01,
+    "sheer_DEFG_ft": 1.14,
+    "sheer_CBA_m": 0.3081,
+    "sheer_DEFG_m": 0.3483
+   },
+   {
+    "x_ft": 325,
+    "x_m": 99.06,
+    "sheer_CBA_ft": 0.65,
+    "sheer_DEFG_ft": 0.73,
+    "sheer_CBA_m": 0.198,
+    "sheer_DEFG_m": 0.2238
+   },
+   {
+    "x_ft": 350,
+    "x_m": 106.68,
+    "sheer_CBA_ft": 0.37,
+    "sheer_DEFG_ft": 0.42,
+    "sheer_CBA_m": 0.1121,
+    "sheer_DEFG_m": 0.1267
+   },
+   {
+    "x_ft": 375,
+    "x_m": 114.3,
+    "sheer_CBA_ft": 0.17,
+    "sheer_DEFG_ft": 0.19,
+    "sheer_CBA_m": 0.0505,
+    "sheer_DEFG_m": 0.0571
+   },
+   {
+    "x_ft": 400,
+    "x_m": 121.92,
+    "sheer_CBA_ft": 0.04,
+    "sheer_DEFG_ft": 0.05,
+    "sheer_CBA_m": 0.0131,
+    "sheer_DEFG_m": 0.0148
+   },
+   {
+    "x_ft": 425,
+    "x_m": 129.54,
+    "sheer_CBA_ft": 0.0,
+    "sheer_DEFG_ft": 0.0,
+    "sheer_CBA_m": 0.0,
+    "sheer_DEFG_m": 0.0
+   },
+   {
+    "x_ft": 426,
+    "x_m": 129.8448,
+    "sheer_CBA_ft": 0.0,
+    "sheer_DEFG_ft": 0.0,
+    "sheer_CBA_m": 0.0,
+    "sheer_DEFG_m": 0.0
+   },
+   {
+    "x_ft": 450,
+    "x_m": 137.16,
+    "sheer_CBA_ft": 0.01,
+    "sheer_DEFG_ft": 0.02,
+    "sheer_CBA_m": 0.0039,
+    "sheer_DEFG_m": 0.0049
+   },
+   {
+    "x_ft": 475,
+    "x_m": 144.78,
+    "sheer_CBA_ft": 0.05,
+    "sheer_DEFG_ft": 0.07,
+    "sheer_CBA_m": 0.0162,
+    "sheer_DEFG_m": 0.0203
+   },
+   {
+    "x_ft": 500,
+    "x_m": 152.4,
+    "sheer_CBA_ft": 0.12,
+    "sheer_DEFG_ft": 0.15,
+    "sheer_CBA_m": 0.037,
+    "sheer_DEFG_m": 0.0462
+   },
+   {
+    "x_ft": 525,
+    "x_m": 160.02,
+    "sheer_CBA_ft": 0.22,
+    "sheer_DEFG_ft": 0.27,
+    "sheer_CBA_m": 0.0662,
+    "sheer_DEFG_m": 0.0827
+   },
+   {
+    "x_ft": 550,
+    "x_m": 167.64,
+    "sheer_CBA_ft": 0.34,
+    "sheer_DEFG_ft": 0.43,
+    "sheer_CBA_m": 0.1038,
+    "sheer_DEFG_m": 0.1297
+   },
+   {
+    "x_ft": 575,
+    "x_m": 175.26,
+    "sheer_CBA_ft": 0.49,
+    "sheer_DEFG_ft": 0.61,
+    "sheer_CBA_m": 0.1499,
+    "sheer_DEFG_m": 0.1873
+   },
+   {
+    "x_ft": 600,
+    "x_m": 182.88,
+    "sheer_CBA_ft": 0.67,
+    "sheer_DEFG_ft": 0.84,
+    "sheer_CBA_m": 0.2044,
+    "sheer_DEFG_m": 0.2554
+   },
+   {
+    "x_ft": 625,
+    "x_m": 190.5,
+    "sheer_CBA_ft": 0.88,
+    "sheer_DEFG_ft": 1.1,
+    "sheer_CBA_m": 0.2673,
+    "sheer_DEFG_m": 0.3341
+   },
+   {
+    "x_ft": 650,
+    "x_m": 198.12,
+    "sheer_CBA_ft": 1.11,
+    "sheer_DEFG_ft": 1.39,
+    "sheer_CBA_m": 0.3387,
+    "sheer_DEFG_m": 0.4234
+   },
+   {
+    "x_ft": 675,
+    "x_m": 205.74,
+    "sheer_CBA_ft": 1.37,
+    "sheer_DEFG_ft": 1.72,
+    "sheer_CBA_m": 0.4185,
+    "sheer_DEFG_m": 0.5231
+   },
+   {
+    "x_ft": 700,
+    "x_m": 213.36,
+    "sheer_CBA_ft": 1.66,
+    "sheer_DEFG_ft": 2.08,
+    "sheer_CBA_m": 0.5068,
+    "sheer_DEFG_m": 0.6334
+   },
+   {
+    "x_ft": 725,
+    "x_m": 220.98,
+    "sheer_CBA_ft": 1.98,
+    "sheer_DEFG_ft": 2.47,
+    "sheer_CBA_m": 0.6034,
+    "sheer_DEFG_m": 0.7543
+   },
+   {
+    "x_ft": 750,
+    "x_m": 228.6,
+    "sheer_CBA_ft": 2.32,
+    "sheer_DEFG_ft": 2.91,
+    "sheer_CBA_m": 0.7086,
+    "sheer_DEFG_m": 0.8857
+   },
+   {
+    "x_ft": 775,
+    "x_m": 236.22,
+    "sheer_CBA_ft": 2.7,
+    "sheer_DEFG_ft": 3.37,
+    "sheer_CBA_m": 0.8221,
+    "sheer_DEFG_m": 1.0277
+   },
+   {
+    "x_ft": 800,
+    "x_m": 243.84,
+    "sheer_CBA_ft": 3.1,
+    "sheer_DEFG_ft": 3.87,
+    "sheer_CBA_m": 0.9441,
+    "sheer_DEFG_m": 1.1802
+   },
+   {
+    "x_ft": 825,
+    "x_m": 251.46,
+    "sheer_CBA_ft": 3.53,
+    "sheer_DEFG_ft": 4.41,
+    "sheer_CBA_m": 1.0746,
+    "sheer_DEFG_m": 1.3432
+   },
+   {
+    "x_ft": 850,
+    "x_m": 259.08,
+    "sheer_CBA_ft": 3.98,
+    "sheer_DEFG_ft": 4.98,
+    "sheer_CBA_m": 1.2135,
+    "sheer_DEFG_m": 1.5168
+   },
+   {
+    "x_ft": 851,
+    "x_m": 259.3848,
+    "sheer_CBA_ft": 4.0,
+    "sheer_DEFG_ft": 5.0,
+    "sheer_CBA_m": 1.2192,
+    "sheer_DEFG_m": 1.524
+   },
+   {
+    "x_ft": 882.75,
+    "x_m": 269.0622,
+    "sheer_CBA_ft": 4.62,
+    "sheer_DEFG_ft": 5.77,
+    "sheer_CBA_m": 1.4082,
+    "sheer_DEFG_m": 1.7602
+   }
+  ],
+  "conf": "A at the ends and amidships, B between",
+  "src": "British report, \"The Titanic\", table of D, E and F heights at bow and stern (refs/exterior/text/titanicdesc.html). Shape: H&W body plan reproduced by Halpern gives C/B sheer 11.75 at FP, 9.6 at 35 ft, 7.9 at 71 ft, 6.5 at 106 ft, 5.5 at 142 ft: the parabola fits within 0.3 ft",
+  "conflict": "The small 1911 side plan draws about 2 ft less sheer at the bow (11.1 for D). The report and the builder lines agree with each other, so the plan was not followed. F at bow is printed 25 ft 6 in in the transcript, taken as a slip for 15 ft 6 in.",
+  "note": "Orlop and lower orlop do not follow DEFG exactly forward and aft. G at bow is about 7 ft 6 in above the 34 ft 7 in waterline (42.1 ft) per the report; the parabola gives 41.75."
+ },
+ "waterlines": {
+  "design_load": {
+   "z_ft": 34.583333333333336,
+   "z_m": 10.541,
+   "conf": "A",
+   "src": "34 ft 7 in, Wilding"
+  },
+  "southampton_10_april_1912": {
+   "fwd_ft": 33.666666666666664,
+   "aft_ft": 34.333333333333336,
+   "conf": "C",
+   "src": "commonly quoted departure draught. Not found in the inquiry texts on disk"
+  },
+  "14_april_1912": {
+   "fwd_ft": 30.75,
+   "aft_ft": 33.75,
+   "mean_ft": 32.25,
+   "mean_m": 9.8298,
+   "conf": "C",
+   "src": "Halpern, Stability and Trim; mean from Wilding"
+  }
+ },
+ "offset_against_british_report": {
+  "ft": 1.0,
+  "conf": "C",
+  "verdict": "Probably a real offset of about 1 ft in the frame table, not rounding. Not proven, so nothing was moved.",
+  "finding": "Counted from the forward perpendicular at x 1.0, the report puts bulkheads B to O exactly 1.0 ft further forward than this datum. The exceptions are the ends: A comes out 0.5 ft further aft, and P 1.5 ft further forward.",
+  "basis": [
+   "The offset is constant from B to O, so rounding does not build up along the ship. It enters between the forward perpendicular and B (91 ft in the report, 92 here) and leaves between O and the after perpendicular (93 against 92).",
+   "The 1911 side plan was scaled on the two perpendiculars only, not on bulkheads. Its 15 bulkheads average 1.1 ft forward of this datum and 0.1 ft forward of the report. Single readings scatter by about 1 ft, so this supports the report but does not prove it."
+  ],
+  "against": "The report prints whole feet. Rounding of the end compartments could still explain up to about 1 ft.",
+  "effect": "Bulkheads, frames, funnels, masts, stairs and houses were aligned with each other, so they would all move together by about 1 ft against the stem and stern. Distances between them do not change.",
+  "settled_by": "A dimensioned builder plan that gives a bulkhead distance from a perpendicular"
+ },
+ "bulkheads": [
+  {
+   "id": "A",
+   "frame": "133F",
+   "x_ft": 46.5,
+   "x_m": 14.1732,
+   "x_measured_on_plan_ft": 45.6,
+   "top_deck": "D",
+   "note": "lower part; the plan steps the upper part forward to x 34. Extends to C deck, watertight only to D. Weakest of the set: 134F or 132F also fit within 2.5 ft",
+   "conf": "C",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "B",
+   "frame": "113F",
+   "x_ft": 93.0,
+   "x_m": 28.3464,
+   "x_measured_on_plan_ft": 91.8,
+   "top_deck": "D",
+   "note": "lower part; the plan steps the upper part aft to x 99.9",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "C",
+   "frame": "94F",
+   "x_ft": 144.0,
+   "x_m": 43.8912,
+   "x_measured_on_plan_ft": 142.9,
+   "top_deck": "E",
+   "note": "",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "D",
+   "frame": "77F",
+   "x_ft": 195.0,
+   "x_m": 59.436,
+   "x_measured_on_plan_ft": 193.2,
+   "top_deck": "E",
+   "note": "fore end of boiler room 6. Conflict: Encyclopedia Titanica door analysis (seen as a search extract only) gives 78F, 192 ft",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "E",
+   "frame": "59F",
+   "x_ft": 249.0,
+   "x_m": 75.8952,
+   "x_measured_on_plan_ft": 248.4,
+   "top_deck": "E",
+   "note": "BR6/BR5",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "F",
+   "frame": "40F",
+   "x_ft": 306.0,
+   "x_m": 93.2688,
+   "x_measured_on_plan_ft": 305.5,
+   "top_deck": "E",
+   "note": "BR5/BR4",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft",
+   "by_deck": {
+    "F": {
+     "frame": "41F",
+     "x_ft": 303.0,
+     "x_measured_on_plan_ft": 302.9,
+     "x_m": 92.3544,
+     "conf": "B",
+     "src": "Measured by the hull thread on The Shipbuilder 1911 deck plates, 2026-12-30, and set to the nearest frame. Neighbouring bulkheads on the same plates read within about .5 ft of the datum. Olympic class plan, not confirmed for Titanic"
+    }
+   }
+  },
+  {
+   "id": "G",
+   "frame": "21F",
+   "x_ft": 363.0,
+   "x_m": 110.6424,
+   "x_measured_on_plan_ft": 362.9,
+   "top_deck": "E",
+   "note": "BR4/BR3",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft",
+   "by_deck": {
+    "F": {
+     "frame": "20F",
+     "x_ft": 366.0,
+     "x_measured_on_plan_ft": 365.5,
+     "x_m": 111.5568,
+     "conf": "B",
+     "src": "Measured by the hull thread on The Shipbuilder 1911 deck plates, 2026-12-30, and set to the nearest frame. Neighbouring bulkheads on the same plates read within about .5 ft of the datum. Olympic class plan, not confirmed for Titanic"
+    }
+   }
+  },
+  {
+   "id": "H",
+   "frame": "2F",
+   "x_ft": 420.0,
+   "x_m": 128.016,
+   "x_measured_on_plan_ft": 420.3,
+   "top_deck": "E",
+   "note": "BR3/BR2",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "J",
+   "frame": "18A",
+   "x_ft": 480.0,
+   "x_m": 146.304,
+   "x_measured_on_plan_ft": 480.5,
+   "top_deck": "E",
+   "note": "BR2/BR1, frame printed on Shipbuilder Plate VI",
+   "conf": "B",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "K",
+   "frame": "30A",
+   "x_ft": 516.0,
+   "x_m": 157.2768,
+   "x_measured_on_plan_ft": 513.5,
+   "top_deck": "D",
+   "note": "BR1/engine room, frame printed on Plate VII; double bottom boundary at 29A",
+   "conf": "B",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "L",
+   "frame": "53A",
+   "x_ft": 585.0,
+   "x_m": 178.308,
+   "x_measured_on_plan_ft": 582.4,
+   "top_deck": "D",
+   "note": "engine/turbine room, Plate VII",
+   "conf": "B",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "M",
+   "frame": "72A",
+   "x_ft": 642.0,
+   "x_m": 195.6816,
+   "x_measured_on_plan_ft": 640.1,
+   "top_deck": "D",
+   "note": "turbine/dynamo room, Plate VII. Stepped: x_ft is the centre part only, use steps. G deck plate reads about X 637, which is no frame and is left open",
+   "conf": "B",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft",
+   "x_side_ft": 639.0,
+   "x_side_m": 194.7672,
+   "steps": [
+    {
+     "y_from_ft": null,
+     "y_to_ft": -9,
+     "x_ft": 639.0,
+     "x_m": 194.7672,
+     "frame": "71A"
+    },
+    {
+     "y_from_ft": -9,
+     "y_to_ft": 11,
+     "x_ft": 642.0,
+     "x_m": 195.6816,
+     "frame": "72A"
+    },
+    {
+     "y_from_ft": 11,
+     "y_to_ft": null,
+     "x_ft": 639.0,
+     "x_m": 194.7672,
+     "frame": "71A"
+    }
+   ],
+   "steps_note": "None means out to the shell. The y values are approximate. Source: Plate VIII and the tank top plan, records/below-bulkhead-evidence.md",
+   "by_deck": {
+    "E": {
+     "frame": "72A",
+     "x_ft": 642.0,
+     "x_measured_on_plan_ft": 641.9,
+     "form": "straight",
+     "x_m": 195.6816,
+     "conf": "B",
+     "src": "Measured by the hull thread on The Shipbuilder 1911 deck plates, 2026-12-30, and set to the nearest frame. Neighbouring bulkheads on the same plates read within about .5 ft of the datum. Olympic class plan, not confirmed for Titanic"
+    },
+    "F": {
+     "frame": "72A",
+     "x_ft": 642.0,
+     "x_measured_on_plan_ft": 641.9,
+     "form": "straight",
+     "x_m": 195.6816,
+     "conf": "B",
+     "src": "Measured by the hull thread on The Shipbuilder 1911 deck plates, 2026-12-30, and set to the nearest frame. Neighbouring bulkheads on the same plates read within about .5 ft of the datum. Olympic class plan, not confirmed for Titanic"
+    }
+   }
+  },
+  {
+   "id": "N",
+   "frame": "93A",
+   "x_ft": 705.0,
+   "x_m": 214.884,
+   "x_measured_on_plan_ft": 703.4,
+   "top_deck": "D",
+   "note": "",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "O",
+   "frame": "111A",
+   "x_ft": 759.0,
+   "x_m": 231.3432,
+   "x_measured_on_plan_ft": 757.7,
+   "top_deck": "D",
+   "note": "",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  },
+  {
+   "id": "P",
+   "frame": "133A",
+   "x_ft": 816.5,
+   "x_m": 248.8692,
+   "x_measured_on_plan_ft": 815.6,
+   "top_deck": "D",
+   "note": "",
+   "conf": "A",
+   "src": "British report compartment lengths (46,45,51,51,54,57,57,57,60,36,69,57,63,54,57,36 ft) added from J=18A; Shipbuilder 1911 Plates VI to VIII; records/below-bulkhead-evidence.md; cross-check 1911 side plan refs/earlier-film/refship/plan.png, measured against its own waterline, 3.972 px per ft"
+  }
+ ],
+ "centre_lines": {
+  "method": "Measured on the Shipbuilder 1911 elevation (Plate III) after fitting its 15 bulkheads to this datum. Bulkhead residual 0.5 to 2.0 ft before a constant shift of 1.4 ft was removed, so expect 0.7 ft error. Olympic as first built: positions below are shared unless a note says otherwise.",
+  "funnels": [
+   {
+    "n": 1,
+    "x_at_boat_deck_ft": 245.6,
+    "x_m": 74.8589,
+    "conf": "B",
+    "src": "Shipbuilder 1911 Plate III, refs/below/plates/p317.png"
+   },
+   {
+    "n": 2,
+    "x_at_boat_deck_ft": 363.0,
+    "x_m": 110.6424,
+    "conf": "B",
+    "src": "Shipbuilder 1911 Plate III, refs/below/plates/p317.png"
+   },
+   {
+    "n": 3,
+    "x_at_boat_deck_ft": 481.4,
+    "x_m": 146.7307,
+    "conf": "B",
+    "src": "Shipbuilder 1911 Plate III, refs/below/plates/p317.png"
+   },
+   {
+    "n": 4,
+    "x_at_boat_deck_ft": 597.9,
+    "x_m": 182.2399,
+    "conf": "B",
+    "src": "Shipbuilder 1911 Plate III, refs/below/plates/p317.png"
+   }
+  ],
+  "funnel_rake": {
+   "in_per_ft": 2,
+   "deg": 9.46,
+   "conf": "B",
+   "src": "Shipbuilder 1911 text; the drawing measures 9.7 deg"
+  },
+  "funnel_rim_mean_z_ft": {
+   "ft": 165.0,
+   "m": 50.292,
+   "range_ft": [
+    163,
+    171
+   ],
+   "conf": "B",
+   "src": "Fit of four Titanic photographs of April 1912 (tools/exterior/heights.py). With both mast trucks held at the printed 205 ft above the average draught line (z 239.5) the best rim is 165 (Queenstown), 167 (port bow), 164 (stern), 165 (starboard bow), and 164 to 168 when the assumed stem head height is varied by 2 ft. Shipbuilder 1911 text: average funnel height 150 ft above the furnace bars, which gives about 161 to 163",
+   "conflict": "Plate III draws the rim at 173 and popular books print 175 ft from the keel. The photographs fit 173 only if the masts reach z 252, against the printed 239.5, and the fit is then worse (1.47 against 1.11 ft rms). With the masts left free the starboard bow photograph alone prefers 170, the other three 160 to 164. 173 was not followed."
+  },
+  "funnel_rim_centres_x_ft": [
+   257.3,
+   375.0,
+   493.5,
+   609.9
+  ],
+  "funnel_colour_line_mean_z_ft": {
+   "ft": 147.0,
+   "m": 44.8056,
+   "conf": "A",
+   "src": "photograph rms-titanic-3, measured 146.8, 147.3, 147.8, 145.9"
+  },
+  "foremast": {
+   "x_at_forecastle_deck_ft": 116.5,
+   "z_ft": 81.7,
+   "x_truck_ft": 142.0,
+   "z_truck_ft": 239.5,
+   "conf": "B",
+   "src": "Shipbuilder 1911 Plate III, refs/below/plates/p317.png; Shipbuilder text gives 205 ft above the average draught line"
+  },
+  "mainmast": {
+   "x_at_A_deck_house_ft": 713.9,
+   "z_ft": 85.5,
+   "x_foot_on_C_plan_ft": 708.6,
+   "x_truck_ft": 740.5,
+   "z_truck_ft": 239.5,
+   "conf": "B",
+   "src": "Shipbuilder 1911 Plate III, refs/below/plates/p317.png and Plate IV"
+  },
+  "mast_rake": {
+   "in_per_ft": 2,
+   "conf": "B",
+   "src": "Shipbuilder 1911"
+  },
+  "stairs": [
+   {
+    "name": "forward first class stair",
+    "x_ft": 317.5,
+    "x_m": 96.774,
+    "conf": "B",
+    "src": "Shipbuilder 1911 plans, 0.5 to 1 ft"
+   },
+   {
+    "name": "first class lifts",
+    "x_ft": 304.0,
+    "x_m": 92.6592,
+    "conf": "B",
+    "src": "Shipbuilder 1911 plans, 0.5 to 1 ft"
+   },
+   {
+    "name": "aft first class stair",
+    "x_ft": 551.5,
+    "x_m": 168.0972,
+    "conf": "B",
+    "src": "Shipbuilder 1911 plans, 0.5 to 1 ft"
+   },
+   {
+    "name": "second class forward stair, with lift",
+    "x_ft": 650.5,
+    "x_m": 198.2724,
+    "conf": "B",
+    "src": "Shipbuilder 1911 plans, 0.5 to 1 ft"
+   },
+   {
+    "name": "second class aft stair",
+    "x_ft": 725.0,
+    "x_m": 220.98,
+    "conf": "B",
+    "src": "Shipbuilder 1911 plans, 0.5 to 1 ft"
+   }
+  ],
+  "expansion_joints": [
+   {
+    "x_ft": 283.0,
+    "x_m": 86.2584,
+    "conf": "B",
+    "src": "Shipbuilder 1911 Plate III, refs/below/plates/p317.png"
+   },
+   {
+    "x_ft": 513.0,
+    "x_m": 156.3624,
+    "conf": "B",
+    "src": "Shipbuilder 1911 Plate III, refs/below/plates/p317.png"
+   }
+  ]
+ },
+ "deck_ends": {
+  "forecastle_after_end_x_ft": 125.0,
+  "B_front_x_ft": 177.0,
+  "A_and_bridge_front_x_ft": 185.5,
+  "boat_deck_after_end_x_ft": 688.0,
+  "B_after_end_x_ft": 721.0,
+  "A_deck_tongue_after_end_x_ft": 731.0,
+  "poop_front_x_ft": 775.5,
+  "conf": "B",
+  "src": "Shipbuilder 1911 Plates III and IV",
+  "conflict": "The text of the same source gives forecastle 128 ft, B deck 550 ft (drawing 544) and poop 106 ft. The drawing is used."
+ },
+ "lifeboats_x_centre_ft": {
+  "forward_group": [
+   230.5,
+   263.3,
+   296.6,
+   329.8
+  ],
+  "after_group": [
+   550.5,
+   584.3,
+   617.1,
+   650.0
+  ],
+  "numbers": "odd to starboard, even to port, counted from forward: 1 or 2 is the cutter, then 3,5,7 and 9,11,13,15 (4,6,8 and 10,12,14,16)",
+  "conf": "B",
+  "src": "Shipbuilder 1911 Plate III. Last value measured with less certainty"
+ }
+}

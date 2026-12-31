@@ -1,0 +1,90 @@
+{
+ "image": "../work/photo-reading.jpg",
+ "view": "ROOM-reading/ELEV-port",
+ "model": "affine",
+ "origin": [
+  373,
+  0
+ ],
+ "extent": [
+  374,
+  0,
+  414,
+  12.5
+ ],
+ "points": [
+  {
+   "name": "bow window aft, ceiling",
+   "px": [
+    586,
+    815
+   ],
+   "ship": [
+    408.4040050491371,
+    12.25
+   ],
+   "check": false
+  },
+  {
+   "name": "bow window middle, ceiling",
+   "px": [
+    728,
+    815
+   ],
+   "ship": [
+    401.55509442664487,
+    12.25
+   ],
+   "check": false
+  },
+  {
+   "name": "bow window fwd, ceiling",
+   "px": [
+    901,
+    815
+   ],
+   "ship": [
+    395.40863617569033,
+    12.25
+   ],
+   "check": false
+  },
+  {
+   "name": "recess window, floor",
+   "px": [
+    1188,
+    1085
+   ],
+   "ship": [
+    380.74494291984166,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "bow window aft, floor",
+   "px": [
+    586,
+    1085
+   ],
+   "ship": [
+    408.4040050491371,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "recess window, ceiling",
+   "px": [
+    1188,
+    790
+   ],
+   "ship": [
+    380.74494291984166,
+    12.25
+   ],
+   "check": true
+  }
+ ],
+ "note": "Approximate wall grid. Camera looks to port, aft at left. Window positions from Fig 80, height 12 ft 3 in from The Shipbuilder text. The bow is curved. Valid on the far window wall only."
+}

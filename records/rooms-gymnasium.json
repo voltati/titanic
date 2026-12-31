@@ -1,0 +1,261 @@
+{
+ "room": "gymnasium",
+ "title": "Gymnasium",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "boat",
+  "x_ft": [
+   343.7,
+   387.4
+  ],
+  "y_ft": [
+   10.8,
+   27.6
+  ],
+  "x_m": [
+   104.76,
+   118.08
+  ],
+  "y_m": [
+   3.29,
+   8.41
+  ],
+  "length_ft": 43.7,
+  "breadth_ft": 16.8,
+  "floor_z_ft_at_centre_line": 92.73,
+  "floor_z_m": 28.26,
+  "height_ft": 9.5,
+  "height_src": "SB"
+ },
+ "items": [
+  {
+   "id": "size",
+   "what": "44 x 18 x 9 ft 6 in",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "walls",
+   "what": "white painted oak panelling above a dark dado, small brackets under the beams",
+   "conf": "B",
+   "src": [
+    "GYMC",
+    "SB"
+   ]
+  },
+  {
+   "id": "windows",
+   "what": "eight large arched windows",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "conflict": "Bryant counts seven. The Shipbuilder count is used."
+  },
+  {
+   "id": "window-obscured",
+   "what": "obscured or leaded glass with small panes",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "maps",
+   "what": "large oak case on the inboard wall with a world route map and a lit section of the ship",
+   "conf": "B",
+   "src": [
+    "GYMC",
+    "SB"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "tiles with small dark diamonds at the corners",
+   "conf": "C",
+   "src": [
+    "GYMC"
+   ]
+  },
+  {
+   "id": "floor-colour",
+   "what": "white lino with brown diamonds",
+   "conf": "C",
+   "src": [
+    "BRY"
+   ],
+   "conflict": "Fig 90 looks like plain wood or lino to the eye."
+  },
+  {
+   "id": "columns",
+   "what": "three fluted oak columns on the centre line of the room",
+   "conf": "C",
+   "src": [
+    "GYMC"
+   ]
+  },
+  {
+   "id": "column-place",
+   "what": "column spacing about 11 ft",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Boat deck pillar plan"
+  },
+  {
+   "id": "door",
+   "what": "door aft of the entrance, on the forward end, starboard side",
+   "conf": "B",
+   "src": [
+    "GA"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "bulbs",
+   "what": "bare round glass bulbs in white fittings, three rows",
+   "conf": "C",
+   "src": [
+    "GYMC"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "bicycles",
+   "what": "two exercise bicycles side by side facing a large dial, inboard forward",
+   "conf": "C",
+   "src": [
+    "GYMC"
+   ],
+   "count": 2
+  },
+  {
+   "id": "rower",
+   "what": "rowing machine with two oars and sliding seat",
+   "conf": "C",
+   "src": [
+    "GYMC"
+   ],
+   "count": 1
+  },
+  {
+   "id": "horses",
+   "what": "saddle machines at the after end, two or three in view: the electric horse and camels",
+   "conf": "C",
+   "src": [
+    "GYMC",
+    "WFC"
+   ],
+   "count": 3
+  },
+  {
+   "id": "rub",
+   "what": "vibration and back rubbing machines along the window side",
+   "conf": "C",
+   "src": [
+    "GYMC"
+   ],
+   "count": 2
+  },
+  {
+   "id": "punch",
+   "what": "punch ball",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ],
+   "count": 1
+  },
+  {
+   "id": "bench",
+   "what": "slatted bench under the maps",
+   "conf": "C",
+   "src": [
+    "GYMC"
+   ],
+   "count": 1
+  },
+  {
+   "id": "machine-places",
+   "what": "places of each machine",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "The makers layout, Rossel Schwarz, or more photographs"
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/commons/Titanic's_first_class_gymnasium.jpg",
+   "ship": "captioned Titanic, not confirmed"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-278.jpg",
+   "ship": "Olympic"
+  }
+ ],
+ "grids": {
+  "plan": {
+   "cal": "refs/rooms/cal/gym-plan.json",
+   "image": "refs/rooms/grids/gym-plan.png",
+   "error": {
+    "rms_fit_ft": 0.003,
+    "max_fit_ft": 0.003,
+    "rms_check_ft": 0.028,
+    "max_check_ft": 0.028,
+    "n_fit": 4,
+    "n_check": 1
+   },
+   "cells": {
+    "ROOM-gymnasium/PLAN/A1..I4": "gymnasium floor, no fittings drawn on the plan"
+   }
+  },
+  "photo": {
+   "cal": "refs/rooms/cal/gym-elev.json",
+   "image": "refs/rooms/grids/gym-elev.png",
+   "error": {
+    "rms_fit_ft": 0.0,
+    "max_fit_ft": 0.0,
+    "rms_check_ft": null,
+    "max_check_ft": null,
+    "n_fit": 4,
+    "n_check": 0
+   },
+   "note": "Approximate wall grid. Camera looks aft (window side at left, and the gymnasium is on the starboard side). Horizontal 26.8 px/ft against vertical 20 px/ft: a 25 percent mismatch that shows the corner or height is misread. Use it for order, not size.",
+   "cells": {
+    "ROOM-gymnasium/ELEV-aft/B1": [
+     "saddle machine in front of the wall"
+    ],
+    "ROOM-gymnasium/ELEV-aft/C1": [
+     "dark dado",
+     "pair of tall cylinders, use unknown"
+    ],
+    "ROOM-gymnasium/ELEV-aft/C3": [
+     "white wall panel"
+    ],
+    "ROOM-gymnasium/ELEV-aft/D3": [
+     "arched window in the end wall",
+     "white wall panel"
+    ]
+   }
+  }
+ },
+ "titanic_differences": [],
+ "gaps": [
+  "The photo grid has a 25 percent scale mismatch."
+ ],
+ "sources": {
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "GYMC": "Photograph captioned Titanic, gymnasium (Wikimedia Commons). The ship named in the caption is not independently confirmed",
+  "INF": "Inference by the rooms worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

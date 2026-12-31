@@ -1,0 +1,207 @@
+{
+ "openings": [
+  {
+   "id": "poop-C-u82-C-388-p-783",
+   "owner": "poop-S7-C",
+   "deck": "C",
+   "kind": "door",
+   "joins": [
+    "C-u82",
+    "C-388"
+   ],
+   "x_ft": 782.60831,
+   "y_ft": -14.5,
+   "z_ft": 67.79137,
+   "x_m": 238.53901,
+   "y_m": -4.4196,
+   "z_m": 20.66281,
+   "width_ft": 2.25,
+   "height_ft": 6.5,
+   "width_m": 0.6858,
+   "height_m": 1.9812,
+   "hinge_ft": [
+    781.48331,
+    -14.5
+   ],
+   "angle": 6.283185307179586,
+   "swing": -90,
+   "conf": "D",
+   "position_conf": "B",
+   "src": "PLAN-C and src/plain/rooms.mjs private poop layout. door mark on the 1911 plan. Width, height and hardware inferred. Z is the sill."
+  },
+  {
+   "id": "poop-C-u82-C-388-p-776",
+   "owner": "poop-S7-C",
+   "deck": "C",
+   "kind": "door",
+   "joins": [
+    "C-u82",
+    "C-388"
+   ],
+   "x_ft": 775.83359,
+   "y_ft": -11.5,
+   "z_ft": 67.6946,
+   "x_m": 236.47408,
+   "y_m": -3.5052,
+   "z_m": 20.63331,
+   "width_ft": 2.25,
+   "height_ft": 6.5,
+   "width_m": 0.6858,
+   "height_m": 1.9812,
+   "hinge_ft": [
+    775.85587,
+    -12.62478
+   ],
+   "angle": 1.590595719361294,
+   "swing": -90,
+   "conf": "D",
+   "position_conf": "D",
+   "src": "PLAN-C and src/plain/rooms.mjs private poop layout. PLAN-C port entrance at Y -11.5. Width and swing inferred from the opposite door. Width, height and hardware inferred. Z is the sill."
+  },
+  {
+   "id": "poop-C-388-C-392-p-800",
+   "owner": "poop-S7-C",
+   "deck": "C",
+   "kind": "door",
+   "joins": [
+    "C-388",
+    "C-392"
+   ],
+   "x_ft": 799.57428,
+   "y_ft": -11.6,
+   "z_ft": 68.07465,
+   "x_m": 243.71024,
+   "y_m": -3.53568,
+   "z_m": 20.74915,
+   "width_ft": 2.25,
+   "height_ft": 6.5,
+   "width_m": 0.6858,
+   "height_m": 1.9812,
+   "hinge_ft": [
+    799.67157,
+    -12.72079
+   ],
+   "angle": 1.6573785983632954,
+   "swing": -90,
+   "conf": "D",
+   "position_conf": "B",
+   "src": "PLAN-C and src/plain/rooms.mjs private poop layout. PLAN-C port stair head. Width, height and hardware inferred. Z is the sill."
+  },
+  {
+   "id": "poop-C-391-C-u252-s-828",
+   "owner": "poop-S7-C",
+   "deck": "C",
+   "kind": "door",
+   "joins": [
+    "C-391",
+    "C-u252"
+   ],
+   "x_ft": 827.95244,
+   "y_ft": 3.98935,
+   "z_ft": 68.57605,
+   "x_m": 252.3599,
+   "y_m": 1.21595,
+   "z_m": 20.90198,
+   "width_ft": 2.5,
+   "height_ft": 6.5,
+   "width_m": 0.762,
+   "height_m": 1.9812,
+   "hinge_ft": [
+    827.99071,
+    2.73993
+   ],
+   "angle": 1.6014213222100062,
+   "swing": -90,
+   "conf": "D",
+   "position_conf": "D",
+   "src": "PLAN-C and src/plain/rooms.mjs private poop layout. no door mark on the plan, placed where it can be used. Width, height and hardware inferred. Z is the sill."
+  },
+  {
+   "id": "poop-C-388-C-391-s-799",
+   "owner": "poop-S7-C",
+   "deck": "C",
+   "kind": "door",
+   "joins": [
+    "C-388",
+    "C-391"
+   ],
+   "x_ft": 799.346,
+   "y_ft": 10.87109,
+   "z_ft": 68.07281,
+   "x_m": 243.64066,
+   "y_m": 3.31351,
+   "z_m": 20.74859,
+   "width_ft": 2.25,
+   "height_ft": 6.5,
+   "width_m": 0.6858,
+   "height_m": 1.9812,
+   "hinge_ft": [
+    799.346,
+    11.99609
+   ],
+   "angle": 4.71238898038469,
+   "swing": -90,
+   "conf": "D",
+   "position_conf": "B",
+   "src": "PLAN-C and src/plain/rooms.mjs private poop layout. door mark on the 1911 plan. Width, height and hardware inferred. Z is the sill."
+  },
+  {
+   "id": "poop-C-375-C-388-s-776",
+   "owner": "hull-S7-C",
+   "deck": "C",
+   "kind": "door",
+   "joins": [
+    "C-375",
+    "C-388"
+   ],
+   "x_ft": 775.395,
+   "y_ft": 10.9,
+   "z_ft": 67.69054,
+   "x_m": 236.3404,
+   "y_m": 3.32232,
+   "z_m": 20.63208,
+   "width_ft": 2.76,
+   "height_ft": 6.5,
+   "width_m": 0.84125,
+   "height_m": 1.9812,
+   "hinge_ft": [
+    775.33,
+    9.53
+   ],
+   "angle": 0,
+   "swing": 60,
+   "conf": "B",
+   "position_conf": "B",
+   "src": "Barker, poop-deck-from-boat-deck, camera r9b (parts/exterior-shell/poopfront): leaf Y 9.5 to 12.3, +-.2, flush with the front and painted like it. Closed in the photograph. Hinge side from the photograph and PLAN-C. It stops at 60 degrees because the hatch corner is .02 ft away there. Thickness, lap behind the leaf, height and fittings estimated. Z is the sill."
+  },
+  {
+   "id": "poop-C-375-C-388-s-784",
+   "owner": "poop-S7-C",
+   "deck": "C",
+   "kind": "door",
+   "joins": [
+    "C-375",
+    "C-388"
+   ],
+   "x_ft": 783.70049,
+   "y_ft": 13.83,
+   "z_ft": 67.81027,
+   "x_m": 238.87191,
+   "y_m": 4.21538,
+   "z_m": 20.66857,
+   "width_ft": 2.25,
+   "height_ft": 6.5,
+   "width_m": 0.6858,
+   "height_m": 1.9812,
+   "hinge_ft": [
+    784.82549,
+    13.83
+   ],
+   "angle": 3.141592653589793,
+   "swing": -90,
+   "conf": "D",
+   "position_conf": "B",
+   "src": "PLAN-C and src/plain/rooms.mjs private poop layout. door mark on the 1911 plan. Width, height and hardware inferred. Z is the sill. r9b: moved .19 ft inboard with the wall."
+  }
+ ]
+}

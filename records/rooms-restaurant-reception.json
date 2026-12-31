@@ -1,0 +1,186 @@
+{
+ "room": "restaurant-reception",
+ "title": "Restaurant reception room, B deck aft",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "B",
+  "x_ft": [
+   539.9,
+   573.0
+  ],
+  "y_ft": [
+   -28.0,
+   27.7
+  ],
+  "x_m": [
+   164.56,
+   174.65
+  ],
+  "y_m": [
+   -8.53,
+   8.44
+  ],
+  "length_ft": 33.1,
+  "breadth_ft": 55.7,
+  "floor_z_ft_at_centre_line": 74.38,
+  "floor_z_m": 22.67,
+  "error_ft": 1.5
+ },
+ "geometry": [
+  {
+   "id": "box",
+   "what": "limits read from the Titanic plan. The first pass estimate was 4 ft short aft and 6 ft too wide on each side",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ]
+  },
+  {
+   "id": "symmetry",
+   "what": "equal halves each side of the stair",
+   "conf": "C",
+   "src": [
+    "TRMA"
+   ]
+  },
+  {
+   "id": "columns",
+   "what": "fluted dark columns with gilt Ionic capitals on square carved pedestals, joined by an iron balustrade round the stair",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "walls",
+   "what": "white panels, narrow and wide in turn, with beaded gilt or carved frames, no dado",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "what": "white coffers with moulded beams",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "pale square tiles, some with a small pattern, and a large carpet with bold flowers",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "carpet-colour",
+   "what": "carpet colour",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A surviving design sheet in colour"
+  },
+  {
+   "id": "sign",
+   "what": "the words \"B DECK\" on the wall under an oval gilt ornament",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "double-doors",
+   "what": "dark double doors with round windows, at the forward end",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "wall-colour",
+   "what": "white Georgian panelling",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "bowls",
+   "what": "oval cut glass bowls with dark rims, close to the ceiling",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "chairs",
+   "what": "cane tub armchairs with carved frames and dark figured seats, at least eight in view",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "settees",
+   "what": "cane settees with dark seats, at least two",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "tables",
+   "what": "round tables with dark inset tops, at least one",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "palms",
+   "what": "palms in tall white stands",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  },
+  {
+   "id": "places",
+   "what": "furniture positions",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "The Titanic plan in the Chirnside paper draws them. I did not digitise them"
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/commons/Titanic's_1st_Class_Restaurant_Reception.jpg",
+   "ship": "Titanic, design drawing"
+  }
+ ],
+ "titanic_differences": [
+  "Titanic only. Olympic had no such room in 1911."
+ ],
+ "gaps": [
+  "The drawing shows intent. No photograph of the finished room was found."
+ ],
+ "sources": {
+  "BEV": "Plan \"Titanic's B-deck as she was completed in 1912\", Bruce Beveridge collection, printed in M. Chirnside, Titanic's A-deck promenade enclosure, page 3 (markchirnside.co.uk). Modern reconstruction, copyright. Measured for positions only, not stored",
+  "INF": "Inference by the rooms worker",
+  "RMG": "Harland & Wolff drawing, Titanic, restaurant reception room, RMG 20395 (Wikimedia Commons)",
+  "TRMA": "Titanic general arrangement by B. Beveridge, preview at trmaarchive.com. Viewed only, copyright, not copied",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

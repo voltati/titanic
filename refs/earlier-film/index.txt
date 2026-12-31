@@ -1,0 +1,18 @@
+prom0.jpg | Public domain | https://commons.wikimedia.org/wiki/File:RMS_Olympic_promenade_deck.jpg
+prom1.jpg | Public domain | https://commons.wikimedia.org/wiki/File:RMS-Olympic-Enclosed-Promenade.png
+prom2.jpg | Public domain | https://commons.wikimedia.org/wiki/File:James_Scrimgeour_Mann_-_0a8400da4e.jpg
+sink0.jpg | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sinking_of_schooner_Ingomar_off_Morro_Bay,_CA,_next_to_rescue_barge.jpg
+sink HTTP Error 429: Too many requests (f061ab2)
+seadiamond0.jpg | Public domain | https://commons.wikimedia.org/wiki/File:%27s_Jacob_Sinking.png
+seadiamond1.jpg | Public domain | https://commons.wikimedia.org/wiki/File:Last_minute_escape_from_vessel_torpedoed_by_German_sub._The_vessel_has_already_sunk_its_bow_into_the_waves,_and_her..._-_NARA_-_530735.tif
+seadiamond2.jpg | Public domain | https://commons.wikimedia.org/wiki/File:Sinking_of_the_%27Scharnhorst%27_at_the_Battle_of_the_Falkland_Islands,_8_December_1914_RMG_BHC0655.tiff
+seadiamond3.jpg | No restrictions | https://commons.wikimedia.org/wiki/File:HMAS_AUSTRALIA%27s_final_moments_before_sinking_(8510531137).jpg
+seadiamond4.jpg | No restrictions | https://commons.wikimedia.org/wiki/File:HMAS_AUSTRALIA%27s_final_moments_before_sinking_(8511643256).jpg
+seadiamond5.jpg | Public domain | https://commons.wikimedia.org/wiki/File:U._S._Navy_oiler_on_fire_during_Pacific_War.jpg
+flood0.jpg | Public domain | https://commons.wikimedia.org/wiki/File:Compartment_A-1,_trim_tanks_viewed_aft_to_forward_from_watertight_bulkhead_no._6._Using_remotely_controlled_valves,_the_tanks_could_be_flooded_with_water_or_pumped_clear_to_HAER_PA,51-PHILA,714-31.tif
+flood1.jpg | Public domain | https://commons.wikimedia.org/wiki/File:US_Navy_100105-N-7498L-093_Chief_Damage_Controlman_Gregory_Hightower_teaches_how_to_perform_damage_control_procedures_while_inside_a_flooded_compartment.jpg
+flood2.jpg | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:New_ship.PNG
+stairA.jpg | Public domain | https://commons.wikimedia.org/wiki/File:Olympic%27s_1st_Class_Grand_Staircase_Boat_Deck_Level.jpg
+berg0.jpg | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Black_ice_growler_upernavik_2007-07-07.jpg
+berg1.jpg | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Black_ice_growler_upernavik_2007-07-07a.jpg
+berg2.jpg | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Icebreaker_Krasin._%D0%9B%D0%B5%D0%B4%D0%BE%D0%BA%D0%BE%D0%BB_%22%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%BD%22.jpg

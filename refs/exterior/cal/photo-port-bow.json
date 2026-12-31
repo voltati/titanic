@@ -1,0 +1,105 @@
+{
+ "image": "../photos/rms-titanic-4.jpg",
+ "view": "PROFILE",
+ "model": "homography",
+ "plane": "Y=0, the centre plane of the ship. Things on the hull side or the boat deck edge read offset by parallax.",
+ "extent": [
+  -5,
+  20,
+  890,
+  245
+ ],
+ "note": "Port bow, April 1912.",
+ "points": [
+  {
+   "name": "fore truck",
+   "px": [
+    1368,
+    124
+   ],
+   "ship": [
+    142,
+    239.5
+   ]
+  },
+  {
+   "name": "main truck",
+   "px": [
+    2828,
+    1150
+   ],
+   "ship": [
+    740.5,
+    239.5
+   ]
+  },
+  {
+   "name": "funnel 1 rim",
+   "px": [
+    1814,
+    1090
+   ],
+   "ship": [
+    257.3,
+    165
+   ]
+  },
+  {
+   "name": "funnel 2 rim",
+   "px": [
+    2166,
+    1226
+   ],
+   "ship": [
+    375.0,
+    165
+   ],
+   "check": true
+  },
+  {
+   "name": "funnel 3 rim",
+   "px": [
+    2436,
+    1348
+   ],
+   "ship": [
+    493.5,
+    165
+   ],
+   "check": true
+  },
+  {
+   "name": "funnel 4 rim",
+   "px": [
+    2634,
+    1448
+   ],
+   "ship": [
+    609.9,
+    165
+   ]
+  },
+  {
+   "name": "stem head",
+   "px": [
+    304,
+    1568
+   ],
+   "ship": [
+    0,
+    86
+   ]
+  },
+  {
+   "name": "stem at water",
+   "px": [
+    298,
+    2336
+   ],
+   "ship": [
+    1.5,
+    33.7
+   ]
+  }
+ ]
+}

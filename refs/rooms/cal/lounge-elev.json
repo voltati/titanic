@@ -1,0 +1,78 @@
+{
+ "image": "../work/photo-lounge.jpg",
+ "view": "ROOM-lounge/ELEV-aft",
+ "model": "homography",
+ "origin": [
+  -30,
+  0
+ ],
+ "extent": [
+  -28,
+  0,
+  22,
+  11
+ ],
+ "points": [
+  {
+   "name": "recess corner stbd, floor",
+   "px": [
+    275,
+    583
+   ],
+   "ship": [
+    10.42740853389492,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "recess corner port, floor",
+   "px": [
+    752,
+    590
+   ],
+   "ship": [
+    -9.882435276453023,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "recess corner stbd, under entablature",
+   "px": [
+    275,
+    352
+   ],
+   "ship": [
+    10.42740853389492,
+    10
+   ],
+   "check": false
+  },
+  {
+   "name": "recess corner port, under entablature",
+   "px": [
+    752,
+    330
+   ],
+   "ship": [
+    -9.882435276453023,
+    10
+   ],
+   "check": false
+  },
+  {
+   "name": "bookcase centre, floor",
+   "px": [
+    538,
+    585
+   ],
+   "ship": [
+    0,
+    0
+   ],
+   "check": true
+  }
+ ],
+ "note": "Approximate wall grid. Camera looks aft, starboard at left. Athwartship corners from Fig 80. The 10 ft height comes from equal horizontal and vertical scale, not from a drawing. The recess is curved, so expect +-1.5 ft. Valid on the bookcase wall only."
+}

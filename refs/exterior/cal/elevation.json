@@ -1,0 +1,116 @@
+{
+ "image": "../../below/plates/p317.png",
+ "view": "PROFILE",
+ "model": "affine",
+ "extent": [
+  -5,
+  -5,
+  890,
+  245
+ ],
+ "note": "Shipbuilder 1911 Plate III. X from the 15 bulkheads after a constant 1.4 ft shift was removed; residual after the shift 0.4 ft rms, max 1.6 (bulkhead P). Deck lines read 0.7 to 1.0 ft higher than the datum.",
+ "points": [
+  {
+   "name": "base at 120",
+   "px": [
+    9336.3,
+    2857
+   ],
+   "ship": [
+    120,
+    0
+   ]
+  },
+  {
+   "name": "load waterline at 120",
+   "px": [
+    9336.3,
+    2454
+   ],
+   "ship": [
+    120,
+    34.583
+   ]
+  },
+  {
+   "name": "base at 430",
+   "px": [
+    5738.4,
+    2864
+   ],
+   "ship": [
+    430,
+    0
+   ]
+  },
+  {
+   "name": "load waterline at 430",
+   "px": [
+    5738.4,
+    2463.5
+   ],
+   "ship": [
+    430,
+    34.583
+   ]
+  },
+  {
+   "name": "base at 700",
+   "px": [
+    2604.8,
+    2867
+   ],
+   "ship": [
+    700,
+    0
+   ]
+  },
+  {
+   "name": "load waterline at 700",
+   "px": [
+    2604.8,
+    2470
+   ],
+   "ship": [
+    700,
+    34.583
+   ]
+  },
+  {
+   "name": "D deck",
+   "px": [
+    5738.4,
+    2221
+   ],
+   "ship": [
+    430,
+    54.25
+   ],
+   "check": true
+  },
+  {
+   "name": "E deck",
+   "px": [
+    5738.4,
+    2324
+   ],
+   "ship": [
+    430,
+    45.25
+   ],
+   "check": true
+  },
+  {
+   "name": "F deck",
+   "px": [
+    5738.4,
+    2426
+   ],
+   "ship": [
+    430,
+    36.75
+   ],
+   "check": true
+  }
+ ]
+}

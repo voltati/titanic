@@ -1,0 +1,54 @@
+{
+ "image": "../commons/RMS_Olympic_Reception_Room.jpg",
+ "view": "ROOM-reception/ELEV-aft",
+ "model": "affine",
+ "origin": [
+  0,
+  0
+ ],
+ "extent": [
+  0,
+  0,
+  17,
+  9.8
+ ],
+ "points": [
+  {
+   "name": "end wall at the shell, ceiling",
+   "px": [
+    297,
+    278
+   ],
+   "ship": [
+    0,
+    9.8
+   ],
+   "check": false
+  },
+  {
+   "name": "end wall at the shell, floor",
+   "px": [
+    297,
+    374
+   ],
+   "ship": [
+    0,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "10 ft inboard at 9.8 px/ft",
+   "px": [
+    395,
+    278
+   ],
+   "ship": [
+    10,
+    9.8
+   ],
+   "check": false
+  }
+ ],
+ "note": "Approximate wall grid. u is the distance inboard from the shell. Whether the camera looks aft (starboard side) or forward (port side) is not settled. Height is 10 ft 6 in deck height less beams, inferred."
+}

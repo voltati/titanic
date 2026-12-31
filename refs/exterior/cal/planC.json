@@ -1,0 +1,118 @@
+{
+ "image": "../../below/plates/p319.png",
+ "view": "PLAN-C",
+ "model": "affine",
+ "extent": [
+  -5,
+  -50,
+  890,
+  50
+ ],
+ "note": "Plate IV. X residuals ft: stem +0.4, front, 83F -0.4, casings, registered to D -0.1, poop front -0.2, stern +0.4. Scale 11.635 px/ft.",
+ "points": [
+  {
+   "name": "line 100/-40",
+   "px": [
+    9478.6,
+    1814.6
+   ],
+   "ship": [
+    100,
+    -40
+   ]
+  },
+  {
+   "name": "line 100/40",
+   "px": [
+    9484.2,
+    2743.4
+   ],
+   "ship": [
+    100,
+    40
+   ]
+  },
+  {
+   "name": "line 800/-40",
+   "px": [
+    1334.4,
+    1863.8
+   ],
+   "ship": [
+    800,
+    -40
+   ]
+  },
+  {
+   "name": "line 800/40",
+   "px": [
+    1340.0,
+    2792.6
+   ],
+   "ship": [
+    800,
+    40
+   ]
+  },
+  {
+   "name": "stem",
+   "px": [
+    10632,
+    2272.0
+   ],
+   "ship": [
+    0.7,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "front, 83F",
+   "px": [
+    8590,
+    2284.4
+   ],
+   "ship": [
+    177,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "casings, registered to D",
+   "px": [
+    5411,
+    2303.6
+   ],
+   "ship": [
+    450,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "poop front",
+   "px": [
+    1625,
+    2326.5
+   ],
+   "ship": [
+    775.5,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "stern",
+   "px": [
+    379,
+    2334.0
+   ],
+   "ship": [
+    882,
+    0
+   ],
+   "check": true
+  }
+ ]
+}

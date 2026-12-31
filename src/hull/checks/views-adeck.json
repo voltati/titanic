@@ -1,0 +1,101 @@
+{
+ "out": "reviews/hull-crops/a-deck-rooms",
+ "areas": [
+  {
+   "name": "1-lounge-bay-from-promenade",
+   "camera": {
+    "position": [
+     420,
+     43,
+     88.5
+    ],
+    "target": [
+     438,
+     31,
+     88
+    ],
+    "fovY": 55
+   }
+  },
+  {
+   "name": "2-reading-room-bow",
+   "camera": {
+    "position": [
+     377,
+     -42,
+     88.5
+    ],
+    "target": [
+     395,
+     -31,
+     88
+    ],
+    "fovY": 60
+   }
+  },
+  {
+   "name": "3-smoking-room-bay",
+   "camera": {
+    "position": [
+     573,
+     44,
+     88.5
+    ],
+    "target": [
+     590,
+     31,
+     88
+    ],
+    "fovY": 55
+   }
+  },
+  {
+   "name": "4-lounge-roof-opening-from-below",
+   "camera": {
+    "position": [
+     425,
+     -15,
+     87.5
+    ],
+    "target": [
+     455,
+     8,
+     93
+    ],
+    "fovY": 75
+   }
+  },
+  {
+   "name": "5-smoking-roof-opening-from-below",
+   "camera": {
+    "position": [
+     616,
+     -16,
+     87.5
+    ],
+    "target": [
+     634,
+     -28,
+     93.5
+    ],
+    "fovY": 70
+   }
+  },
+  {
+   "name": "6-raised-roofs-from-above",
+   "camera": {
+    "position": [
+     660,
+     -75,
+     150
+    ],
+    "target": [
+     600,
+     0,
+     90
+    ],
+    "fovY": 45
+   }
+  }
+ ]
+}

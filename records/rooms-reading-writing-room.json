@@ -1,0 +1,889 @@
+{
+ "room": "reading-writing-room",
+ "title": "Reading and writing room",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "A",
+  "x_ft": [
+   373.0,
+   414.1
+  ],
+  "y_ft": [
+   -27.7,
+   10.6
+  ],
+  "x_m": [
+   113.69,
+   126.22
+  ],
+  "y_m": [
+   -8.44,
+   3.23
+  ],
+  "length_ft": 41.1,
+  "breadth_ft": 38.3,
+  "floor_z_ft_at_centre_line": 83.07,
+  "floor_z_m": 25.32,
+  "height_ft": 12.25,
+  "height_src": "SB"
+ },
+ "geometry": [
+  {
+   "id": "outline",
+   "what": "main room about 26 ft fore and aft with a bow window to port, and a recess forward raised slightly above the floor. Shipbuilder gives 41 x 41 ft overall",
+   "conf": "B",
+   "src": [
+    "SB",
+    "GA"
+   ],
+   "points": [
+    [
+     415.2,
+     -27.9
+    ],
+    [
+     411.6,
+     -27.9
+    ],
+    [
+     408.3,
+     -29.5
+    ],
+    [
+     401.5,
+     -31.1
+    ],
+    [
+     394.7,
+     -29.6
+    ],
+    [
+     391.2,
+     -27.7
+    ],
+    [
+     372.9,
+     -27.6
+    ],
+    [
+     372.7,
+     -9.0
+    ],
+    [
+     389.3,
+     -9.1
+    ],
+    [
+     389.2,
+     10.7
+    ],
+    [
+     414.9,
+     10.5
+    ]
+   ]
+  },
+  {
+   "id": "recess-screen",
+   "what": "opening between room and recess, with wall stubs",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "lines": [
+    [
+     [
+      388.1,
+      -27.3
+     ],
+     [
+      388.1,
+      -23.1
+     ]
+    ],
+    [
+     [
+      388.0,
+      -13.1
+     ],
+     [
+      388.0,
+      -9.1
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "column",
+   "what": "one fluted Ionic column in the photograph that the furnished plan leaves out",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "note": "Fig 81. Its place on the plan is not fixed"
+  },
+  {
+   "id": "column-place",
+   "what": "column at about X 400, Y -20",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A structural A deck plan with pillars"
+  },
+  {
+   "id": "door",
+   "what": "one door on the starboard side, near the forward corner, to the corridor",
+   "conf": "B",
+   "src": [
+    "SB",
+    "GA"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "arch",
+   "what": "wide flat arch with a carved keystone between the main room and the raised recess",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "recess-steps",
+   "what": "two steps up to the recess, in the photograph",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "roundel",
+   "what": "Round panels over internal windows on either side of the arch to the raised recess. Both windows start above the dado.",
+   "previous_what": "round relief panel over a glazed door or window on the forward wall",
+   "reason": "The Shipbuilder, June 1911, figure 81, shows Olympic. The sill and continuous dado beneath it rule out a door in the photographed screen. The panel fill is uncertain.",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "plant-stands",
+   "what": "plants on tall slender stands beside the arch and in the corners",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "fender",
+   "what": "low basket fender in front of the fire",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "long-sofa",
+   "what": "long sofa with floral cover against the forward wall",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "style",
+   "what": "late Georgian, about 1770 to 1780, panelling and ceiling painted white",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "accents",
+   "what": "dove gray accents in the panelling",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "fireplace",
+   "what": "white mantel on the AFT wall with an oval mirror and a clock, electric fire behind a low rail",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "fire-colour",
+   "what": "fire surround in dark red marble",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "what": "flat plaster with low relief wreaths round each light, dentil cornice on the beam",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "curtains",
+   "what": "curtains at every window",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "curtain-colour",
+   "what": "pink silk",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "carpet",
+   "what": "plain fitted carpet",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "carpet-colour",
+   "what": "dark pink",
+   "conf": "C",
+   "src": [
+    "BRY"
+   ]
+  },
+  {
+   "id": "upholstery",
+   "what": "floral covers on a pale ground. Yellow and burgundy silk",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "figure-81-measures",
+   "what": "From figure 81 (Olympic): inner window beside the arch 3.05 to 7.0 ft, about 1.2 ft wide, roundel centre about 8.45 ft. The forward wall stops at Y -9.9 so that this window shows. The chimney breast and mantel still differ from the photograph by up to 1.6 ft. The roundel relief subject is not legible.",
+   "conf": "D",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "bowls",
+   "what": "five or more cut glass bowls with gilt rims on the ceiling",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "brackets",
+   "what": "Dark metal wall brackets with three shaded lights each on the forward and aft walls.",
+   "previous_what": "five candle wall brackets in dark metal on the forward and aft walls",
+   "reason": "The Shipbuilder, June 1911, figure 81, shows Olympic. The two outer shades stand higher than the middle one. The 1911 White Star Line photograph confirms the three lights on the fireplace wall.",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "desk-lamps",
+   "what": "shaded lamps on the writing tables",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "roof-lights",
+   "what": "Six low lights in the raised roof wall, three over the recess window and three over the bow, h 9.8 to 10.55 ft over the A deck floor. Openings and glass from the hull (Titanic, Odell photograph). The inside lining and reveals are inferred. Figure 81 (Olympic) shows none.",
+   "conf": "D",
+   "src": [
+    "INF"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "reading-001",
+   "type": "settee",
+   "x_ft": 413.0,
+   "y_ft": -18.5,
+   "x_m": 125.88,
+   "y_m": -5.64,
+   "size_fore_aft_ft": 2.0,
+   "size_athwart_ft": 5.1,
+   "seats": 0,
+   "px": [
+    859,
+    797
+   ]
+  },
+  {
+   "id": "reading-002",
+   "type": "settee",
+   "x_ft": 391.1,
+   "y_ft": -6.4,
+   "x_m": 119.22,
+   "y_m": -1.96,
+   "size_fore_aft_ft": 2.0,
+   "size_athwart_ft": 5.1,
+   "seats": 0,
+   "px": [
+    1074,
+    914
+   ]
+  },
+  {
+   "id": "reading-003",
+   "type": "settee",
+   "x_ft": 391.1,
+   "y_ft": 3.0,
+   "x_m": 119.2,
+   "y_m": 0.92,
+   "size_fore_aft_ft": 2.0,
+   "size_athwart_ft": 5.1,
+   "seats": 0,
+   "px": [
+    1074,
+    1008
+   ]
+  },
+  {
+   "id": "reading-004",
+   "type": "settee",
+   "x_ft": 401.0,
+   "y_ft": 8.5,
+   "x_m": 122.24,
+   "y_m": 2.58,
+   "size_fore_aft_ft": 4.9,
+   "size_athwart_ft": 2.0,
+   "seats": 0,
+   "px": [
+    975,
+    1063
+   ]
+  },
+  {
+   "id": "reading-005",
+   "type": "settee set diagonally",
+   "x_ft": 411.4,
+   "y_ft": 7.2,
+   "x_m": 125.4,
+   "y_m": 2.21,
+   "size_fore_aft_ft": 3.9,
+   "size_athwart_ft": 4.8,
+   "seats": 0,
+   "px": [
+    873,
+    1051
+   ]
+  },
+  {
+   "id": "reading-006",
+   "type": "double writing table",
+   "x_ft": 401.4,
+   "y_ft": -28.2,
+   "x_m": 122.34,
+   "y_m": -8.6,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 1.8,
+   "seats": 2,
+   "px": [
+    974,
+    700
+   ]
+  },
+  {
+   "id": "reading-007",
+   "type": "double writing table",
+   "x_ft": 380.9,
+   "y_ft": -25.7,
+   "x_m": 116.1,
+   "y_m": -7.83,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 1.8,
+   "seats": 2,
+   "px": [
+    1176,
+    723
+   ]
+  },
+  {
+   "id": "reading-008",
+   "type": "double writing table",
+   "x_ft": 380.7,
+   "y_ft": -10.8,
+   "x_m": 116.04,
+   "y_m": -3.3,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 1.8,
+   "seats": 2,
+   "px": [
+    1177,
+    870
+   ]
+  },
+  {
+   "id": "reading-009",
+   "type": "double writing table",
+   "x_ft": 375.7,
+   "y_ft": -18.3,
+   "x_m": 114.51,
+   "y_m": -5.58,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.7,
+   "seats": 2,
+   "px": [
+    1228,
+    796
+   ]
+  },
+  {
+   "id": "reading-010",
+   "type": "square table",
+   "x_ft": 401.3,
+   "y_ft": -18.2,
+   "x_m": 122.32,
+   "y_m": -5.53,
+   "size_fore_aft_ft": 2.5,
+   "size_athwart_ft": 2.3,
+   "seats": 4,
+   "px": [
+    974,
+    799
+   ]
+  },
+  {
+   "id": "reading-011",
+   "type": "square table",
+   "x_ft": 401.1,
+   "y_ft": 1.6,
+   "x_m": 122.25,
+   "y_m": 0.5,
+   "size_fore_aft_ft": 2.5,
+   "size_athwart_ft": 2.3,
+   "seats": 4,
+   "px": [
+    975,
+    995
+   ]
+  },
+  {
+   "id": "reading-012",
+   "type": "square table set diagonally",
+   "x_ft": 382.0,
+   "y_ft": -17.8,
+   "x_m": 116.43,
+   "y_m": -5.43,
+   "size_fore_aft_ft": 2.5,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    1165,
+    801
+   ]
+  },
+  {
+   "id": "reading-013",
+   "type": "oval table",
+   "x_ft": 408.4,
+   "y_ft": -24.1,
+   "x_m": 124.48,
+   "y_m": -7.34,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 2.5,
+   "seats": 3,
+   "px": [
+    905,
+    741
+   ]
+  },
+  {
+   "id": "reading-014",
+   "type": "oval table",
+   "x_ft": 394.4,
+   "y_ft": -24.5,
+   "x_m": 120.22,
+   "y_m": -7.46,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 2.5,
+   "seats": 3,
+   "px": [
+    1043,
+    736
+   ]
+  },
+  {
+   "id": "reading-015",
+   "type": "oval table",
+   "x_ft": 409.3,
+   "y_ft": 5.9,
+   "x_m": 124.76,
+   "y_m": 1.79,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 2.5,
+   "seats": 2,
+   "px": [
+    894,
+    1038
+   ]
+  },
+  {
+   "id": "reading-016",
+   "type": "armchair",
+   "x_ft": 406.9,
+   "y_ft": -11.7,
+   "x_m": 124.02,
+   "y_m": -3.57,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 1.9,
+   "seats": 0,
+   "px": [
+    919,
+    863
+   ]
+  },
+  {
+   "id": "reading-017",
+   "type": "armchair",
+   "x_ft": 398.6,
+   "y_ft": -11.6,
+   "x_m": 121.5,
+   "y_m": -3.53,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 1.9,
+   "seats": 0,
+   "px": [
+    1000,
+    864
+   ]
+  },
+  {
+   "id": "reading-018",
+   "type": "armchair",
+   "x_ft": 406.5,
+   "y_ft": -9.2,
+   "x_m": 123.91,
+   "y_m": -2.8,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 1.9,
+   "seats": 0,
+   "px": [
+    922,
+    888
+   ]
+  },
+  {
+   "id": "reading-019",
+   "type": "armchair",
+   "x_ft": 399.1,
+   "y_ft": -9.2,
+   "x_m": 121.63,
+   "y_m": -2.81,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 1.9,
+   "seats": 0,
+   "px": [
+    996,
+    888
+   ]
+  },
+  {
+   "id": "reading-020",
+   "type": "armchair",
+   "x_ft": 406.5,
+   "y_ft": -6.5,
+   "x_m": 123.9,
+   "y_m": -1.97,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 1.9,
+   "seats": 0,
+   "px": [
+    922,
+    915
+   ]
+  },
+  {
+   "id": "reading-021",
+   "type": "armchair",
+   "x_ft": 398.7,
+   "y_ft": -6.5,
+   "x_m": 121.52,
+   "y_m": -1.98,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 1.9,
+   "seats": 0,
+   "px": [
+    1000,
+    914
+   ]
+  },
+  {
+   "id": "reading-022",
+   "type": "armchair",
+   "x_ft": 412.3,
+   "y_ft": -2.7,
+   "x_m": 125.66,
+   "y_m": -0.84,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 1.9,
+   "seats": 0,
+   "px": [
+    865,
+    953
+   ]
+  },
+  {
+   "id": "reading-023",
+   "type": "armchair",
+   "x_ft": 391.3,
+   "y_ft": -1.7,
+   "x_m": 119.26,
+   "y_m": -0.52,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 1.9,
+   "seats": 0,
+   "px": [
+    1072,
+    961
+   ]
+  },
+  {
+   "id": "reading-024",
+   "type": "corner stand",
+   "x_ft": 413.6,
+   "y_ft": -26.3,
+   "x_m": 126.06,
+   "y_m": -8.02,
+   "size_fore_aft_ft": 1.2,
+   "size_athwart_ft": 1.2,
+   "seats": 0,
+   "px": [
+    854,
+    719
+   ]
+  },
+  {
+   "id": "reading-025",
+   "type": "corner stand",
+   "x_ft": 389.3,
+   "y_ft": -26.4,
+   "x_m": 118.67,
+   "y_m": -8.04,
+   "size_fore_aft_ft": 1.2,
+   "size_athwart_ft": 1.2,
+   "seats": 0,
+   "px": [
+    1093,
+    717
+   ]
+  },
+  {
+   "id": "reading-026",
+   "type": "corner stand",
+   "x_ft": 413.6,
+   "y_ft": 9.1,
+   "x_m": 126.06,
+   "y_m": 2.76,
+   "size_fore_aft_ft": 1.2,
+   "size_athwart_ft": 1.2,
+   "seats": 0,
+   "px": [
+    851,
+    1070
+   ]
+  },
+  {
+   "id": "reading-027",
+   "type": "corner stand",
+   "x_ft": 390.5,
+   "y_ft": 9.7,
+   "x_m": 119.02,
+   "y_m": 2.95,
+   "size_fore_aft_ft": 1.2,
+   "size_athwart_ft": 1.2,
+   "seats": 0,
+   "px": [
+    1079,
+    1074
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-272.jpg",
+   "plate": "Figure 81, June 1911",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-271.jpg",
+   "ship": "class plan"
+  },
+  {
+   "file": "refs/rooms/commons/olympic-reading-1911.jpg",
+   "ship": "Olympic",
+   "plate": "White Star Line promotional view, 1911, toward the mantel and bow. Anonymous. See WSL."
+  }
+ ],
+ "grids": {
+  "plan": {
+   "cal": "refs/rooms/cal/reading-plan.json",
+   "image": "refs/rooms/grids/reading-plan.png",
+   "error": {
+    "rms_fit_ft": 0.227,
+    "max_fit_ft": 0.277,
+    "rms_check_ft": 1.026,
+    "max_check_ft": 1.489,
+    "n_fit": 4,
+    "n_check": 3
+   },
+   "cells": {
+    "ROOM-reading/PLAN/A3": [
+     "double writing table (2 seats)"
+    ],
+    "ROOM-reading/PLAN/B2": [
+     "double writing table (2 seats)"
+    ],
+    "ROOM-reading/PLAN/B3": [
+     "square table set diagonally (4 seats)"
+    ],
+    "ROOM-reading/PLAN/B5": [
+     "double writing table (2 seats)"
+    ],
+    "ROOM-reading/PLAN/D2": [
+     "corner stand"
+    ],
+    "ROOM-reading/PLAN/D6": [
+     "settee"
+    ],
+    "ROOM-reading/PLAN/D7": [
+     "armchair"
+    ],
+    "ROOM-reading/PLAN/D8": [
+     "settee"
+    ],
+    "ROOM-reading/PLAN/D9": [
+     "corner stand"
+    ],
+    "ROOM-reading/PLAN/E2": [
+     "oval table (3 seats)"
+    ],
+    "ROOM-reading/PLAN/F1": [
+     "double writing table (2 seats)"
+    ],
+    "ROOM-reading/PLAN/F3": [
+     "square table (4 seats)"
+    ],
+    "ROOM-reading/PLAN/F5": [
+     "armchair",
+     "armchair"
+    ],
+    "ROOM-reading/PLAN/F6": [
+     "armchair"
+    ],
+    "ROOM-reading/PLAN/F7": [
+     "square table (4 seats)"
+    ],
+    "ROOM-reading/PLAN/F9": [
+     "settee"
+    ],
+    "ROOM-reading/PLAN/G5": [
+     "armchair",
+     "armchair"
+    ],
+    "ROOM-reading/PLAN/G6": [
+     "armchair"
+    ],
+    "ROOM-reading/PLAN/H2": [
+     "oval table (3 seats)"
+    ],
+    "ROOM-reading/PLAN/H6": [
+     "armchair"
+    ],
+    "ROOM-reading/PLAN/H8": [
+     "settee set diagonally",
+     "oval table (2 seats)"
+    ],
+    "ROOM-reading/PLAN/I2": [
+     "corner stand"
+    ],
+    "ROOM-reading/PLAN/I3": [
+     "settee"
+    ],
+    "ROOM-reading/PLAN/I9": [
+     "corner stand"
+    ]
+   }
+  },
+  "photo": {
+   "cal": "refs/rooms/cal/reading-elev.json",
+   "image": "refs/rooms/grids/reading-elev.png",
+   "error": {
+    "rms_fit_ft": 0.565,
+    "max_fit_ft": 0.946,
+    "rms_check_ft": 1.41,
+    "max_check_ft": 1.41,
+    "n_fit": 5,
+    "n_check": 1
+   },
+   "note": "Approximate wall grid. Camera looks to port, aft at left. Window positions from Fig 80, height 12 ft 3 in from The Shipbuilder text. The bow is curved. Valid on the far window wall only.",
+   "cells": {
+    "ROOM-reading/ELEV-port/B2": [
+     "writing table with shaded lamp"
+    ],
+    "ROOM-reading/ELEV-port/B4": [
+     "recess window with curtains"
+    ],
+    "ROOM-reading/ELEV-port/D3": [
+     "plant on a tall stand"
+    ],
+    "ROOM-reading/ELEV-port/E4": [
+     "bow window with curtains"
+    ],
+    "ROOM-reading/ELEV-port/F2": [
+     "writing table with shaded lamp"
+    ],
+    "ROOM-reading/ELEV-port/F4": [
+     "bow window with curtains"
+    ],
+    "ROOM-reading/ELEV-port/H4": [
+     "bow window with curtains"
+    ]
+   }
+  }
+ },
+ "titanic_differences": [
+  "Titanic had a glazed screen outboard of the forward A deck promenade at this room. Olympic in 1911 had an open promenade here. The exterior light and view through the windows differ.",
+  "The Odell photograph shows six low lights in the visible port roof above the Titanic room. The sixth has a divider. It does not resolve the interior finish or prove that Olympic differed there.",
+  "No interior difference in bracket count or window sills is established. Use figure 81 as Olympic evidence, grade B. Do not copy the altered recess of the later refitted Olympic.",
+  "The Raclin Murphy Museum of Art catalogues 2024.001.098 as Titanic, April 1912. The attribution of the Browne alcove view is disputed. Neither the rug fold nor exposure alone identifies the vessel. See FB and ET."
+ ],
+ "gaps": [
+  "Height of the recess step."
+ ],
+ "sources": {
+  "FB": "Raclin Murphy Museum of Art, 2024.001.098, https://marble.nd.edu/item/f927cd2d-ecd0-4319-9959-741b433b1367 . Alcove view published by Titanic Museum, https://www.titanicmuseum.org/fr-francis-browne-collection/ .",
+  "ET": "Encyclopedia Titanica, discussion of the Browne attribution, https://www.encyclopedia-titanica.org/community/threads/father-browns-photo-of-titanics-reading-and-writing-room.17652/ .",
+  "WSL": "White Star Line, Olympic, 1911. https://commons.wikimedia.org/wiki/File:Olympic%27s_Reading_%26_Writing_Room.jpg",
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

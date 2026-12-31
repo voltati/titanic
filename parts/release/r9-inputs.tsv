@@ -1,0 +1,7 @@
+# part	folder under parts/	first 12 of the sha256 of its SHA256SUMS	state (ready, step or wait). A step is good for a trial only.
+hull	hull/r9d-frozen	f9111fd56df5	ready
+plain	plain/r9d-frozen	f3e18a0b8593	ready
+adeck	adeck/r9-frozen	34a63016da85	ready
+stair	stair/r9-frozen	b0ee60877204	ready
+ddeck	ddeck/r9-frozen	e928506d96ec	ready
+smoking	ends-rooms/r9-frozen	6485787faf69	ready

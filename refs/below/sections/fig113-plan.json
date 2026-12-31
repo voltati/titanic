@@ -1,0 +1,62 @@
+{
+ "image": "fig113-second-dining.png",
+ "view": "ROOM-second-dining/PLAN",
+ "model": "homography",
+ "origin": [
+  635,
+  -45
+ ],
+ "extent": [
+  668,
+  -20,
+  705,
+  40
+ ],
+ "points": [
+  {
+   "name": "668,40",
+   "px": [
+    -210.5,
+    1755.0
+   ],
+   "ship": [
+    668,
+    40
+   ]
+  },
+  {
+   "name": "705,40",
+   "px": [
+    509.3,
+    1201.3
+   ],
+   "ship": [
+    705,
+    40
+   ]
+  },
+  {
+   "name": "705,-20",
+   "px": [
+    1970.9,
+    1140.6
+   ],
+   "ship": [
+    705,
+    -20
+   ]
+  },
+  {
+   "name": "675,10",
+   "px": [
+    2081.1,
+    1272.5
+   ],
+   "ship": [
+    675,
+    10
+   ]
+  }
+ ],
+ "note": "Shipbuilder 1911 Fig 113 (Olympic, retouched). Camera solved from plan positions on PLAN-D by tools/roomcam.py, rms 7.7 px on a 2268 px view. Floor plane."
+}

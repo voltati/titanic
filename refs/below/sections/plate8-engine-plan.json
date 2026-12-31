@@ -1,0 +1,110 @@
+{
+ "image": "plate8-engine-plan.png",
+ "view": "PLAN-T",
+ "model": "affine",
+ "extent": [
+  510,
+  -50,
+  645,
+  50
+ ],
+ "points": [
+  {
+   "name": "67 top",
+   "px": [
+    637,
+    221
+   ],
+   "ship": [
+    627,
+    -44.0
+   ],
+   "check": true
+  },
+  {
+   "name": "53 cl",
+   "px": [
+    1773,
+    1438
+   ],
+   "ship": [
+    585,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "31 cl",
+   "px": [
+    3610,
+    1444
+   ],
+   "ship": [
+    519,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "67 cl",
+   "px": [
+    631,
+    1434
+   ],
+   "ship": [
+    627,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "39 cl",
+   "px": [
+    2928,
+    1442
+   ],
+   "ship": [
+    543,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "45 cl",
+   "px": [
+    2437,
+    1440
+   ],
+   "ship": [
+    561,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "L top side",
+   "px": [
+    1781,
+    190
+   ],
+   "ship": [
+    585,
+    -45.4
+   ],
+   "check": false
+  },
+  {
+   "name": "L bottom side",
+   "px": [
+    1765,
+    2679
+   ],
+   "ship": [
+    585,
+    45.4
+   ],
+   "check": false
+  }
+ ],
+ "note": "Shipbuilder June 1911 Plate VIII. Half breadth at frame 53 taken as 45.4 ft from the tank top plan scale; centreline from the turbine shaft and centre pillars."
+}

@@ -1,0 +1,969 @@
+{
+ "area": "second-class",
+ "title": "Second class spaces",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "axes": "X ft aft of stem, Y ft to starboard, Z ft above base line; see BRIEF.md",
+ "conf_key": "A Titanic evidence, B Olympic or shared plans, C secondary, D inferred",
+ "spaces": [
+  {
+   "id": "dining-saloon",
+   "title": "Second class dining saloon, D deck",
+   "items": [
+    {
+     "id": "room",
+     "what": "full width of the ship; BoT gives 70 ft long, SB 71 ft, the plan measures about 73 ft",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       637.1,
+       710.1
+      ],
+      "y_ft": [
+       -44.3,
+       45.3
+      ],
+      "x_m": [
+       194.19,
+       216.44
+      ],
+      "y_m": [
+       -13.5,
+       13.81
+      ],
+      "length_ft": 73.0,
+      "breadth_ft": 89.6,
+      "floor_z_ft_at_centre_line": 56.2,
+      "floor_z_m": 17.13,
+      "partition_ids": [
+       "D-179"
+      ]
+     }
+    },
+    {
+     "id": "entrance-casing",
+     "what": "forward stair and lift casing stands inside the room at the forward end, saloon wraps round three sides; doors port and starboard",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       640.4,
+       668.3
+      ],
+      "y_ft": [
+       -10,
+       10.8
+      ],
+      "x_m": [
+       195.19,
+       203.7
+      ],
+      "y_m": [
+       -3.05,
+       3.29
+      ],
+      "length_ft": 27.9,
+      "breadth_ft": 20.8,
+      "floor_z_ft_at_centre_line": 55.94,
+      "floor_z_m": 17.05
+     }
+    },
+    {
+     "id": "hatch-blocks",
+     "what": "two No 4 hatch trunks stand in the after corners, panelled over",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       694.8,
+       704.4
+      ],
+      "y_ft": [
+       -30.9,
+       31.7
+      ],
+      "x_m": [
+       211.78,
+       214.7
+      ],
+      "y_m": [
+       -9.42,
+       9.66
+      ],
+      "length_ft": 9.6,
+      "breadth_ft": 62.6,
+      "floor_z_ft_at_centre_line": 56.57,
+      "floor_z_m": 17.24,
+      "partition_ids": [
+       "D-192",
+       "D-193"
+      ]
+     }
+    },
+    {
+     "id": "seats",
+     "what": "394 seats at long tables running fore and aft and athwart as in Fig 113; revolving chairs fixed to the floor",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "panelling",
+     "what": "oak, early English style, pilasters, dentil cornice; round arch on the after corners of the stair casing",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "ceiling",
+     "what": "white plaster with interlaced strapwork ribs, one lamp per bay; cornice at about 9.4 ft, girder underside about 9.0 ft",
+     "conf": "B",
+     "src": [
+      "SB"
+     ],
+     "note": "heights assumed from the 10 ft 6 in deck height and consistent with the camera solution of Fig 113"
+    },
+    {
+     "id": "columns",
+     "what": "turned columns on table-height pedestals, rows at about Y +25 and Y +11 and the same to port, 8.8 ft apart on the photograph (SB gives 9 ft pillar spacing)",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ]
+    },
+    {
+     "id": "sidelights",
+     "what": "sidelights in groups behind framed panels at the ship side",
+     "conf": "B",
+     "src": [
+      "SB"
+     ],
+     "see": "records/exterior-ports.json"
+    },
+    {
+     "id": "after-doors",
+     "what": "pair of glazed doors on the centre line at the after end, X about 710",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       708.8,
+       710.7
+      ],
+      "y_ft": [
+       -3.3,
+       3.3
+      ],
+      "x_m": [
+       216.04,
+       216.62
+      ],
+      "y_m": [
+       -1.01,
+       1.01
+      ],
+      "length_ft": 1.9,
+      "breadth_ft": 6.6,
+      "floor_z_ft_at_centre_line": 56.73,
+      "floor_z_m": 17.29
+     }
+    },
+    {
+     "id": "floor",
+     "what": "patterned linoleum tiles in square frames",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "floor-colour",
+     "what": "red and cream tiles",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "surviving tile or a coloured maker card"
+    },
+    {
+     "id": "upholstery",
+     "what": "mahogany chairs with red leather seats",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    },
+    {
+     "id": "piano",
+     "what": "upright piano against the forward casing",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-293.jpg",
+     "ship": "Olympic, retouched print"
+    },
+    {
+     "file": "refs/below/figs/p-294.jpg",
+     "ship": "Olympic, retouched print"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": [
+    "Table positions are not drawn on the 1911 plan"
+   ]
+  },
+  {
+   "id": "library",
+   "title": "Second class library, C deck",
+   "items": [
+    {
+     "id": "room",
+     "what": "SB: 40 ft long, 58 ft wide",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       664.6,
+       707.3
+      ],
+      "y_ft": [
+       -29.6,
+       29.5
+      ],
+      "x_m": [
+       202.57,
+       215.59
+      ],
+      "y_m": [
+       -9.02,
+       8.99
+      ],
+      "length_ft": 42.7,
+      "breadth_ft": 59.1,
+      "floor_z_ft_at_centre_line": 66.5,
+      "floor_z_m": 20.27,
+      "partition_ids": [
+       "C-365"
+      ]
+     }
+    },
+    {
+     "id": "panelling",
+     "what": "sycamore with carvings, mahogany dado, Colonial Adams style",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "furniture",
+     "what": "mahogany chairs and tables, tapestry covers; writing desks at the windows",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "bookcase",
+     "what": "large bookcase at the forward end",
+     "conf": "B",
+     "src": [
+      "SB"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       664.1,
+       667.0
+      ],
+      "y_ft": [
+       -6,
+       6
+      ],
+      "x_m": [
+       202.42,
+       203.3
+      ],
+      "y_m": [
+       -1.83,
+       1.83
+      ],
+      "length_ft": 2.9,
+      "breadth_ft": 12,
+      "floor_z_ft_at_centre_line": 66.27,
+      "floor_z_m": 20.2
+     }
+    },
+    {
+     "id": "windows",
+     "what": "large side windows in pairs with silk curtains",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "floor",
+     "what": "Wilton carpet",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "columns",
+     "what": "fluted white columns on square pedestals of dado height, rows along the room",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "ceiling",
+     "what": "white beamed ceiling with fore and aft girders",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "colours",
+     "what": "carpet and tapestry colour",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "surviving fabric; the Olympic library panels at Cutlers Hall Sheffield settle the wood only"
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-295.jpg",
+     "ship": "Olympic, retouched print"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "smoking-room",
+   "title": "Second class smoking room, B deck",
+   "items": [
+    {
+     "id": "room",
+     "what": "SB: 36 ft long, 62 ft wide",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "B",
+      "x_ft": [
+       664,
+       700
+      ],
+      "y_ft": [
+       -31,
+       31
+      ],
+      "x_m": [
+       202.39,
+       213.36
+      ],
+      "y_m": [
+       -9.45,
+       9.45
+      ],
+      "length_ft": 36,
+      "breadth_ft": 62,
+      "floor_z_ft_at_centre_line": 75.45,
+      "floor_z_m": 23.0
+     },
+     "note": "size from the text, centred"
+    },
+    {
+     "id": "panelling",
+     "what": "oak panelling and dado with carving, Louis Seize",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "furniture",
+     "what": "oak chairs in plain dark green morocco, tables",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "floor",
+     "what": "linoleum tiles in a diamond and square pattern",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "bar",
+     "what": "bar at the after end, port",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "B",
+      "x_ft": [
+       694.9,
+       707.4
+      ],
+      "y_ft": [
+       -24.8,
+       -14.9
+      ],
+      "x_m": [
+       211.81,
+       215.62
+      ],
+      "y_m": [
+       -7.56,
+       -4.54
+      ],
+      "length_ft": 12.5,
+      "breadth_ft": 9.9,
+      "floor_z_ft_at_centre_line": 75.68,
+      "floor_z_m": 23.07,
+      "partition_ids": [
+       "B-240"
+      ]
+     }
+    },
+    {
+     "id": "lavatory",
+     "what": "lavatory at the after end",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "B",
+      "x_ft": [
+       694.4,
+       706.8
+      ],
+      "y_ft": [
+       15.1,
+       25.2
+      ],
+      "x_m": [
+       211.65,
+       215.43
+      ],
+      "y_m": [
+       4.6,
+       7.68
+      ],
+      "length_ft": 12.4,
+      "breadth_ft": 10.1,
+      "floor_z_ft_at_centre_line": 75.67,
+      "floor_z_m": 23.06,
+      "partition_ids": [
+       "B-238"
+      ]
+     }
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-297.jpg",
+     "ship": "Olympic, retouched print"
+    }
+   ],
+   "titanic_differences": [
+    {
+     "what": "The deck around the room was reduced or changed when the B deck promenade forward became suites",
+     "conf": "C",
+     "src": "search extracts only, pages not opened"
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "id": "stairs-and-lift",
+   "title": "Second class stairs and electric lift",
+   "items": [
+    {
+     "id": "forward-stair",
+     "what": "oak stair from the boat deck down through seven decks, two flights round the lift; X 640 to 657, Y -10 to +10 on every deck",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "E",
+      "x_ft": [
+       640.0,
+       657.0
+      ],
+      "y_ft": [
+       -10,
+       11
+      ],
+      "x_m": [
+       195.07,
+       200.25
+      ],
+      "y_m": [
+       -3.05,
+       3.35
+      ],
+      "length_ft": 17.0,
+      "breadth_ft": 21,
+      "floor_z_ft_at_centre_line": 46.87,
+      "floor_z_m": 14.29
+     }
+    },
+    {
+     "id": "lift",
+     "what": "one electric lift in the middle of the forward stair, serves six decks; car well about 8 ft fore and aft by 7 ft",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       648.5,
+       655.4
+      ],
+      "y_ft": [
+       -3.4,
+       3.4
+      ],
+      "x_m": [
+       197.66,
+       199.77
+      ],
+      "y_m": [
+       -1.04,
+       1.04
+      ],
+      "length_ft": 6.9,
+      "breadth_ft": 6.8,
+      "floor_z_ft_at_centre_line": 55.91,
+      "floor_z_m": 17.04
+     }
+    },
+    {
+     "id": "after-stair",
+     "what": "oak stair from B to G deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       719.6,
+       734.6
+      ],
+      "y_ft": [
+       -10,
+       10
+      ],
+      "x_m": [
+       219.33,
+       223.91
+      ],
+      "y_m": [
+       -3.05,
+       3.05
+      ],
+      "length_ft": 15.0,
+      "breadth_ft": 20,
+      "floor_z_ft_at_centre_line": 57.01,
+      "floor_z_m": 17.38
+     }
+    },
+    {
+     "id": "hall",
+     "what": "oak panelling, white ceiling with beams, black and white patterned linoleum tiles, wicker settee, square newel posts, turned balusters",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "flooring-colour",
+     "what": "red and white patterned linoleum",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-292.jpg",
+     "ship": "Olympic, retouched print"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "promenades",
+   "title": "Second class promenades",
+   "items": [
+    {
+     "id": "boat-deck",
+     "what": "145 ft of the boat deck at the after end",
+     "conf": "B",
+     "src": [
+      "SB"
+     ],
+     "box": {
+      "deck": "BOAT",
+      "x_ft": [
+       610,
+       755
+      ],
+      "y_ft": [
+       -40,
+       40
+      ],
+      "x_m": [
+       185.93,
+       230.12
+      ],
+      "y_m": [
+       -12.19,
+       12.19
+      ],
+      "length_ft": 145,
+      "breadth_ft": 80,
+      "floor_z_ft_at_centre_line": 93.96,
+      "floor_z_m": 28.64
+     },
+     "note": "length sourced; ends set to the deck end, error 5 ft"
+    },
+    {
+     "id": "c-deck",
+     "what": "covered promenade 84 ft long round the library, bulwarks and bulkheads at the sides, two doors to the after well",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       634.4,
+       718.7
+      ],
+      "y_ft": [
+       -44.9,
+       44.4
+      ],
+      "x_m": [
+       193.37,
+       219.06
+      ],
+      "y_m": [
+       -13.69,
+       13.53
+      ],
+      "length_ft": 84.3,
+      "breadth_ft": 89.3,
+      "floor_z_ft_at_centre_line": 66.39,
+      "floor_z_m": 20.24,
+      "partition_ids": [
+       "C-356"
+      ]
+     }
+    },
+    {
+     "id": "c-deck-windows",
+     "what": "the C deck promenade had steel sides with glazed windows; remains of the housing are still visible on the wreck",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    },
+    {
+     "id": "b-deck",
+     "what": "promenade around the smoking room",
+     "conf": "B",
+     "src": [
+      "GA"
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "cabins",
+   "title": "Second class cabins",
+   "items": [
+    {
+     "id": "d-deck",
+     "what": "38 rooms in the 88 ft aft of the saloon",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       709.8,
+       775.6
+      ],
+      "y_ft": [
+       -42,
+       42
+      ],
+      "x_m": [
+       216.35,
+       236.4
+      ],
+      "y_m": [
+       -12.8,
+       12.8
+      ],
+      "length_ft": 65.8,
+      "breadth_ft": 84,
+      "floor_z_ft_at_centre_line": 57.28,
+      "floor_z_m": 17.46
+     }
+    },
+    {
+     "id": "e-deck",
+     "what": "19 second class rooms and 8 first or second off the starboard passage, 4 first class",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ],
+     "box": {
+      "deck": "E",
+      "x_ft": [
+       331.5,
+       759.0
+      ],
+      "y_ft": [
+       11,
+       45
+      ],
+      "x_m": [
+       101.04,
+       231.34
+      ],
+      "y_m": [
+       3.35,
+       13.72
+      ],
+      "length_ft": 427.5,
+      "breadth_ft": 34,
+      "floor_z_ft_at_centre_line": 45.89,
+      "floor_z_m": 13.99
+     }
+    },
+    {
+     "id": "f-deck",
+     "what": "64 rooms in three compartments aft of the engine room",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "F",
+      "x_ft": [
+       585,
+       759
+      ],
+      "y_ft": [
+       -42,
+       42
+      ],
+      "x_m": [
+       178.31,
+       231.34
+      ],
+      "y_m": [
+       -12.8,
+       12.8
+      ],
+      "length_ft": 174,
+      "breadth_ft": 84,
+      "floor_z_ft_at_centre_line": 38.68,
+      "floor_z_m": 11.79
+     }
+    },
+    {
+     "id": "finish",
+     "what": "white enamel walls, mahogany furniture, moquette covers, linoleum tile floor; most rooms on the tandem principle with a passage to the sidelight",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "basin",
+     "what": "folding wash basin cabinet filled by hand",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    },
+    {
+     "id": "numbers",
+     "what": "E1 to E42 first or alternative, E43 to E88 alternative, E89 to E107 second class",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ],
+     "settle": "the deck plans in the US limitation of liability case"
+    },
+    {
+     "id": "partitions",
+     "what": "every room outline and berth number is in records/partitions.json",
+     "conf": "B",
+     "src": [
+      "GA"
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "barber",
+   "title": "Second class barber shop, E deck",
+   "items": [
+    {
+     "id": "room",
+     "what": "barber shop at the forward second class stair, starboard",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "E",
+      "x_ft": [
+       619.6,
+       635.3
+      ],
+      "y_ft": [
+       11.2,
+       22.4
+      ],
+      "x_m": [
+       188.85,
+       193.64
+      ],
+      "y_m": [
+       3.41,
+       6.83
+      ],
+      "length_ft": 15.7,
+      "breadth_ft": 11.2,
+      "floor_z_ft_at_centre_line": 46.62,
+      "floor_z_m": 14.21,
+      "partition_ids": [
+       "E-289"
+      ]
+     }
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "pantry",
+   "title": "Second class pantry, D deck",
+   "items": [
+    {
+     "id": "room",
+     "what": "serving pantry between galley and saloon",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       604.2,
+       628.9
+      ],
+      "y_ft": [
+       -22.0,
+       19.6
+      ],
+      "x_m": [
+       184.16,
+       191.69
+      ],
+      "y_m": [
+       -6.71,
+       5.97
+      ],
+      "length_ft": 24.7,
+      "breadth_ft": 41.6,
+      "floor_z_ft_at_centre_line": 55.51,
+      "floor_z_m": 16.92,
+      "partition_ids": [
+       "D-167"
+      ]
+     }
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  }
+ ],
+ "sources": {
+  "BOT": "British Wreck Commissioner report 1912, description of the ship (Titanic), refs/exterior/text/accomo.txt and refs/below/inquiry/",
+  "GA": "The Shipbuilder June 1911, Plates III to V, one general arrangement for both ships, read through refs/below/plans/PLAN-<deck>.png. X error 0.8 ft on T, O, G, F, E and 1.5 ft above, Y 0.5 ft",
+  "INF": "Inference by the below worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic, refs/below/shipbuilder/",
+  "WP2": "Wikipedia, Second- and third-class facilities on the Titanic, read 2026-12-30, refs/below/web/wiki23.txt (secondary, cites Beveridge 2008 and 2009)"
+ }
+}

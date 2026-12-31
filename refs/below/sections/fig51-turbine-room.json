@@ -1,0 +1,111 @@
+{
+ "image": "fig51-turbine-room.png",
+ "view": "SECTION-turbine",
+ "model": "affine",
+ "extent": [
+  -50,
+  -2,
+  50,
+  72
+ ],
+ "points": [
+  {
+   "name": "C a",
+   "px": [
+    268,
+    168
+   ],
+   "ship": [
+    45.5,
+    65.54
+   ],
+   "check": false
+  },
+  {
+   "name": "C b",
+   "px": [
+    2548,
+    168
+   ],
+   "ship": [
+    -45.5,
+    65.54
+   ],
+   "check": false
+  },
+  {
+   "name": "D a",
+   "px": [
+    256,
+    428
+   ],
+   "ship": [
+    45.8,
+    55.24
+   ],
+   "check": true
+  },
+  {
+   "name": "E b",
+   "px": [
+    2548,
+    654
+   ],
+   "ship": [
+    -46,
+    46.24
+   ],
+   "check": true
+  },
+  {
+   "name": "F a",
+   "px": [
+    246,
+    872
+   ],
+   "ship": [
+    46,
+    37.74
+   ],
+   "check": false
+  },
+  {
+   "name": "F b",
+   "px": [
+    2556,
+    872
+   ],
+   "ship": [
+    -46,
+    37.74
+   ],
+   "check": false
+  },
+  {
+   "name": "tank top",
+   "px": [
+    1396,
+    1630
+   ],
+   "ship": [
+    0,
+    5.25
+   ],
+   "check": true
+  },
+  {
+   "name": "keel",
+   "px": [
+    1396,
+    1768
+   ],
+   "ship": [
+    0,
+    0
+   ],
+   "check": false
+  }
+ ],
+ "note": "Shipbuilder June 1911 Fig 51. Side not printed; the drawing is nearly symmetrical. Taken as looking aft like Fig 53. Station taken as X 615.",
+ "x": 615
+}

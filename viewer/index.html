@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbfbf9" />
+    <title>Titanic</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <canvas id="ship" inert tabindex="0" aria-label="View from where you stand on the ship"></canvas>
+    <div id="aim" hidden></div>
+    <p id="place" class="tag" role="status"></p>
+    <button id="prompt" class="tag" hidden></button>
+    <nav id="decklist" class="tag" aria-label="Decks the lift goes to" hidden></nav>
+    <p id="pause" class="tag" hidden></p>
+    <p id="flying" class="tag" hidden></p>
+    <button id="corner" class="tag" hidden>Plan</button>
+    <section id="evidence" aria-label="How certain is it?" hidden>
+      <h2>How do we know?</h2>
+      <ul id="legend"></ul>
+      <p id="rough" hidden>Paler parts belong to rooms that are not detailed yet.</p>
+      <p id="evidence-help"></p>
+      <button id="evidence-close">Leave this view</button>
+    </section>
+    <aside id="card" aria-live="polite" hidden></aside>
+
+    <main id="cover">
+      <h1>Titanic</h1>
+      <p class="dates">as she was from the 10th to the 15th of April, 1912</p>
+      <img id="profile" src="/sheet/profile.png" alt="Side view of the ship, drawn in 1911, bow to the right" />
+      <button id="aboard" disabled>One moment</button>
+      <i id="leader"></i>
+      <div class="foot">
+        <p id="notice"></p>
+        <p class="keys" id="keys"></p>
+      </div>
+    </main>
+
+    <section id="plan" role="dialog" aria-label="Plan of the ship" hidden>
+      <header>
+        <h2>Plan of the ship</h2>
+        <p id="here"></p>
+      </header>
+      <svg id="side" role="img" aria-label="Side view. The red mark is your position."></svg>
+      <nav id="decks" aria-label="Decks"></nav>
+      <svg id="deck" role="group" aria-label="Deck plan"></svg>
+      <div class="below">
+        <ol id="index"></ol>
+        <p id="source"></p>
+      </div>
+      <div id="moments" role="group" aria-label="Where the ship is"></div>
+      <footer>
+        <button data-do="KeyM">Back to the ship</button>
+        <button data-do="KeyF" id="do-fly"></button>
+        <button data-do="KeyV" id="do-evidence"></button>
+      </footer>
+    </section>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>

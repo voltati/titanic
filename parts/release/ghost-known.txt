@@ -1,0 +1,9 @@
+2	ddeck-saloon Carved_oak_sideboard_darkoak_B_52_ddeck-saloon
+4	hull-S3-boat hull-S3-boat-dome-housing-D
+1	hull-S3-boat hull-S3-boat-roof-fan-F2aftP
+1	hull-S4-boat hull-S4-boat-roof-compass-D
+1	hull-S4-boat hull-S4-boat-roof-fan-angle
+1	hull-S4-boat hull-S4-boat-roof-fan-direct
+1	hull-S4-boat hull-S4-boat-roof-fan-No37
+1	hull-S4-boat hull-S4-boat-roof-fan-tank
+2	hull-S7-B hull-S7-B-covered-gear-D

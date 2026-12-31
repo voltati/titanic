@@ -1,0 +1,58 @@
+{
+ "image": "PLAN-C.png",
+ "view": "PLAN-C",
+ "model": "affine",
+ "extent": [
+  -5,
+  -52,
+  888,
+  52
+ ],
+ "points": [
+  {
+   "name": "X0 Y0",
+   "px": [
+    8880,
+    520
+   ],
+   "ship": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "X850 Y-40",
+   "px": [
+    380,
+    120
+   ],
+   "ship": [
+    850,
+    -40
+   ]
+  },
+  {
+   "name": "X850 Y40",
+   "px": [
+    380,
+    920
+   ],
+   "ship": [
+    850,
+    40
+   ]
+  },
+  {
+   "name": "X0 Y40",
+   "px": [
+    8880,
+    920
+   ],
+   "ship": [
+    0,
+    40
+   ]
+  }
+ ],
+ "note": "rectified from refs/below/plates/p319.png, linear rms 0.46 ft before the piecewise correction, anchors ['stem', 'st2a', 'lift2', 'c1f', 'c2a', 'c2f', 'c3a', 'c3f', 'hatch1', 'hatch2', 'hatch3'], see ../grid/calib.json"
+}

@@ -1,0 +1,94 @@
+{
+ "image": "../../below/plates/p319.png",
+ "view": "PLAN-D",
+ "model": "affine",
+ "extent": [
+  -5,
+  -50,
+  890,
+  50
+ ],
+ "note": "Plate IV. X residuals ft: stem +0.2, casings, registered to E -0.5, stern, from C deck outline and counter +0.3. Scale 11.596 px/ft.",
+ "points": [
+  {
+   "name": "line 100/-40",
+   "px": [
+    9455.9,
+    3018.0
+   ],
+   "ship": [
+    100,
+    -40
+   ]
+  },
+  {
+   "name": "line 100/40",
+   "px": [
+    9463.7,
+    3945.2
+   ],
+   "ship": [
+    100,
+    40
+   ]
+  },
+  {
+   "name": "line 800/-40",
+   "px": [
+    1338.8,
+    3086.0
+   ],
+   "ship": [
+    800,
+    -40
+   ]
+  },
+  {
+   "name": "line 800/40",
+   "px": [
+    1346.6,
+    4013.2
+   ],
+   "ship": [
+    800,
+    40
+   ]
+  },
+  {
+   "name": "stem",
+   "px": [
+    10605,
+    3472.0
+   ],
+   "ship": [
+    1,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "casings, registered to E",
+   "px": [
+    5407,
+    3515.6
+   ],
+   "ship": [
+    450,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "stern, from C deck outline and counter",
+   "px": [
+    455,
+    3557.0
+   ],
+   "ship": [
+    876.3,
+    0
+   ],
+   "check": true
+  }
+ ]
+}

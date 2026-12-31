@@ -1,0 +1,2637 @@
+{
+ "room": "dining-saloon",
+ "title": "First class dining saloon",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "D",
+  "x_ft": [
+   368.1,
+   482.7
+  ],
+  "y_ft": [
+   -46.2,
+   46.2
+  ],
+  "x_m": [
+   112.2,
+   147.13
+  ],
+  "y_m": [
+   -14.08,
+   14.08
+  ],
+  "length_ft": 114.6,
+  "breadth_ft": 92.4,
+  "floor_z_ft_at_centre_line": 54.5,
+  "floor_z_m": 16.61,
+  "y_note": "clipped to the hull. The plate measured -47.6 to 47.1 ft"
+ },
+ "geometry": [
+  {
+   "id": "deck-letter",
+   "what": "The Shipbuilder uses the same deck letters as Titanic: boat deck, A promenade, B bridge, C shelter, D saloon, E upper, F middle, G lower. Its caption to Fig 76, \"on C Deck\", is a misprint. Its own deck list calls D the saloon deck, and the British report and the 1911 plate put both rooms on D.",
+   "conf": "A",
+   "src": [
+    "SB",
+    "BI",
+    "GA"
+   ]
+  },
+  {
+   "id": "size",
+   "what": "114 ft x 92 ft in The Shipbuilder. The British report says 112 ft and the plate measures 114.6 ft",
+   "conf": "B",
+   "src": [
+    "SB",
+    "BI",
+    "GA"
+   ]
+  },
+  {
+   "id": "casing-fwd",
+   "what": "forward casing, with a sideboard across its after face",
+   "conf": "B",
+   "src": [
+    "GA",
+    "SB"
+   ],
+   "box": {
+    "deck": "D",
+    "x_ft": [
+     368.1,
+     390.5
+    ],
+    "y_ft": [
+     -10.3,
+     10.4
+    ],
+    "x_m": [
+     112.2,
+     119.02
+    ],
+    "y_m": [
+     -3.14,
+     3.17
+    ],
+    "length_ft": 22.4,
+    "breadth_ft": 20.7,
+    "floor_z_ft_at_centre_line": 54.66,
+    "floor_z_m": 16.66
+   }
+  },
+  {
+   "id": "casing-aft",
+   "what": "after casing",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "D",
+    "x_ft": [
+     453.9,
+     482.7
+    ],
+    "y_ft": [
+     -10.5,
+     10.5
+    ],
+    "x_m": [
+     138.35,
+     147.13
+    ],
+    "y_m": [
+     -3.2,
+     3.2
+    ],
+    "length_ft": 28.8,
+    "breadth_ft": 21.0,
+    "floor_z_ft_at_centre_line": 54.55,
+    "floor_z_m": 16.63
+   }
+  },
+  {
+   "id": "screens",
+   "what": "T shaped screens that make recessed bays on each side, with arched openings in them",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "doors-aft",
+   "what": "service doors aft, one wide pair each side of the casing and one near each shell",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "pillars",
+   "what": "rows of slender white iron pillars with arched brackets",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "pillar-places",
+   "what": "position of each pillar",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "D deck pillar plan"
+  }
+ ],
+ "items": [
+  {
+   "id": "seen-on-titanic",
+   "what": "seen on Titanic itself: slender pillars with moulded caps, curved brackets up to a deep longitudinal beam, ribbed cove above the beam, strapwork ceiling, arched wall openings, ceiling bowls, white cloths hanging low, and a dark carved sideboard bay on the casing",
+   "conf": "A",
+   "src": [
+    "FRB"
+   ],
+   "note": "The Commons scan is heavily processed. Use it for shapes, never for tone. The ship and date rest on the Commons caption."
+  },
+  {
+   "id": "table-dressing",
+   "what": "on Titanic in service: folded menu cards standing on the tables, glassware, plates and a small flower or fruit piece",
+   "conf": "A",
+   "src": [
+    "FRB"
+   ]
+  },
+  {
+   "id": "lamps-titanic",
+   "what": "no table lamp can be made out in the Titanic photograph, which shows only part of the room by day",
+   "conf": "C",
+   "src": [
+    "FRB"
+   ],
+   "conflict": "The Olympic plate shows shaded lamps on several tables. Keep them as class evidence."
+  },
+  {
+   "id": "mirrors",
+   "what": "arched openings with glazing or mirror on the after wall, and carved scroll frieze over the doors",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "chair-back",
+   "what": "chair backs have a shaped top rail, and the arms end in a carved scroll",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "style",
+   "what": "Jacobean after Hatfield and Haddon Hall, painted white",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "what": "white plaster with strapwork ribs and a deep curved cove",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "windows",
+   "what": "groups of tall leaded windows inside the paired sidelights, lit from behind at night",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "lino tiles that copy a Turkish carpet pattern",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "floor-colour",
+   "what": "red and blue, with gold in one account",
+   "conf": "C",
+   "src": [
+    "WFC",
+    "BRY"
+   ],
+   "conflict": "The accounts differ on gold and on which colour leads."
+  },
+  {
+   "id": "chairs",
+   "what": "oak armchairs, high padded back, brass studs, fixed to nothing: they do not swivel",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "chair-colour",
+   "what": "green leather",
+   "conf": "C",
+   "src": [
+    "LLR",
+    "WFC"
+   ]
+  },
+  {
+   "id": "piano",
+   "what": "oak piano, place not shown on the plan",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "sideboard",
+   "what": "carved oak sideboards at the forward and after ends of the middle part, on the casings",
+   "conf": "B",
+   "src": [
+    "SB",
+    "WFC"
+   ]
+  },
+  {
+   "id": "linen",
+   "what": "white cloths, folded napkins and glassware on the tables",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "table-lamps",
+   "what": "small table lamps with dark shades on several tables, seen in the Shipbuilder plate",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "lamp-colour",
+   "what": "colour of the table lamp shades",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A colour plate or a recovered lamp"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "bowls",
+   "what": "fluted glass bowls with dark gilt rims, one in the middle of each ceiling panel, more than 20 in view",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "saloon-001",
+   "type": "rectangular table",
+   "x_ft": 371.0,
+   "y_ft": -43.3,
+   "x_m": 113.08,
+   "y_m": -13.2,
+   "size_fore_aft_ft": 2.8,
+   "size_athwart_ft": 1.6,
+   "seats": 2,
+   "px": [
+    285,
+    746
+   ]
+  },
+  {
+   "id": "saloon-002",
+   "type": "rectangular table",
+   "x_ft": 369.9,
+   "y_ft": -37.7,
+   "x_m": 112.73,
+   "y_m": -11.48,
+   "size_fore_aft_ft": 2.9,
+   "size_athwart_ft": 2.0,
+   "seats": 2,
+   "px": [
+    338,
+    735
+   ]
+  },
+  {
+   "id": "saloon-003",
+   "type": "rectangular table",
+   "x_ft": 370.4,
+   "y_ft": -30.0,
+   "x_m": 112.9,
+   "y_m": -9.13,
+   "size_fore_aft_ft": 3.9,
+   "size_athwart_ft": 3.1,
+   "seats": 4,
+   "px": [
+    412,
+    741
+   ]
+  },
+  {
+   "id": "saloon-004",
+   "type": "rectangular table",
+   "x_ft": 372.2,
+   "y_ft": -19.9,
+   "x_m": 113.46,
+   "y_m": -6.07,
+   "size_fore_aft_ft": 4.1,
+   "size_athwart_ft": 4.4,
+   "seats": 8,
+   "px": [
+    508,
+    760
+   ]
+  },
+  {
+   "id": "saloon-005",
+   "type": "rectangular table",
+   "x_ft": 377.9,
+   "y_ft": -39.1,
+   "x_m": 115.17,
+   "y_m": -11.92,
+   "size_fore_aft_ft": 3.2,
+   "size_athwart_ft": 4.2,
+   "seats": 5,
+   "px": [
+    324,
+    813
+   ]
+  },
+  {
+   "id": "saloon-006",
+   "type": "rectangular table",
+   "x_ft": 382.1,
+   "y_ft": -19.0,
+   "x_m": 116.46,
+   "y_m": -5.8,
+   "size_fore_aft_ft": 3.6,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    516,
+    856
+   ]
+  },
+  {
+   "id": "saloon-007",
+   "type": "rectangular table",
+   "x_ft": 387.6,
+   "y_ft": -39.1,
+   "x_m": 118.14,
+   "y_m": -11.93,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 4.2,
+   "seats": 6,
+   "px": [
+    324,
+    907
+   ]
+  },
+  {
+   "id": "saloon-008",
+   "type": "rectangular table",
+   "x_ft": 387.9,
+   "y_ft": -19.0,
+   "x_m": 118.24,
+   "y_m": -5.79,
+   "size_fore_aft_ft": 3.4,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    516,
+    912
+   ]
+  },
+  {
+   "id": "saloon-009",
+   "type": "rectangular table",
+   "x_ft": 397.4,
+   "y_ft": -39.1,
+   "x_m": 121.12,
+   "y_m": -11.91,
+   "size_fore_aft_ft": 2.9,
+   "size_athwart_ft": 4.3,
+   "seats": 6,
+   "px": [
+    324,
+    1002
+   ]
+  },
+  {
+   "id": "saloon-010",
+   "type": "rectangular table",
+   "x_ft": 396.4,
+   "y_ft": -20.1,
+   "x_m": 120.82,
+   "y_m": -6.13,
+   "size_fore_aft_ft": 3.9,
+   "size_athwart_ft": 4.6,
+   "seats": 8,
+   "px": [
+    505,
+    994
+   ]
+  },
+  {
+   "id": "saloon-011",
+   "type": "rectangular table",
+   "x_ft": 403.4,
+   "y_ft": -43.6,
+   "x_m": 122.97,
+   "y_m": -13.29,
+   "size_fore_aft_ft": 2.3,
+   "size_athwart_ft": 1.3,
+   "seats": 2,
+   "px": [
+    280,
+    1060
+   ]
+  },
+  {
+   "id": "saloon-012",
+   "type": "rectangular table",
+   "x_ft": 404.2,
+   "y_ft": -37.1,
+   "x_m": 123.21,
+   "y_m": -11.31,
+   "size_fore_aft_ft": 3.6,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    342,
+    1068
+   ]
+  },
+  {
+   "id": "saloon-013",
+   "type": "rectangular table",
+   "x_ft": 402.4,
+   "y_ft": -30.7,
+   "x_m": 122.66,
+   "y_m": -9.36,
+   "size_fore_aft_ft": 2.4,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    404,
+    1051
+   ]
+  },
+  {
+   "id": "saloon-014",
+   "type": "rectangular table",
+   "x_ft": 402.6,
+   "y_ft": -27.9,
+   "x_m": 122.71,
+   "y_m": -8.51,
+   "size_fore_aft_ft": 2.3,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    430,
+    1053
+   ]
+  },
+  {
+   "id": "saloon-015",
+   "type": "rectangular table",
+   "x_ft": 406.4,
+   "y_ft": -20.1,
+   "x_m": 123.88,
+   "y_m": -6.11,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.5,
+   "seats": 6,
+   "px": [
+    505,
+    1091
+   ]
+  },
+  {
+   "id": "saloon-016",
+   "type": "rectangular table",
+   "x_ft": 409.8,
+   "y_ft": -37.1,
+   "x_m": 124.9,
+   "y_m": -11.32,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    342,
+    1122
+   ]
+  },
+  {
+   "id": "saloon-017",
+   "type": "rectangular table",
+   "x_ft": 414.2,
+   "y_ft": -43.9,
+   "x_m": 126.25,
+   "y_m": -13.37,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 1.6,
+   "seats": 2,
+   "px": [
+    277,
+    1164
+   ]
+  },
+  {
+   "id": "saloon-018",
+   "type": "rectangular table",
+   "x_ft": 411.8,
+   "y_ft": -30.7,
+   "x_m": 125.51,
+   "y_m": -9.36,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 1.6,
+   "seats": 2,
+   "px": [
+    403,
+    1142
+   ]
+  },
+  {
+   "id": "saloon-019",
+   "type": "rectangular table",
+   "x_ft": 411.7,
+   "y_ft": -28.1,
+   "x_m": 125.5,
+   "y_m": -8.55,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 1.6,
+   "seats": 2,
+   "px": [
+    428,
+    1142
+   ]
+  },
+  {
+   "id": "saloon-020",
+   "type": "rectangular table",
+   "x_ft": 414.9,
+   "y_ft": -37.2,
+   "x_m": 126.46,
+   "y_m": -11.33,
+   "size_fore_aft_ft": 4.0,
+   "size_athwart_ft": 2.7,
+   "seats": 5,
+   "px": [
+    341,
+    1172
+   ]
+  },
+  {
+   "id": "saloon-021",
+   "type": "rectangular table",
+   "x_ft": 416.5,
+   "y_ft": -20.1,
+   "x_m": 126.96,
+   "y_m": -6.12,
+   "size_fore_aft_ft": 4.1,
+   "size_athwart_ft": 4.4,
+   "seats": 8,
+   "px": [
+    505,
+    1189
+   ]
+  },
+  {
+   "id": "saloon-022",
+   "type": "rectangular table",
+   "x_ft": 397.7,
+   "y_ft": -8.2,
+   "x_m": 121.21,
+   "y_m": -2.49,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 4.2,
+   "seats": 4,
+   "px": [
+    619,
+    1007
+   ]
+  },
+  {
+   "id": "saloon-023",
+   "type": "rectangular table",
+   "x_ft": 400.4,
+   "y_ft": 0.1,
+   "x_m": 122.05,
+   "y_m": 0.04,
+   "size_fore_aft_ft": 3.9,
+   "size_athwart_ft": 3.9,
+   "seats": 6,
+   "px": [
+    699,
+    1035
+   ]
+  },
+  {
+   "id": "saloon-024",
+   "type": "rectangular table",
+   "x_ft": 397.5,
+   "y_ft": 8.0,
+   "x_m": 121.16,
+   "y_m": 2.44,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 4.2,
+   "seats": 4,
+   "px": [
+    774,
+    1007
+   ]
+  },
+  {
+   "id": "saloon-025",
+   "type": "rectangular table",
+   "x_ft": 406.4,
+   "y_ft": -8.2,
+   "x_m": 123.86,
+   "y_m": -2.5,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.2,
+   "seats": 5,
+   "px": [
+    619,
+    1092
+   ]
+  },
+  {
+   "id": "saloon-026",
+   "type": "rectangular table",
+   "x_ft": 406.5,
+   "y_ft": 7.9,
+   "x_m": 123.9,
+   "y_m": 2.42,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 4.2,
+   "seats": 5,
+   "px": [
+    773,
+    1094
+   ]
+  },
+  {
+   "id": "saloon-027",
+   "type": "rectangular table",
+   "x_ft": 411.2,
+   "y_ft": 0.1,
+   "x_m": 125.32,
+   "y_m": 0.03,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 3.9,
+   "seats": 4,
+   "px": [
+    698,
+    1139
+   ]
+  },
+  {
+   "id": "saloon-028",
+   "type": "rectangular table",
+   "x_ft": 415.9,
+   "y_ft": -8.3,
+   "x_m": 126.77,
+   "y_m": -2.53,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 4.4,
+   "seats": 5,
+   "px": [
+    618,
+    1184
+   ]
+  },
+  {
+   "id": "saloon-029",
+   "type": "rectangular table",
+   "x_ft": 415.9,
+   "y_ft": 8.0,
+   "x_m": 126.76,
+   "y_m": 2.43,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.2,
+   "seats": 5,
+   "px": [
+    773,
+    1185
+   ]
+  },
+  {
+   "id": "saloon-030",
+   "type": "rectangular table",
+   "x_ft": 372.1,
+   "y_ft": 20.3,
+   "x_m": 113.42,
+   "y_m": 6.18,
+   "size_fore_aft_ft": 4.3,
+   "size_athwart_ft": 4.4,
+   "seats": 8,
+   "px": [
+    893,
+    763
+   ]
+  },
+  {
+   "id": "saloon-031",
+   "type": "rectangular table",
+   "x_ft": 369.8,
+   "y_ft": 30.5,
+   "x_m": 112.71,
+   "y_m": 9.29,
+   "size_fore_aft_ft": 2.8,
+   "size_athwart_ft": 3.0,
+   "seats": 4,
+   "px": [
+    991,
+    741
+   ]
+  },
+  {
+   "id": "saloon-032",
+   "type": "rectangular table",
+   "x_ft": 369.8,
+   "y_ft": 38.1,
+   "x_m": 112.71,
+   "y_m": 11.62,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 2.6,
+   "seats": 2,
+   "px": [
+    1064,
+    741
+   ]
+  },
+  {
+   "id": "saloon-033",
+   "type": "rectangular table",
+   "x_ft": 370.8,
+   "y_ft": 43.6,
+   "x_m": 113.01,
+   "y_m": 13.28,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    1116,
+    751
+   ]
+  },
+  {
+   "id": "saloon-034",
+   "type": "rectangular table",
+   "x_ft": 378.1,
+   "y_ft": 39.5,
+   "x_m": 115.24,
+   "y_m": 12.03,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.3,
+   "seats": 5,
+   "px": [
+    1076,
+    822
+   ]
+  },
+  {
+   "id": "saloon-035",
+   "type": "rectangular table",
+   "x_ft": 382.1,
+   "y_ft": 19.1,
+   "x_m": 116.45,
+   "y_m": 5.83,
+   "size_fore_aft_ft": 3.5,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    882,
+    859
+   ]
+  },
+  {
+   "id": "saloon-036",
+   "type": "rectangular table",
+   "x_ft": 388.1,
+   "y_ft": 19.2,
+   "x_m": 118.28,
+   "y_m": 5.84,
+   "size_fore_aft_ft": 3.5,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    882,
+    917
+   ]
+  },
+  {
+   "id": "saloon-037",
+   "type": "rectangular table",
+   "x_ft": 387.8,
+   "y_ft": 39.4,
+   "x_m": 118.21,
+   "y_m": 12.02,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 4.3,
+   "seats": 6,
+   "px": [
+    1076,
+    916
+   ]
+  },
+  {
+   "id": "saloon-038",
+   "type": "rectangular table",
+   "x_ft": 396.1,
+   "y_ft": 20.1,
+   "x_m": 120.74,
+   "y_m": 6.13,
+   "size_fore_aft_ft": 3.9,
+   "size_athwart_ft": 4.3,
+   "seats": 8,
+   "px": [
+    890,
+    995
+   ]
+  },
+  {
+   "id": "saloon-039",
+   "type": "rectangular table",
+   "x_ft": 397.2,
+   "y_ft": 39.5,
+   "x_m": 121.05,
+   "y_m": 12.04,
+   "size_fore_aft_ft": 2.9,
+   "size_athwart_ft": 4.3,
+   "seats": 6,
+   "px": [
+    1076,
+    1007
+   ]
+  },
+  {
+   "id": "saloon-040",
+   "type": "rectangular table",
+   "x_ft": 402.1,
+   "y_ft": 28.0,
+   "x_m": 122.57,
+   "y_m": 8.53,
+   "size_fore_aft_ft": 2.2,
+   "size_athwart_ft": 1.2,
+   "seats": 2,
+   "px": [
+    965,
+    1054
+   ]
+  },
+  {
+   "id": "saloon-041",
+   "type": "rectangular table",
+   "x_ft": 402.1,
+   "y_ft": 30.6,
+   "x_m": 122.56,
+   "y_m": 9.32,
+   "size_fore_aft_ft": 2.2,
+   "size_athwart_ft": 1.2,
+   "seats": 2,
+   "px": [
+    990,
+    1054
+   ]
+  },
+  {
+   "id": "saloon-042",
+   "type": "rectangular table",
+   "x_ft": 404.1,
+   "y_ft": 37.1,
+   "x_m": 123.17,
+   "y_m": 11.32,
+   "size_fore_aft_ft": 3.2,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    1053,
+    1074
+   ]
+  },
+  {
+   "id": "saloon-043",
+   "type": "rectangular table",
+   "x_ft": 402.7,
+   "y_ft": 43.9,
+   "x_m": 122.74,
+   "y_m": 13.39,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    1118,
+    1061
+   ]
+  },
+  {
+   "id": "saloon-044",
+   "type": "rectangular table",
+   "x_ft": 406.4,
+   "y_ft": 19.7,
+   "x_m": 123.88,
+   "y_m": 5.99,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 3.6,
+   "seats": 6,
+   "px": [
+    885,
+    1095
+   ]
+  },
+  {
+   "id": "saloon-045",
+   "type": "rectangular table",
+   "x_ft": 409.5,
+   "y_ft": 37.2,
+   "x_m": 124.81,
+   "y_m": 11.33,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    1053,
+    1126
+   ]
+  },
+  {
+   "id": "saloon-046",
+   "type": "rectangular table",
+   "x_ft": 411.9,
+   "y_ft": 27.9,
+   "x_m": 125.54,
+   "y_m": 8.51,
+   "size_fore_aft_ft": 2.2,
+   "size_athwart_ft": 1.2,
+   "seats": 2,
+   "px": [
+    964,
+    1148
+   ]
+  },
+  {
+   "id": "saloon-047",
+   "type": "rectangular table",
+   "x_ft": 411.8,
+   "y_ft": 30.6,
+   "x_m": 125.53,
+   "y_m": 9.32,
+   "size_fore_aft_ft": 2.2,
+   "size_athwart_ft": 1.2,
+   "seats": 2,
+   "px": [
+    990,
+    1148
+   ]
+  },
+  {
+   "id": "saloon-048",
+   "type": "rectangular table",
+   "x_ft": 414.5,
+   "y_ft": 37.2,
+   "x_m": 126.33,
+   "y_m": 11.33,
+   "size_fore_aft_ft": 4.0,
+   "size_athwart_ft": 2.7,
+   "seats": 5,
+   "px": [
+    1053,
+    1174
+   ]
+  },
+  {
+   "id": "saloon-049",
+   "type": "rectangular table",
+   "x_ft": 414.1,
+   "y_ft": 43.9,
+   "x_m": 126.21,
+   "y_m": 13.39,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 2.0,
+   "seats": 2,
+   "px": [
+    1117,
+    1171
+   ]
+  },
+  {
+   "id": "saloon-050",
+   "type": "rectangular table",
+   "x_ft": 416.3,
+   "y_ft": 20.0,
+   "x_m": 126.88,
+   "y_m": 6.1,
+   "size_fore_aft_ft": 3.9,
+   "size_athwart_ft": 4.3,
+   "seats": 8,
+   "px": [
+    888,
+    1190
+   ]
+  },
+  {
+   "id": "saloon-051",
+   "type": "rectangular table",
+   "x_ft": 425.5,
+   "y_ft": -40.8,
+   "x_m": 129.69,
+   "y_m": -12.44,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.7,
+   "seats": 6,
+   "px": [
+    306,
+    1274
+   ]
+  },
+  {
+   "id": "saloon-052",
+   "type": "rectangular table",
+   "x_ft": 424.9,
+   "y_ft": -19.3,
+   "x_m": 129.51,
+   "y_m": -5.89,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    511,
+    1270
+   ]
+  },
+  {
+   "id": "saloon-053",
+   "type": "rectangular table",
+   "x_ft": 424.9,
+   "y_ft": -9.2,
+   "x_m": 129.52,
+   "y_m": -2.81,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 2.1,
+   "seats": 2,
+   "px": [
+    608,
+    1272
+   ]
+  },
+  {
+   "id": "saloon-054",
+   "type": "rectangular table",
+   "x_ft": 424.9,
+   "y_ft": 8.7,
+   "x_m": 129.51,
+   "y_m": 2.66,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 2.3,
+   "seats": 2,
+   "px": [
+    780,
+    1273
+   ]
+  },
+  {
+   "id": "saloon-055",
+   "type": "rectangular table",
+   "x_ft": 424.6,
+   "y_ft": 19.4,
+   "x_m": 129.42,
+   "y_m": 5.9,
+   "size_fore_aft_ft": 3.6,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    882,
+    1271
+   ]
+  },
+  {
+   "id": "saloon-056",
+   "type": "rectangular table",
+   "x_ft": 425.2,
+   "y_ft": 40.7,
+   "x_m": 129.62,
+   "y_m": 12.4,
+   "size_fore_aft_ft": 2.9,
+   "size_athwart_ft": 4.5,
+   "seats": 6,
+   "px": [
+    1086,
+    1279
+   ]
+  },
+  {
+   "id": "saloon-057",
+   "type": "rectangular table",
+   "x_ft": 436.3,
+   "y_ft": -44.0,
+   "x_m": 132.98,
+   "y_m": -13.42,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    275,
+    1378
+   ]
+  },
+  {
+   "id": "saloon-058",
+   "type": "rectangular table",
+   "x_ft": 435.4,
+   "y_ft": -37.4,
+   "x_m": 132.71,
+   "y_m": -11.4,
+   "size_fore_aft_ft": 4.0,
+   "size_athwart_ft": 2.9,
+   "seats": 5,
+   "px": [
+    338,
+    1370
+   ]
+  },
+  {
+   "id": "saloon-059",
+   "type": "rectangular table",
+   "x_ft": 438.2,
+   "y_ft": -31.2,
+   "x_m": 133.55,
+   "y_m": -9.5,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    397,
+    1398
+   ]
+  },
+  {
+   "id": "saloon-060",
+   "type": "rectangular table",
+   "x_ft": 438.2,
+   "y_ft": -28.2,
+   "x_m": 133.56,
+   "y_m": -8.59,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    426,
+    1398
+   ]
+  },
+  {
+   "id": "saloon-061",
+   "type": "rectangular table",
+   "x_ft": 433.4,
+   "y_ft": -20.1,
+   "x_m": 132.1,
+   "y_m": -6.13,
+   "size_fore_aft_ft": 4.1,
+   "size_athwart_ft": 4.4,
+   "seats": 8,
+   "px": [
+    503,
+    1352
+   ]
+  },
+  {
+   "id": "saloon-062",
+   "type": "rectangular table",
+   "x_ft": 440.2,
+   "y_ft": -37.4,
+   "x_m": 134.17,
+   "y_m": -11.4,
+   "size_fore_aft_ft": 3.5,
+   "size_athwart_ft": 2.9,
+   "seats": 4,
+   "px": [
+    338,
+    1417
+   ]
+  },
+  {
+   "id": "saloon-063",
+   "type": "rectangular table",
+   "x_ft": 443.5,
+   "y_ft": -20.1,
+   "x_m": 135.18,
+   "y_m": -6.12,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.4,
+   "seats": 6,
+   "px": [
+    503,
+    1450
+   ]
+  },
+  {
+   "id": "saloon-064",
+   "type": "rectangular table",
+   "x_ft": 445.7,
+   "y_ft": -37.4,
+   "x_m": 135.85,
+   "y_m": -11.39,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    338,
+    1470
+   ]
+  },
+  {
+   "id": "saloon-065",
+   "type": "rectangular table",
+   "x_ft": 446.7,
+   "y_ft": -43.4,
+   "x_m": 136.16,
+   "y_m": -13.24,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    280,
+    1479
+   ]
+  },
+  {
+   "id": "saloon-066",
+   "type": "rectangular table",
+   "x_ft": 447.8,
+   "y_ft": -31.1,
+   "x_m": 136.5,
+   "y_m": -9.49,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    397,
+    1491
+   ]
+  },
+  {
+   "id": "saloon-067",
+   "type": "rectangular table",
+   "x_ft": 447.8,
+   "y_ft": -28.1,
+   "x_m": 136.49,
+   "y_m": -8.58,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    426,
+    1491
+   ]
+  },
+  {
+   "id": "saloon-068",
+   "type": "rectangular table",
+   "x_ft": 453.3,
+   "y_ft": -39.5,
+   "x_m": 138.16,
+   "y_m": -12.05,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 4.2,
+   "seats": 6,
+   "px": [
+    317,
+    1543
+   ]
+  },
+  {
+   "id": "saloon-069",
+   "type": "rectangular table",
+   "x_ft": 453.7,
+   "y_ft": -20.2,
+   "x_m": 138.3,
+   "y_m": -6.16,
+   "size_fore_aft_ft": 4.3,
+   "size_athwart_ft": 4.4,
+   "seats": 8,
+   "px": [
+    502,
+    1549
+   ]
+  },
+  {
+   "id": "saloon-070",
+   "type": "rectangular table",
+   "x_ft": 463.1,
+   "y_ft": -39.6,
+   "x_m": 141.14,
+   "y_m": -12.07,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 4.3,
+   "seats": 6,
+   "px": [
+    316,
+    1638
+   ]
+  },
+  {
+   "id": "saloon-071",
+   "type": "rectangular table",
+   "x_ft": 462.0,
+   "y_ft": -19.3,
+   "x_m": 140.81,
+   "y_m": -5.89,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 2.6,
+   "seats": 4,
+   "px": [
+    510,
+    1629
+   ]
+  },
+  {
+   "id": "saloon-072",
+   "type": "rectangular table",
+   "x_ft": 467.8,
+   "y_ft": -19.4,
+   "x_m": 142.59,
+   "y_m": -5.9,
+   "size_fore_aft_ft": 3.6,
+   "size_athwart_ft": 2.6,
+   "seats": 4,
+   "px": [
+    509,
+    1686
+   ]
+  },
+  {
+   "id": "saloon-073",
+   "type": "rectangular table",
+   "x_ft": 472.6,
+   "y_ft": -39.7,
+   "x_m": 144.05,
+   "y_m": -12.1,
+   "size_fore_aft_ft": 2.9,
+   "size_athwart_ft": 4.3,
+   "seats": 5,
+   "px": [
+    314,
+    1730
+   ]
+  },
+  {
+   "id": "saloon-074",
+   "type": "rectangular table",
+   "x_ft": 478.9,
+   "y_ft": -43.6,
+   "x_m": 145.95,
+   "y_m": -13.29,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 1.3,
+   "seats": 2,
+   "px": [
+    276,
+    1791
+   ]
+  },
+  {
+   "id": "saloon-075",
+   "type": "rectangular table",
+   "x_ft": 479.8,
+   "y_ft": -38.9,
+   "x_m": 146.25,
+   "y_m": -11.87,
+   "size_fore_aft_ft": 3.6,
+   "size_athwart_ft": 3.0,
+   "seats": 4,
+   "px": [
+    321,
+    1801
+   ]
+  },
+  {
+   "id": "saloon-076",
+   "type": "rectangular table",
+   "x_ft": 477.7,
+   "y_ft": -20.3,
+   "x_m": 145.61,
+   "y_m": -6.19,
+   "size_fore_aft_ft": 4.3,
+   "size_athwart_ft": 4.4,
+   "seats": 8,
+   "px": [
+    500,
+    1782
+   ]
+  },
+  {
+   "id": "saloon-077",
+   "type": "rectangular table",
+   "x_ft": 434.0,
+   "y_ft": -8.3,
+   "x_m": 132.3,
+   "y_m": -2.54,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.2,
+   "seats": 5,
+   "px": [
+    616,
+    1360
+   ]
+  },
+  {
+   "id": "saloon-078",
+   "type": "rectangular table",
+   "x_ft": 434.1,
+   "y_ft": 7.9,
+   "x_m": 132.31,
+   "y_m": 2.4,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 3.9,
+   "seats": 5,
+   "px": [
+    771,
+    1362
+   ]
+  },
+  {
+   "id": "saloon-079",
+   "type": "rectangular table",
+   "x_ft": 438.4,
+   "y_ft": -0.1,
+   "x_m": 133.62,
+   "y_m": -0.02,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 3.8,
+   "seats": 4,
+   "px": [
+    695,
+    1403
+   ]
+  },
+  {
+   "id": "saloon-080",
+   "type": "rectangular table",
+   "x_ft": 443.4,
+   "y_ft": -8.4,
+   "x_m": 135.14,
+   "y_m": -2.56,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.2,
+   "seats": 4,
+   "px": [
+    615,
+    1450
+   ]
+  },
+  {
+   "id": "saloon-081",
+   "type": "rectangular table",
+   "x_ft": 443.4,
+   "y_ft": 7.8,
+   "x_m": 135.14,
+   "y_m": 2.39,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 3.9,
+   "seats": 4,
+   "px": [
+    771,
+    1452
+   ]
+  },
+  {
+   "id": "saloon-082",
+   "type": "rectangular table",
+   "x_ft": 448.1,
+   "y_ft": -0.2,
+   "x_m": 136.58,
+   "y_m": -0.05,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 3.8,
+   "seats": 4,
+   "px": [
+    694,
+    1497
+   ]
+  },
+  {
+   "id": "saloon-083",
+   "type": "rectangular table",
+   "x_ft": 433.3,
+   "y_ft": 19.9,
+   "x_m": 132.08,
+   "y_m": 6.07,
+   "size_fore_aft_ft": 4.1,
+   "size_athwart_ft": 4.4,
+   "seats": 8,
+   "px": [
+    887,
+    1355
+   ]
+  },
+  {
+   "id": "saloon-084",
+   "type": "rectangular table",
+   "x_ft": 435.2,
+   "y_ft": 37.0,
+   "x_m": 132.63,
+   "y_m": 11.29,
+   "size_fore_aft_ft": 3.4,
+   "size_athwart_ft": 2.9,
+   "seats": 5,
+   "px": [
+    1050,
+    1375
+   ]
+  },
+  {
+   "id": "saloon-085",
+   "type": "rectangular table",
+   "x_ft": 436.3,
+   "y_ft": 43.8,
+   "x_m": 132.99,
+   "y_m": 13.36,
+   "size_fore_aft_ft": 2.4,
+   "size_athwart_ft": 1.6,
+   "seats": 2,
+   "px": [
+    1115,
+    1386
+   ]
+  },
+  {
+   "id": "saloon-086",
+   "type": "rectangular table",
+   "x_ft": 438.4,
+   "y_ft": 27.8,
+   "x_m": 133.62,
+   "y_m": 8.49,
+   "size_fore_aft_ft": 2.3,
+   "size_athwart_ft": 1.2,
+   "seats": 2,
+   "px": [
+    962,
+    1405
+   ]
+  },
+  {
+   "id": "saloon-087",
+   "type": "rectangular table",
+   "x_ft": 438.4,
+   "y_ft": 30.3,
+   "x_m": 133.61,
+   "y_m": 9.24,
+   "size_fore_aft_ft": 2.3,
+   "size_athwart_ft": 1.2,
+   "seats": 2,
+   "px": [
+    986,
+    1405
+   ]
+  },
+  {
+   "id": "saloon-088",
+   "type": "rectangular table",
+   "x_ft": 440.3,
+   "y_ft": 37.1,
+   "x_m": 134.19,
+   "y_m": 11.29,
+   "size_fore_aft_ft": 3.5,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    1050,
+    1424
+   ]
+  },
+  {
+   "id": "saloon-089",
+   "type": "rectangular table",
+   "x_ft": 443.4,
+   "y_ft": 19.5,
+   "x_m": 135.14,
+   "y_m": 5.95,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 3.8,
+   "seats": 6,
+   "px": [
+    882,
+    1453
+   ]
+  },
+  {
+   "id": "saloon-090",
+   "type": "rectangular table",
+   "x_ft": 445.8,
+   "y_ft": 36.9,
+   "x_m": 135.87,
+   "y_m": 11.26,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 2.7,
+   "seats": 4,
+   "px": [
+    1049,
+    1478
+   ]
+  },
+  {
+   "id": "saloon-091",
+   "type": "rectangular table",
+   "x_ft": 447.8,
+   "y_ft": 27.8,
+   "x_m": 136.5,
+   "y_m": 8.48,
+   "size_fore_aft_ft": 2.3,
+   "size_athwart_ft": 1.0,
+   "seats": 2,
+   "px": [
+    962,
+    1497
+   ]
+  },
+  {
+   "id": "saloon-092",
+   "type": "rectangular table",
+   "x_ft": 447.8,
+   "y_ft": 30.2,
+   "x_m": 136.5,
+   "y_m": 9.21,
+   "size_fore_aft_ft": 2.3,
+   "size_athwart_ft": 1.0,
+   "seats": 2,
+   "px": [
+    985,
+    1497
+   ]
+  },
+  {
+   "id": "saloon-093",
+   "type": "rectangular table",
+   "x_ft": 446.3,
+   "y_ft": 43.3,
+   "x_m": 136.03,
+   "y_m": 13.2,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    1110,
+    1483
+   ]
+  },
+  {
+   "id": "saloon-094",
+   "type": "rectangular table",
+   "x_ft": 453.0,
+   "y_ft": 39.3,
+   "x_m": 138.07,
+   "y_m": 11.96,
+   "size_fore_aft_ft": 3.1,
+   "size_athwart_ft": 4.4,
+   "seats": 6,
+   "px": [
+    1071,
+    1548
+   ]
+  },
+  {
+   "id": "saloon-095",
+   "type": "rectangular table",
+   "x_ft": 453.7,
+   "y_ft": 19.6,
+   "x_m": 138.28,
+   "y_m": 5.98,
+   "size_fore_aft_ft": 4.3,
+   "size_athwart_ft": 3.9,
+   "seats": 8,
+   "px": [
+    883,
+    1553
+   ]
+  },
+  {
+   "id": "saloon-096",
+   "type": "rectangular table",
+   "x_ft": 462.8,
+   "y_ft": 39.2,
+   "x_m": 141.07,
+   "y_m": 11.96,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 4.4,
+   "seats": 6,
+   "px": [
+    1070,
+    1643
+   ]
+  },
+  {
+   "id": "saloon-097",
+   "type": "rectangular table",
+   "x_ft": 462.1,
+   "y_ft": 18.8,
+   "x_m": 140.86,
+   "y_m": 5.74,
+   "size_fore_aft_ft": 3.5,
+   "size_athwart_ft": 2.3,
+   "seats": 4,
+   "px": [
+    875,
+    1634
+   ]
+  },
+  {
+   "id": "saloon-098",
+   "type": "rectangular table",
+   "x_ft": 467.9,
+   "y_ft": 18.9,
+   "x_m": 142.62,
+   "y_m": 5.75,
+   "size_fore_aft_ft": 3.7,
+   "size_athwart_ft": 2.4,
+   "seats": 4,
+   "px": [
+    875,
+    1690
+   ]
+  },
+  {
+   "id": "saloon-099",
+   "type": "rectangular table",
+   "x_ft": 472.4,
+   "y_ft": 39.2,
+   "x_m": 143.98,
+   "y_m": 11.95,
+   "size_fore_aft_ft": 2.7,
+   "size_athwart_ft": 4.4,
+   "seats": 5,
+   "px": [
+    1069,
+    1735
+   ]
+  },
+  {
+   "id": "saloon-100",
+   "type": "rectangular table",
+   "x_ft": 478.9,
+   "y_ft": 43.1,
+   "x_m": 145.98,
+   "y_m": 13.15,
+   "size_fore_aft_ft": 3.0,
+   "size_athwart_ft": 1.4,
+   "seats": 2,
+   "px": [
+    1107,
+    1799
+   ]
+  },
+  {
+   "id": "saloon-101",
+   "type": "rectangular table",
+   "x_ft": 480.0,
+   "y_ft": 38.0,
+   "x_m": 146.31,
+   "y_m": 11.57,
+   "size_fore_aft_ft": 3.6,
+   "size_athwart_ft": 2.9,
+   "seats": 4,
+   "px": [
+    1057,
+    1809
+   ]
+  },
+  {
+   "id": "saloon-102",
+   "type": "rectangular table",
+   "x_ft": 477.9,
+   "y_ft": 19.7,
+   "x_m": 145.66,
+   "y_m": 6.02,
+   "size_fore_aft_ft": 4.4,
+   "size_athwart_ft": 4.4,
+   "seats": 8,
+   "px": [
+    883,
+    1787
+   ]
+  },
+  {
+   "id": "saloon-103",
+   "type": "round table",
+   "x_ft": 380.3,
+   "y_ft": -29.3,
+   "x_m": 115.93,
+   "y_m": -8.92,
+   "size_fore_aft_ft": 4.7,
+   "size_athwart_ft": 4.7,
+   "seats": 8,
+   "px": [
+    418,
+    838
+   ]
+  },
+  {
+   "id": "saloon-104",
+   "type": "round table",
+   "x_ft": 391.5,
+   "y_ft": -29.3,
+   "x_m": 119.32,
+   "y_m": -8.92,
+   "size_fore_aft_ft": 4.7,
+   "size_athwart_ft": 4.7,
+   "seats": 8,
+   "px": [
+    418,
+    945
+   ]
+  },
+  {
+   "id": "saloon-105",
+   "type": "round table",
+   "x_ft": 380.3,
+   "y_ft": 29.4,
+   "x_m": 115.91,
+   "y_m": 8.97,
+   "size_fore_aft_ft": 4.7,
+   "size_athwart_ft": 4.7,
+   "seats": 8,
+   "px": [
+    980,
+    843
+   ]
+  },
+  {
+   "id": "saloon-106",
+   "type": "round table",
+   "x_ft": 391.7,
+   "y_ft": 29.4,
+   "x_m": 119.39,
+   "y_m": 8.97,
+   "size_fore_aft_ft": 4.7,
+   "size_athwart_ft": 4.7,
+   "seats": 8,
+   "px": [
+    980,
+    953
+   ]
+  },
+  {
+   "id": "saloon-107",
+   "type": "round table",
+   "x_ft": 458.6,
+   "y_ft": -29.8,
+   "x_m": 139.79,
+   "y_m": -9.08,
+   "size_fore_aft_ft": 4.7,
+   "size_athwart_ft": 4.7,
+   "seats": 8,
+   "px": [
+    410,
+    1596
+   ]
+  },
+  {
+   "id": "saloon-108",
+   "type": "round table",
+   "x_ft": 469.9,
+   "y_ft": -29.9,
+   "x_m": 143.22,
+   "y_m": -9.12,
+   "size_fore_aft_ft": 4.7,
+   "size_athwart_ft": 4.7,
+   "seats": 8,
+   "px": [
+    408,
+    1705
+   ]
+  },
+  {
+   "id": "saloon-109",
+   "type": "round table",
+   "x_ft": 458.3,
+   "y_ft": 29.2,
+   "x_m": 139.68,
+   "y_m": 8.89,
+   "size_fore_aft_ft": 4.7,
+   "size_athwart_ft": 4.7,
+   "seats": 8,
+   "px": [
+    974,
+    1598
+   ]
+  },
+  {
+   "id": "saloon-110",
+   "type": "round table",
+   "x_ft": 469.5,
+   "y_ft": 29.0,
+   "x_m": 143.09,
+   "y_m": 8.85,
+   "size_fore_aft_ft": 4.7,
+   "size_athwart_ft": 4.7,
+   "seats": 8,
+   "px": [
+    972,
+    1706
+   ]
+  },
+  {
+   "id": "saloon-111",
+   "type": "long oval table",
+   "x_ft": 425.0,
+   "y_ft": -29.6,
+   "x_m": 129.53,
+   "y_m": -9.03,
+   "size_fore_aft_ft": 6.8,
+   "size_athwart_ft": 3.4,
+   "seats": 10,
+   "px": [
+    413,
+    1270
+   ]
+  },
+  {
+   "id": "saloon-112",
+   "type": "long oval table",
+   "x_ft": 425.2,
+   "y_ft": 29.2,
+   "x_m": 129.59,
+   "y_m": 8.9,
+   "size_fore_aft_ft": 7.5,
+   "size_athwart_ft": 3.4,
+   "seats": 10,
+   "px": [
+    976,
+    1277
+   ]
+  },
+  {
+   "id": "saloon-113",
+   "type": "centre oval table",
+   "x_ft": 425.0,
+   "y_ft": -0.0,
+   "x_m": 129.54,
+   "y_m": -0.0,
+   "size_fore_aft_ft": 10.3,
+   "size_athwart_ft": 5.9,
+   "seats": 12,
+   "px": [
+    696,
+    1273
+   ]
+  },
+  {
+   "id": "saloon-114",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 407.0,
+   "y_ft": -28.0,
+   "x_m": 124.06,
+   "y_m": -8.54,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 1.3,
+   "seats": 0,
+   "px": [
+    429,
+    1096
+   ]
+  },
+  {
+   "id": "saloon-115",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 406.6,
+   "y_ft": 28.0,
+   "x_m": 123.94,
+   "y_m": 8.54,
+   "size_fore_aft_ft": 2.2,
+   "size_athwart_ft": 1.2,
+   "seats": 0,
+   "px": [
+    965,
+    1097
+   ]
+  },
+  {
+   "id": "saloon-116",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 443.0,
+   "y_ft": -28.2,
+   "x_m": 135.02,
+   "y_m": -8.59,
+   "size_fore_aft_ft": 2.4,
+   "size_athwart_ft": 1.2,
+   "seats": 0,
+   "px": [
+    426,
+    1445
+   ]
+  },
+  {
+   "id": "saloon-117",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 443.0,
+   "y_ft": 27.8,
+   "x_m": 135.04,
+   "y_m": 8.47,
+   "size_fore_aft_ft": 2.3,
+   "size_athwart_ft": 1.0,
+   "seats": 0,
+   "px": [
+    962,
+    1450
+   ]
+  },
+  {
+   "id": "saloon-118",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 392.0,
+   "y_ft": 0.0,
+   "x_m": 119.49,
+   "y_m": 0.0,
+   "size_fore_aft_ft": 0.8,
+   "size_athwart_ft": 2.1,
+   "seats": 0,
+   "px": [
+    698,
+    954
+   ]
+  },
+  {
+   "id": "saloon-119",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 378.7,
+   "y_ft": -44.1,
+   "x_m": 115.42,
+   "y_m": -13.44,
+   "size_fore_aft_ft": 3.5,
+   "size_athwart_ft": 0.9,
+   "seats": 0,
+   "px": [
+    276,
+    820
+   ]
+  },
+  {
+   "id": "saloon-120",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 394.5,
+   "y_ft": -44.1,
+   "x_m": 120.24,
+   "y_m": -13.44,
+   "size_fore_aft_ft": 3.5,
+   "size_athwart_ft": 1.1,
+   "seats": 0,
+   "px": [
+    276,
+    973
+   ]
+  },
+  {
+   "id": "saloon-121",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 379.4,
+   "y_ft": 44.4,
+   "x_m": 115.64,
+   "y_m": 13.53,
+   "size_fore_aft_ft": 3.8,
+   "size_athwart_ft": 0.9,
+   "seats": 0,
+   "px": [
+    1123,
+    835
+   ]
+  },
+  {
+   "id": "saloon-122",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 395.4,
+   "y_ft": 44.5,
+   "x_m": 120.51,
+   "y_m": 13.56,
+   "size_fore_aft_ft": 3.8,
+   "size_athwart_ft": 0.9,
+   "seats": 0,
+   "px": [
+    1123,
+    990
+   ]
+  },
+  {
+   "id": "saloon-123",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 455.0,
+   "y_ft": -44.2,
+   "x_m": 138.68,
+   "y_m": -13.49,
+   "size_fore_aft_ft": 4.5,
+   "size_athwart_ft": 0.9,
+   "seats": 0,
+   "px": [
+    272,
+    1559
+   ]
+  },
+  {
+   "id": "saloon-124",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 471.6,
+   "y_ft": -44.2,
+   "x_m": 143.75,
+   "y_m": -13.48,
+   "size_fore_aft_ft": 3.8,
+   "size_athwart_ft": 0.9,
+   "seats": 0,
+   "px": [
+    271,
+    1721
+   ]
+  },
+  {
+   "id": "saloon-125",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 455.3,
+   "y_ft": 44.4,
+   "x_m": 138.78,
+   "y_m": 13.55,
+   "size_fore_aft_ft": 3.6,
+   "size_athwart_ft": 0.9,
+   "seats": 0,
+   "px": [
+    1120,
+    1571
+   ]
+  },
+  {
+   "id": "saloon-126",
+   "type": "side table or sideboard, no chairs",
+   "x_ft": 471.5,
+   "y_ft": 44.4,
+   "x_m": 143.71,
+   "y_m": 13.53,
+   "size_fore_aft_ft": 3.6,
+   "size_athwart_ft": 0.9,
+   "seats": 0,
+   "px": [
+    1119,
+    1727
+   ]
+  }
+ ],
+ "counts": {
+  "id": "counts",
+  "what": "113 tables with 532 chairs digitised from Fig 76. The text also says 532",
+  "conf": "B",
+  "src": [
+   "SB"
+  ],
+  "conflict": "Titanic seating is given as 550 or 554 by secondary sources, and 115 tables. The Titanic layout is not published in a form I could open."
+ },
+ "photos": [
+  {
+   "file": "refs/rooms/commons/Titanic_first_class_dinning_room.jpg",
+   "ship": "Titanic, 11 April 1912"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-267.jpg",
+   "ship": "Olympic, named in the caption"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-265.jpg",
+   "ship": "class plan"
+  }
+ ],
+ "grids": {
+  "plan": {
+   "cal": "refs/rooms/cal/saloon-plan.json",
+   "image": "refs/rooms/grids/saloon-plan.png",
+   "error": {
+    "rms_fit_ft": 0.501,
+    "max_fit_ft": 0.715,
+    "rms_check_ft": 0.94,
+    "max_check_ft": 1.258,
+    "n_fit": 8,
+    "n_check": 2
+   },
+   "cells": {
+    "ROOM-saloon/PLAN/A1": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/A2": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/A4": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/A6": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/A14": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/A16": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/A18": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/A19": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/B2": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/C1": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/C4": [
+     "round table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/C6": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/C14": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/C16": [
+     "round table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/C18": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/C19": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/D2": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/D6": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/D18": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/E4": [
+     "round table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/E10": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/E14": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/E16": [
+     "round table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/F1": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/F2": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/F6": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/F8": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/F12": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/F14": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/F18": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/F19": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/G4": [
+     "rectangular table (2 seats)",
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/G10": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/G16": [
+     "rectangular table (2 seats)",
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/G19": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/H1": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/H3": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/H4": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/H6": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/H8": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/H12": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/H14": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/H16": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/H17": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/I3": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/I4": [
+     "rectangular table (2 seats)",
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/I10": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/I16": [
+     "rectangular table (2 seats)",
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/I17": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/J1": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/J3": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/J6": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/J8": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/J12": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/J14": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/J17": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/J19": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/L2": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/L4": [
+     "long oval table (10 seats)"
+    ],
+    "ROOM-saloon/PLAN/L6": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/L8": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/L10": [
+     "centre oval table (12 seats)"
+    ],
+    "ROOM-saloon/PLAN/L12": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/L14": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/L16": [
+     "long oval table (10 seats)"
+    ],
+    "ROOM-saloon/PLAN/L18": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/N1": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/N3": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/N6": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/N8": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/N12": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/N14": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/N17": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/N19": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/O3": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/O4": [
+     "rectangular table (2 seats)",
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/O10": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/O16": [
+     "rectangular table (2 seats)",
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/O17": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/P1": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/P3": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/P4": [
+     "rectangular table (2 seats)",
+     "rectangular table (2 seats)",
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/P6": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/P8": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/P12": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/P14": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/P16": [
+     "rectangular table (2 seats)",
+     "rectangular table (2 seats)",
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/P17": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/P19": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/Q10": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/R1": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/R2": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/R6": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/R14": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/R18": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/R19": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/S4": [
+     "round table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/S6": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/S14": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/S16": [
+     "round table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/S18": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/T2": [
+     "rectangular table (6 seats)"
+    ],
+    "ROOM-saloon/PLAN/T6": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/T14": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/U1": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/U2": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/U4": [
+     "round table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/U16": [
+     "round table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/U18": [
+     "rectangular table (5 seats)"
+    ],
+    "ROOM-saloon/PLAN/U19": [
+     "side table or sideboard, no chairs"
+    ],
+    "ROOM-saloon/PLAN/V6": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/V14": [
+     "rectangular table (8 seats)"
+    ],
+    "ROOM-saloon/PLAN/W1": [
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-saloon/PLAN/W2": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/W18": [
+     "rectangular table (4 seats)"
+    ],
+    "ROOM-saloon/PLAN/W19": [
+     "rectangular table (2 seats)"
+    ]
+   }
+  },
+  "photo": {
+   "cal": "refs/rooms/cal/saloon-elev.json",
+   "image": "refs/rooms/grids/saloon-elev.png",
+   "error": {
+    "rms_fit_ft": 0.0,
+    "max_fit_ft": 0.0,
+    "rms_check_ft": null,
+    "max_check_ft": null,
+    "n_fit": 3,
+    "n_check": 0
+   },
+   "note": "Approximate wall grid. u is the distance from the centre line. Door width from Fig 76, height inferred. End and side of the saloon not settled. Expect +-20 percent. Image is sb-267.jpg cropped to [80, 780, 1700, 1450] and enlarged 1x.",
+   "cells": {
+    "ROOM-saloon/ELEV-aft/A3": [
+     "doorway with figured glass doors"
+    ],
+    "ROOM-saloon/ELEV-aft/A5": [
+     "carved frieze over the door"
+    ],
+    "ROOM-saloon/ELEV-aft/B3": [
+     "door jamb"
+    ],
+    "ROOM-saloon/ELEV-aft/C3": [
+     "arched window or mirror"
+    ],
+    "ROOM-saloon/ELEV-aft/D3": [
+     "arched window or mirror"
+    ]
+   }
+  }
+ },
+ "titanic_differences": [
+  "Seating rose above 532, by secondary sources."
+ ],
+ "gaps": [
+  "Titanic table plan."
+ ],
+ "sources": {
+  "BI": "British Wreck Commissioner report, 1912, description of the ship (refs/exterior/text/accomo.txt) and evidence (refs/below/inquiry/BritishInquiry.txt)",
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "FRB": "Photograph credited to Father Francis Browne, Titanic dining saloon, 11 April 1912 (Wikimedia Commons)",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "LLR": "Luxury Liner Row item 63911, Olympic dining chair, dealer description",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

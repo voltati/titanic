@@ -1,0 +1,15 @@
+# Second class staircases and lift
+
+The [British inquiry](https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php) gives the forward lift and stair limits as Boat and F, and says there was no exit at A. The Shipbuilder, June 1911, pp 95 and 98, gives seven stair levels, six lift stops, oak and Fig 112. The six stops follow by excluding A. Page 107 describes Waygood's collapsible interlocked gate and calls the second class car practically identical to the first except for plainer furnishings. Transferring its approximate size and choosing its orientation are D.
+
+The inquiry's B deck description and its route for passengers between N and O include G. The Shipbuilder says five decks. Plates III to V show a central return arrangement on B through F, then a single narrower stair to the port side of third class on G. The single connection explains how passengers on G could reach B. The identification is D. I retain the existing F opening plain-well-F-6. A second full width shaft on F would cut through berths. There is no second lift or after exit to the Boat deck on these plans.
+
+The upper forward well on F is an error in the current structure. The G plan shows stores below. Plain supplies a private floor patch there. The second test keeps the same deck openings and replaces the stair geometry. Fig 112 shows turned balusters, a post and columns, panelled oak, a ceiling grid and a patterned floor. The caption gives no deck or ship. Use it for types only. The lobby finishes are outside the well.
+
+## The B entrance on Olympic
+
+[Bedford Lemere G10776](https://www.rmg.co.uk/collections/objects/rmgc-object-20500) is a 1914 photograph of Olympic. The museum identifies the view as looking across to port. The smoking room door on the left and the B deck elevator sign locate it at the **forward** entrance. The aft staircase has no lift and the smoking room would be on the opposite side. The starboard flight climbs forward beside the lift casing. The earlier assumption that it went down was wrong. Figure 112 independently shows that arrangement in the 1911 design.
+
+The post at the foot continues to a fluted column. Ten turned balusters support the level guard up to the forward return. The rail rises into the post at the end. There is a deep string under the ascending flight. Flat vertical panels back it. An oak beam runs over the opening. The lamps in the near ceiling are three short pendant bulbs in a transverse view, with a second row over the corridor. A round instrument is visible on the opposite partition, too small to identify as a clock. This is C for type where the two sources agree. The fit, scale, colours, transfer to other decks and postwar changes to this space are unconfirmed. The evidence gives no iron scrollwork at this stair.
+
+The private 07:00 hull and plain variants close the erroneous forward F hole. The forward second class lift has a separate floor apron in the adjoining plain zones on D, E and F. It covers X655.4 to 657 ft and Y minus 3.85 to plus 3.85 ft.

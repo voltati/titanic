@@ -1,0 +1,427 @@
+{
+ "room": "entrances",
+ "title": "First class entrances and corridors",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "items": [
+  {
+   "id": "B-titanic",
+   "what": "Titanic B deck entrance hall, with a vestibule to each side out to the shell doors",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     309.1,
+     341.0
+    ],
+    "y_ft": [
+     -26.7,
+     27.0
+    ],
+    "x_m": [
+     94.21,
+     103.94
+    ],
+    "y_m": [
+     -8.14,
+     8.23
+    ],
+    "length_ft": 31.9,
+    "breadth_ft": 53.7,
+    "floor_z_ft_at_centre_line": 74.65,
+    "floor_z_m": 22.75,
+    "error_ft": 1.5
+   },
+   "vestibule_port": {
+    "deck": "B",
+    "x_ft": [
+     309.1,
+     341.5
+    ],
+    "y_ft": [
+     -45.2,
+     -27.1
+    ],
+    "x_m": [
+     94.21,
+     104.09
+    ],
+    "y_m": [
+     -13.78,
+     -8.26
+    ],
+    "length_ft": 32.4,
+    "breadth_ft": 18.1,
+    "floor_z_ft_at_centre_line": 74.65,
+    "floor_z_m": 22.75,
+    "error_ft": 1.5
+   },
+   "vestibule_starboard": {
+    "deck": "B",
+    "x_ft": [
+     309.1,
+     341.5
+    ],
+    "y_ft": [
+     27.3,
+     45.3
+    ],
+    "x_m": [
+     94.21,
+     104.09
+    ],
+    "y_m": [
+     8.32,
+     13.81
+    ],
+    "length_ft": 32.4,
+    "breadth_ft": 18.0,
+    "floor_z_ft_at_centre_line": 74.65,
+    "floor_z_m": 22.75,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "boat",
+   "what": "boat deck entrance hall round the stair, with two vestibules aft",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "boat",
+    "x_ft": [
+     308.4,
+     340.2
+    ],
+    "y_ft": [
+     -29.1,
+     27.7
+    ],
+    "x_m": [
+     94.0,
+     103.69
+    ],
+    "y_m": [
+     -8.87,
+     8.44
+    ],
+    "length_ft": 31.8,
+    "breadth_ft": 56.8,
+    "floor_z_ft_at_centre_line": 93.16,
+    "floor_z_m": 28.39
+   }
+  },
+  {
+   "id": "A",
+   "what": "A deck entrance hall, with aft vestibules port and starboard",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "A",
+    "x_ft": [
+     307.8,
+     340.6
+    ],
+    "y_ft": [
+     -27.6,
+     27.9
+    ],
+    "x_m": [
+     93.82,
+     103.81
+    ],
+    "y_m": [
+     -8.41,
+     8.5
+    ],
+    "length_ft": 32.8,
+    "breadth_ft": 55.5,
+    "floor_z_ft_at_centre_line": 83.66,
+    "floor_z_m": 25.5
+   }
+  },
+  {
+   "id": "B",
+   "what": "B deck entrance hall",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     308.1,
+     341.7
+    ],
+    "y_ft": [
+     -25.6,
+     26.0
+    ],
+    "x_m": [
+     93.91,
+     104.15
+    ],
+    "y_m": [
+     -7.8,
+     7.92
+    ],
+    "length_ft": 33.6,
+    "breadth_ft": 51.6,
+    "floor_z_ft_at_centre_line": 74.65,
+    "floor_z_m": 22.75
+   }
+  },
+  {
+   "id": "C",
+   "what": "C deck entrance hall, with the enquiry office",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "C",
+    "x_ft": [
+     289.3,
+     340.9
+    ],
+    "y_ft": [
+     -29.9,
+     30.3
+    ],
+    "x_m": [
+     88.18,
+     103.91
+    ],
+    "y_m": [
+     -9.11,
+     9.24
+    ],
+    "length_ft": 51.6,
+    "breadth_ft": 60.2,
+    "floor_z_ft_at_centre_line": 65.78,
+    "floor_z_m": 20.05
+   }
+  },
+  {
+   "id": "D-port",
+   "what": "D deck shell entrance and vestibule, port",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "D",
+    "x_ft": [
+     283.0,
+     313.9
+    ],
+    "y_ft": [
+     -45.4,
+     -17.8
+    ],
+    "x_m": [
+     86.26,
+     95.68
+    ],
+    "y_m": [
+     -13.84,
+     -5.43
+    ],
+    "length_ft": 30.9,
+    "breadth_ft": 27.6,
+    "floor_z_ft_at_centre_line": 55.67,
+    "floor_z_m": 16.97
+   }
+  },
+  {
+   "id": "D-stbd",
+   "what": "D deck shell entrance and vestibule, starboard",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "D",
+    "x_ft": [
+     283.0,
+     313.9
+    ],
+    "y_ft": [
+     20.5,
+     46.2
+    ],
+    "x_m": [
+     86.26,
+     95.68
+    ],
+    "y_m": [
+     6.25,
+     14.08
+    ],
+    "length_ft": 30.9,
+    "breadth_ft": 25.7,
+    "floor_z_ft_at_centre_line": 55.67,
+    "floor_z_m": 16.97,
+    "y_note": "clipped to the hull. The plate measured 20.5 to 46.7 ft"
+   }
+  },
+  {
+   "id": "A-aft",
+   "what": "aft A deck entrance round the aft stair, on the 1911 plan",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "A",
+    "x_ft": [
+     540.5,
+     572.8
+    ],
+    "y_ft": [
+     -32.8,
+     32.6
+    ],
+    "x_m": [
+     164.74,
+     174.59
+    ],
+    "y_m": [
+     -10.0,
+     9.94
+    ],
+    "length_ft": 32.3,
+    "breadth_ft": 65.4,
+    "floor_z_ft_at_centre_line": 83.38,
+    "floor_z_m": 25.41
+   }
+  },
+  {
+   "id": "A-corr",
+   "what": "A deck corridor along the starboard side of the reading room, from lounge to entrance",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "A",
+    "x_ft": [
+     340.6,
+     414.1
+    ],
+    "y_ft": [
+     10.7,
+     16.7
+    ],
+    "x_m": [
+     103.81,
+     126.22
+    ],
+    "y_m": [
+     3.26,
+     5.09
+    ],
+    "length_ft": 73.5,
+    "breadth_ft": 6.0,
+    "floor_z_ft_at_centre_line": 83.15,
+    "floor_z_m": 25.34
+   }
+  },
+  {
+   "id": "D-gate",
+   "what": "wrought iron gate inside the D deck shell entrance, seen on the wreck",
+   "conf": "C",
+   "src": [
+    "CAM"
+   ]
+  },
+  {
+   "id": "corridor-walls",
+   "what": "cabin corridors: white painted panels, arches over the cabin entrances, a frieze with small gilt brackets, ormolu and cut glass ceiling lights",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "corridor-doors",
+   "what": "baize covered doors with louvre panels",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "corridor-floor",
+   "what": "lino tile floor with no carpet runner",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "corridor-floor-colour",
+   "what": "red and white lino tile in the corridors",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Wreck fragment or lino maker record"
+  },
+  {
+   "id": "baize",
+   "what": "baize covered doors at the B deck corridor ends",
+   "conf": "C",
+   "src": [
+    "TRMA"
+   ]
+  },
+  {
+   "id": "sofa",
+   "what": "a sofa with six chairs against the bathroom bulkhead facing the lifts on B deck",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "note": "Drawn on Shipbuilder Fig 105, page sb-288"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "hall-bowls",
+   "what": "glass bowl ceiling lights",
+   "conf": "B",
+   "src": [
+    "RAU"
+   ]
+  }
+ ],
+ "furniture": [],
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-288.jpg",
+   "ship": "Olympic, plan"
+  }
+ ],
+ "titanic_differences": [
+  "Aft A deck entrance reduced by cabins A 36 and A 37.",
+  "Aft B deck entrance became the restaurant reception."
+ ],
+ "gaps": [
+  "Corridor widths were not measured one by one. Use the plates."
+ ],
+ "sources": {
+  "BEV": "Plan \"Titanic's B-deck as she was completed in 1912\", Bruce Beveridge collection, printed in M. Chirnside, Titanic's A-deck promenade enclosure, page 3 (markchirnside.co.uk). Modern reconstruction, copyright. Measured for positions only, not stored",
+  "CAM": "Accounts of the 2001 and 2005 Cameron dives, read at second hand",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "RAU": "William H. Rau photograph, Olympic, forward staircase, 1911 (Wikimedia Commons)",
+  "TRMA": "Titanic general arrangement by B. Beveridge, preview at trmaarchive.com. Viewed only, copyright, not copied",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

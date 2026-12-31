@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build --outDir next --emptyOutDir",
+    "mock": "node mock.mjs && node --experimental-strip-types sky.mjs public/manifest.json",
+    "test": "node --experimental-strip-types route.ts",
+    "units": "node --experimental-strip-types --test swing.test.mjs detail.test.mjs solids.test.mjs ride.test.mjs serve.test.mjs compose.test.mjs join.test.mjs rays.test.mjs performance.test.mjs",
+    "bench": "node bench.mjs"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0",
+    "three-mesh-bvh": "^0.10.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

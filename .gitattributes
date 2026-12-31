@@ -1,0 +1,3 @@
+refs/** -text
+*.glb binary
+*.bin binary

@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// looks for see-through spots: rasters the front facing triangles of a part seen along -axis and prints what is not covered
+import {Part,bounds} from './core.mjs';
+export function holes(M,ax,sgn,step=.01,skip=[]){const i=(ax+1)%3,j=(ax+2)%3,b=bounds(M),W=Math.ceil((b[1][i]-b[0][i])/step),H=Math.ceil((b[1][j]-b[0][j])/step),Z=new Uint8Array(W*H);
+ for(const p of Object.values(M.parts))for(let k=0;k<p.idx.length;k+=3){const P=[0,1,2].map(t=>p.idx[k+t]*3).map(q=>[p.pos[q+i],p.pos[q+j]]);const A=(P[1][0]-P[0][0])*(P[2][1]-P[0][1])-(P[1][1]-P[0][1])*(P[2][0]-P[0][0]);if(A*sgn<=1e-9)continue;
+  const x0=Math.min(...P.map(q=>q[0])),x1=Math.max(...P.map(q=>q[0])),y0=Math.min(...P.map(q=>q[1])),y1=Math.max(...P.map(q=>q[1]));for(let y=Math.max(0,Math.ceil((y0-b[0][j])/step-.5));y<H&&b[0][j]+(y+.5)*step<=y1;y++)for(let x=Math.max(0,Math.ceil((x0-b[0][i])/step-.5));x<W&&b[0][i]+(x+.5)*step<=x1;x++){const u=b[0][i]+(x+.5)*step,v=b[0][j]+(y+.5)*step;let ok=1;for(let e=0;e<3;e++){const a=P[e],c=P[(e+1)%3];if(((c[0]-a[0])*(v-a[1])-(c[1]-a[1])*(u-a[0]))*Math.sign(A)<-1e-9)ok=0;}if(ok)Z[y*W+x]=1;}}
+ const seen=new Uint8Array(W*H),out=[];for(let s=0;s<W*H;s++){if(Z[s]||seen[s])continue;let q=[s],n=0,lo=[1e9,1e9],hi=[-1,-1];seen[s]=1;while(q.length){const c=q.pop(),x=c%W,y=c/W|0;n++;lo=[Math.min(lo[0],x),Math.min(lo[1],y)];hi=[Math.max(hi[0],x),Math.max(hi[1],y)];for(const [a,b2] of[[1,0],[-1,0],[0,1],[0,-1]]){const X=x+a,Y=y+b2;if(X<0||Y<0||X>=W||Y>=H)continue;const t=Y*W+X;if(!Z[t]&&!seen[t]){seen[t]=1;q.push(t);}}}if(n>3)out.push([n,...[lo[0]*step+b[0][i],hi[0]*step+b[0][i],lo[1]*step+b[0][j],hi[1]*step+b[0][j]].map(v=>+v.toFixed(2))]);}
+ return out.sort((a,b)=>b[0]-a[0]);}

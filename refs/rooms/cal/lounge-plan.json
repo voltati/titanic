@@ -1,0 +1,102 @@
+{
+ "image": "../work/lounge-plan-src.png",
+ "view": "ROOM-lounge/PLAN",
+ "model": "affine",
+ "origin": [
+  414,
+  -32.5
+ ],
+ "extent": [
+  414,
+  -33,
+  474,
+  33
+ ],
+ "points": [
+  {
+   "name": "lounge aft wall, port side line",
+   "px": [
+    46.8,
+    153.4
+   ],
+   "ship": [
+    473.67,
+    -28.29
+   ],
+   "check": false
+  },
+  {
+   "name": "reading room fwd wall port corner",
+   "px": [
+    2438.6,
+    153.4
+   ],
+   "ship": [
+    373.01,
+    -27.61
+   ],
+   "check": false
+  },
+  {
+   "name": "lounge aft wall, stbd side line",
+   "px": [
+    46.8,
+    1504.1
+   ],
+   "ship": [
+    473.67,
+    28.42
+   ],
+   "check": false
+  },
+  {
+   "name": "lounge fwd wall, stbd corner",
+   "px": [
+    1444.6,
+    1499.8
+   ],
+   "ship": [
+    414.14,
+    28.87
+   ],
+   "check": false
+  },
+  {
+   "name": "reading room stbd wall aft corner",
+   "px": [
+    1432.1,
+    1070.6
+   ],
+   "ship": [
+    414.14,
+    10.45
+   ],
+   "check": true
+  },
+  {
+   "name": "casing 2 fan aft face at stbd",
+   "px": [
+    2049.8,
+    1070.6
+   ],
+   "ship": [
+    387.52,
+    10.65
+   ],
+   "check": true
+  },
+  {
+   "name": "casing 3 fan fwd face at port",
+   "px": [
+    427.4,
+    588.0
+   ],
+   "ship": [
+    457.77,
+    -9.93
+   ],
+   "check": true
+  }
+ ],
+ "note": "Olympic class plan, The Shipbuilder special number 1911. Ship coordinates come from the 1911 general arrangement plate (see records/rooms-spec.md, calibration). Image is sb-271.jpg cropped to [240, 640, 870, 1320] and enlarged 2.4x."
+}

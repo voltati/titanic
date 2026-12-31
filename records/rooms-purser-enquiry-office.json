@@ -1,0 +1,172 @@
+{
+ "room": "purser-enquiry-office",
+ "title": "Purser's office and enquiry office",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "C",
+  "x_ft": [
+   323.5,
+   340.9
+  ],
+  "y_ft": [
+   11.3,
+   30.2
+  ],
+  "x_m": [
+   98.6,
+   103.91
+  ],
+  "y_m": [
+   3.44,
+   9.2
+  ],
+  "length_ft": 17.4,
+  "breadth_ft": 18.9,
+  "floor_z_ft_at_centre_line": 65.56,
+  "floor_z_m": 19.98
+ },
+ "geometry": [
+  {
+   "id": "enquiry",
+   "what": "enquiry office, starboard side of the C deck entrance",
+   "conf": "B",
+   "src": [
+    "GA"
+   ]
+  },
+  {
+   "id": "at-entrance",
+   "what": "purser's office and enquiry office at the forward first class entrance on C deck. Telegrams were handed in at the enquiry office",
+   "conf": "A",
+   "src": [
+    "BI"
+   ]
+  },
+  {
+   "id": "purser",
+   "what": "purser's office, just forward of the enquiry office",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "C",
+    "x_ft": [
+     314.0,
+     323.5
+    ],
+    "y_ft": [
+     11.4,
+     30.3
+    ],
+    "x_m": [
+     95.71,
+     98.6
+    ],
+    "y_m": [
+     3.47,
+     9.24
+    ],
+    "length_ft": 9.5,
+    "breadth_ft": 18.9,
+    "floor_z_ft_at_centre_line": 65.73,
+    "floor_z_m": 20.04
+   }
+  },
+  {
+   "id": "cloak",
+   "what": "cloak room, port side of the entrance",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "C",
+    "x_ft": [
+     323.5,
+     340.9
+    ],
+    "y_ft": [
+     -30.0,
+     -11.1
+    ],
+    "x_m": [
+     98.6,
+     103.91
+    ],
+    "y_m": [
+     -9.14,
+     -3.38
+    ],
+    "length_ft": 17.4,
+    "breadth_ft": 18.9,
+    "floor_z_ft_at_centre_line": 65.56,
+    "floor_z_m": 19.98
+   }
+  },
+  {
+   "id": "y-limits",
+   "what": "athwart limits of the three rooms",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Read the C deck plate at higher scale"
+  },
+  {
+   "id": "C54",
+   "what": "Shipbuilder Fig 106 marks a room \"PURSER\" beside C 54, port side",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "counter",
+   "what": "counter with grille windows to the hall, oak outside",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A photograph of the Olympic office"
+  },
+  {
+   "id": "tubes",
+   "what": "pneumatic tube to the Marconi room",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Harland & Wolff specification. I had this from memory and found no source"
+  },
+  {
+   "id": "fittings",
+   "what": "safe, shelves, desk: positions",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A photograph of the Olympic office"
+  }
+ ],
+ "lighting": [],
+ "furniture": [],
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-288.jpg",
+   "ship": "class plan"
+  }
+ ],
+ "titanic_differences": [],
+ "gaps": [
+  "No photograph found."
+ ],
+ "sources": {
+  "BI": "British Wreck Commissioner report, 1912, description of the ship (refs/exterior/text/accomo.txt) and evidence (refs/below/inquiry/BritishInquiry.txt)",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)"
+ }
+}

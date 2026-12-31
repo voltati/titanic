@@ -1,0 +1,190 @@
+{
+ "room": "bridge-wheelhouse",
+ "title": "Bridge and wheelhouse",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "items": [
+  {
+   "id": "wheelhouse",
+   "what": "wheelhouse on the 1911 plan, with a curved front",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "boat",
+    "x_ft": [
+     205.4,
+     224.0
+    ],
+    "y_ft": [
+     -13.4,
+     14.6
+    ],
+    "x_m": [
+     62.61,
+     68.28
+    ],
+    "y_m": [
+     -4.08,
+     4.45
+    ],
+    "length_ft": 18.6,
+    "breadth_ft": 28.0,
+    "floor_z_ft_at_centre_line": 95.34,
+    "floor_z_m": 29.06
+   }
+  },
+  {
+   "id": "bridge-front",
+   "what": "bridge front 190 ft from the bow",
+   "conf": "A",
+   "src": [
+    "BI"
+   ],
+   "note": "The 1911 plate measures 186 ft, 4 ft less"
+  },
+  {
+   "id": "compass",
+   "what": "steering wheel and steering compass in the wheelhouse",
+   "conf": "A",
+   "src": [
+    "BI"
+   ]
+  },
+  {
+   "id": "chart-aft",
+   "what": "chart room immediately abaft the wheelhouse",
+   "conf": "A",
+   "src": [
+    "BI"
+   ]
+  },
+  {
+   "id": "windows",
+   "what": "five windows in the wheelhouse front, with blinds lowered at night",
+   "conf": "C",
+   "src": [
+    "NAVB"
+   ]
+  },
+  {
+   "id": "front-shape",
+   "what": "Titanic's wheelhouse had a flat front",
+   "conf": "C",
+   "src": [
+    "TRMA"
+   ],
+   "conflict": "The 1911 plan shows a curve, which was built on Olympic."
+  },
+  {
+   "id": "wheelhouse-depth",
+   "what": "depth and width of the flat fronted wheelhouse",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Titanic boat deck plan as built"
+  },
+  {
+   "id": "shelter-windows",
+   "what": "nine windows in the front of the navigating shelter",
+   "conf": "C",
+   "src": [
+    "NAVB"
+   ]
+  },
+  {
+   "id": "telegraphs",
+   "what": "five telegraphs: two engine, two docking, one emergency",
+   "conf": "C",
+   "src": [
+    "NAVB"
+   ]
+  },
+  {
+   "id": "telegraph-places",
+   "what": "positions of the five telegraphs along the shelter",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Bridge arrangement drawing or an Olympic photograph"
+  },
+  {
+   "id": "wheels",
+   "what": "main telemotor wheel in the wheelhouse, second wheel in the shelter in front",
+   "conf": "C",
+   "src": [
+    "NAVB"
+   ]
+  },
+  {
+   "id": "telephones",
+   "what": "four loud speaking telephones in the wheelhouse",
+   "conf": "C",
+   "src": [
+    "NAVB"
+   ]
+  },
+  {
+   "id": "door-switch",
+   "what": "switch and bell for the watertight doors in the wheelhouse",
+   "conf": "C",
+   "src": [
+    "NAVB"
+   ]
+  },
+  {
+   "id": "clinometer",
+   "what": "clinometer on the wheelhouse wall",
+   "conf": "C",
+   "src": [
+    "NAVB"
+   ]
+  },
+  {
+   "id": "finish",
+   "what": "white painted panels outside the wheelhouse, varnished teak doors and frames",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Olympic bridge photograph with known date"
+  },
+  {
+   "id": "floor",
+   "what": "wood deck in the shelter, grating at the wheel",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Olympic bridge photograph with known date"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "dark",
+   "what": "no light in the wheelhouse at night except the compass light. Blinds on the windows",
+   "conf": "A",
+   "src": [
+    "BI"
+   ],
+   "note": "Evidence, questions 1002 and 1004"
+  }
+ ],
+ "furniture": [],
+ "photos": [],
+ "titanic_differences": [
+  "Flat front against curved front on Olympic in 1911."
+ ],
+ "gaps": [
+  "No interior photograph obtained."
+ ],
+ "sources": {
+  "BI": "British Wreck Commissioner report, 1912, description of the ship (refs/exterior/text/accomo.txt) and evidence (refs/below/inquiry/BritishInquiry.txt)",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "NAVB": "Wikipedia, navigating bridge of the Titanic (en.wikipedia.org), secondary",
+  "TRMA": "Titanic general arrangement by B. Beveridge, preview at trmaarchive.com. Viewed only, copyright, not copied"
+ }
+}

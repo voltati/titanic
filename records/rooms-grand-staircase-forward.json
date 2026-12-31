@@ -1,0 +1,769 @@
+{
+ "room": "grand-staircase-forward",
+ "title": "Forward Grand Staircase, dome to E deck, with the plain stair to F",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "levels": [
+  {
+   "id": "stair-boat",
+   "what": "stair opening at boat deck level",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "boat",
+    "x_ft": [
+     309.2,
+     334.2
+    ],
+    "y_ft": [
+     -10.1,
+     10.1
+    ],
+    "x_m": [
+     94.24,
+     101.86
+    ],
+    "y_m": [
+     -3.08,
+     3.08
+    ],
+    "length_ft": 25.0,
+    "breadth_ft": 20.2,
+    "floor_z_ft_at_centre_line": 93.19,
+    "floor_z_m": 28.41
+   }
+  },
+  {
+   "id": "stair-A",
+   "what": "stair opening at A deck",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "A",
+    "x_ft": [
+     308.6,
+     325.1
+    ],
+    "y_ft": [
+     -10.3,
+     10.1
+    ],
+    "x_m": [
+     94.06,
+     99.09
+    ],
+    "y_m": [
+     -3.14,
+     3.08
+    ],
+    "length_ft": 16.5,
+    "breadth_ft": 20.4,
+    "floor_z_ft_at_centre_line": 83.76,
+    "floor_z_m": 25.53
+   }
+  },
+  {
+   "id": "stair-D",
+   "what": "stair opening at D deck",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "D",
+    "x_ft": [
+     307.4,
+     323.9
+    ],
+    "y_ft": [
+     -10.3,
+     10.5
+    ],
+    "x_m": [
+     93.7,
+     98.72
+    ],
+    "y_m": [
+     -3.14,
+     3.2
+    ],
+    "length_ft": 16.5,
+    "breadth_ft": 20.8,
+    "floor_z_ft_at_centre_line": 55.38,
+    "floor_z_m": 16.88
+   },
+   "note": "The Rau photograph of the reception room puts the lowest step at X 327.3, the centre newel at X 326.45 and the square piers at X 324.0, against 323.9 for the edge on the plate. The plate edge fits the piers and the well, not the lowest step"
+  },
+  {
+   "id": "stair-E",
+   "what": "stair opening at E deck",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "E",
+    "x_ft": [
+     300.6,
+     323.8
+    ],
+    "y_ft": [
+     -9.7,
+     10.1
+    ],
+    "x_m": [
+     91.62,
+     98.69
+    ],
+    "y_m": [
+     -2.96,
+     3.08
+    ],
+    "length_ft": 23.2,
+    "breadth_ft": 19.8,
+    "floor_z_ft_at_centre_line": 46.43,
+    "floor_z_m": 14.15
+   }
+  },
+  {
+   "id": "stair-B",
+   "what": "stair opening at B deck",
+   "conf": "B",
+   "src": [
+    "GA",
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     308.3,
+     326.4
+    ],
+    "y_ft": [
+     -10.3,
+     10.3
+    ],
+    "x_m": [
+     93.97,
+     99.49
+    ],
+    "y_m": [
+     -3.14,
+     3.14
+    ],
+    "length_ft": 18.1,
+    "breadth_ft": 20.6,
+    "floor_z_ft_at_centre_line": 74.75,
+    "floor_z_m": 22.78
+   },
+   "titanic_plan_box": {
+    "deck": "B",
+    "x_ft": [
+     309.1,
+     324.4
+    ],
+    "y_ft": [
+     -9.9,
+     10.1
+    ],
+    "x_m": [
+     94.21,
+     98.88
+    ],
+    "y_m": [
+     -3.02,
+     3.08
+    ],
+    "length_ft": 15.3,
+    "breadth_ft": 20.0,
+    "floor_z_ft_at_centre_line": 74.76,
+    "floor_z_m": 22.79,
+    "error_ft": 1.5
+   },
+   "titanic_plan_box_conf": "C",
+   "note": "The principal box is the 1911 plate with the Olympic arrangement. The Titanic box is a modern reconstruction, +-1.5 ft. No original plan of this stair on Titanic was found. Forward edges agree within 0.8 ft, aft edges differ by 2.0 ft"
+  },
+  {
+   "id": "stair-C",
+   "what": "stair opening at C deck",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "C",
+    "x_ft": [
+     308.2,
+     325.2
+    ],
+    "y_ft": [
+     -9.8,
+     9.5
+    ],
+    "x_m": [
+     93.94,
+     99.12
+    ],
+    "y_m": [
+     -2.99,
+     2.9
+    ],
+    "length_ft": 17.0,
+    "breadth_ft": 19.3,
+    "floor_z_ft_at_centre_line": 65.76,
+    "floor_z_m": 20.04
+   }
+  },
+  {
+   "id": "stair-F",
+   "what": "plain stair from E deck to F deck, near X 311 to 317",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "x_ft": [
+    310.7,
+    317.2
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "clock-panel-carving",
+   "what": "carving on the clock panel: round arch with a carved keystone, fruit swags under it, a broken scroll pediment with a shell, two winged women, the left one writing on a tablet with a foot on a globe, the right one with a wreath by the foot, the clock on a pedestal between them, long fruit drops at the sides, pilasters with winged cherub heads, a shield with two winged beasts below",
+   "conf": "B",
+   "src": [
+    "HGP",
+    "RAU"
+   ]
+  },
+  {
+   "id": "clock-panel-ratio",
+   "what": "the whole panel is about 1.75 times as high as it is wide",
+   "conf": "C",
+   "src": [
+    "HGP"
+   ],
+   "note": "Read from one photograph, not squared up"
+  },
+  {
+   "id": "clock-panel-finish",
+   "what": "oak on the ship. The cream and gilt paint seen today is not the 1912 finish",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "height",
+   "what": "over 60 ft from the dome to the bottom",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "breadth",
+   "what": "16 ft wide. The British report gives a minimum effective width of 8 ft",
+   "conf": "B",
+   "src": [
+    "SB",
+    "BI"
+   ]
+  },
+  {
+   "id": "form",
+   "what": "one broad main flight, divided in two by a middle balustrade, up to a half landing against the forward wall, then two side flights turning back aft. The bottom step is a wide curve facing aft, 20 ft across",
+   "conf": "B",
+   "src": [
+    "SB",
+    "GA",
+    "RAU"
+   ]
+  },
+  {
+   "id": "risers",
+   "what": "12 risers in the main flight from A deck to the half landing, counted on the starboard half: 11 treads, then the landing",
+   "conf": "B",
+   "src": [
+    "RAU"
+   ],
+   "count": 12,
+   "note": "The plate draws only 9 lines, so do not take the count from the plate."
+  },
+  {
+   "id": "side-risers",
+   "what": "risers in each side flight from the half landing to the boat deck. Two readings stay open: 6 from the plans, 7 from the photographs",
+   "conf": "C",
+   "src": [
+    "KERR",
+    "GA",
+    "RAU",
+    "STA"
+   ],
+   "count": 6,
+   "note": "Both drawings show 6 lines a side, but the plate also draws only 9 lines for the 12 risers of the main flight, so its line count is not a riser count. On the Rau photograph and on refs/earlier-film/stairA.jpg the hand rail, string and panel foot of the side flights rise about 0.53 ft per foot. Seven risers of 6 in give 0.54, six give 0.45. Part of each flight is hidden, so nobody can count them one by one. The model uses 7.",
+   "count_photo": 7
+  },
+  {
+   "id": "landing-height",
+   "what": "half landing 6.00 ft above A deck in the model: 12 main and 7 side risers of 6.0 in share the 9.50 ft between A and boat deck at X 314.6. With 6 side risers it would be 6.33 ft",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "height_ft": 6.0,
+   "error_ft": 0.4,
+   "assumption": "equal risers, 12 and 7",
+   "settle": "A drawing with the landing level, or a photograph square to the landing wall with a known height in it",
+   "note": "The earlier 9.43 ft was the difference of two centre line heights taken at different places. records/datum.json gives 9.50 ft at one place."
+  },
+  {
+   "id": "main-flight-halves",
+   "what": "the main flight is TWO half flights side by side, port and starboard, with a balustrade up the middle between them",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB",
+    "H1576"
+   ],
+   "note": "Seen in the Rau photograph, a second Olympic photograph and Shipbuilder Fig 73. The aft stair has the same arrangement. The A deck plate leaves the middle balustrade out. The B deck plate draws it, and so do two reconstructions of Titanic. The C deck plate does not show it."
+  },
+  {
+   "id": "middle-balustrade",
+   "what": "balustrade up the middle of the main flight, on the stair centre line, from the cherub newel at the foot to a plain square oak post at the landing edge. Broad moulded oak handrail with a carved leaf band under it, two iron and bronze panels, one oak pilaster with a carved fruit drop between them, moulded oak string at the foot. The rail end drops in a short curve on to the cherub newel. No urn on the landing post",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ],
+   "box": {
+    "deck": "A",
+    "x_ft": [
+     314.6,
+     323.5
+    ],
+    "y_ft": [
+     -0.5,
+     0.3
+    ],
+    "error_ft": 1.0
+   },
+   "x_y_conf": "C",
+   "note": "X and Y come from the plate stair outline and the photograph together, because the A deck plate does not draw the balustrade. Its thickness, 0.7 ft, is an estimate."
+  },
+  {
+   "id": "cherub-newel",
+   "what": "square oak newel with canted moulded corners, carved fruit drops on its faces and a moulded base. It stands on the first step, not on the deck",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "outer-balustrades",
+   "what": "outer balustrades sweep outward in a curve at the foot and end at oak newels with urns. Those newels stand on the second step. At the top the starboard and port rails run into the landing newels, which carry urns",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "landing-newels",
+   "what": "one square oak newel with an urn at each outer corner of the landing edge, where the main and side flights meet",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "side-balustrades",
+   "what": "one balustrade on the open, aft side of each side flight, same iron panels. Its rail sweeps up to the boat deck balustrade at a column. The forward side is wall with a raking oak dado and no rail in view",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "step-strips",
+   "what": "tread nosings have a pale edging strip fixed with screws. The treads look plain and pale, with no stair carpet in these pictures",
+   "conf": "B",
+   "src": [
+    "RAU"
+   ]
+  },
+  {
+   "id": "well-rail",
+   "what": "lower stair: at A deck the opening beside and behind the main flight has an oak and iron balustrade that joins the foot newels",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "boat-balustrade",
+   "what": "boat deck well: iron and bronze panels between oak piers with fruit drops, a curved section at the after end between urn newels, scroll brackets under the piers",
+   "conf": "B",
+   "src": [
+    "SB",
+    "RAU"
+   ]
+  },
+  {
+   "id": "columns-boat",
+   "what": "oak columns with leaf capitals stand on the boat deck balustrade piers and carry the beams round the dome",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "columns-A",
+   "what": "oak columns with Ionic capitals at A deck, in pairs beside the foot of the stair, on panelled pedestals",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "dome-ring",
+   "what": "white dentil and modillion ring under the dome glass, carved leaf border below it. The dome glass has a leaded pattern of ovals and long shaped panels",
+   "conf": "B",
+   "src": [
+    "RAU",
+    "SB"
+   ]
+  },
+  {
+   "id": "A-carpet",
+   "what": "large patterned carpet on the A deck floor to port of the stair foot",
+   "conf": "B",
+   "src": [
+    "OFS"
+   ],
+   "note": "Seen in the second Olympic photograph, refs/rooms/commons/Olympic_First_Class_Staircase.jpg. Only its inner edge and border show. Length, width and colour are open"
+  },
+  {
+   "id": "wall",
+   "what": "English oak panelling, William and Mary style, large plain bolection panels between flat pilasters",
+   "conf": "B",
+   "src": [
+    "SB",
+    "RAU"
+   ]
+  },
+  {
+   "id": "balustrade",
+   "what": "Louis XIV wrought iron scrolls with bronze flower swags and mask ovals, between carved oak newels with fruit and flower drops",
+   "conf": "B",
+   "src": [
+    "SB",
+    "RAU"
+   ]
+  },
+  {
+   "id": "newel-finials",
+   "what": "carved pineapple or fruit urns on the newels",
+   "conf": "B",
+   "src": [
+    "RAU"
+   ]
+  },
+  {
+   "id": "lamp-A",
+   "what": "bronze cherub holding a flame lamp on the centre newel at the foot of the A deck flight",
+   "conf": "B",
+   "src": [
+    "RAU"
+   ],
+   "note": "A cherub was recovered from the wreck in 1987. Its place on the ship is argued over (WFC)."
+  },
+  {
+   "id": "clock",
+   "what": "carved panel \"Honour and Glory crowning Time\", a female figure each side of the clock, on the half landing between A and the boat deck, clock in the middle, arched head over it",
+   "conf": "B",
+   "src": [
+    "RAU"
+   ]
+  },
+  {
+   "id": "clock-fitted",
+   "what": "whether the clock itself was in place on sailing day, or a mirror stood in for it",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "model_choice": "fit the clock",
+   "settle": "A dated Titanic photograph, or the Harland & Wolff work record"
+  },
+  {
+   "id": "dome",
+   "what": "large oval dome of iron and glass over the stair",
+   "conf": "B",
+   "src": [
+    "SB",
+    "RAU"
+   ]
+  },
+  {
+   "id": "dome-light",
+   "what": "crystal chandelier in the middle of the dome",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "dome-size",
+   "what": "oval opening about the size of the stair well, 23 ft fore and aft by 20 ft athwart",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Boat deck structural plan or a photograph from below that can be scaled"
+  },
+  {
+   "id": "floor",
+   "what": "pale lino tiles with dark geometric stars and a dark border line that follows the curve of the steps",
+   "conf": "B",
+   "src": [
+    "RAU"
+   ]
+  },
+  {
+   "id": "floor-colour",
+   "what": "white or cream tiles with black pattern",
+   "conf": "C",
+   "src": [
+    "WFC",
+    "BRY"
+   ]
+  },
+  {
+   "id": "lower-landings",
+   "what": "the half landings on the lower decks carry oil paintings instead of the clock",
+   "conf": "D",
+   "src": [
+    "WFC"
+   ],
+   "settle": "A photograph or specification for the B, C or D deck landings"
+  },
+  {
+   "id": "reception-foot",
+   "what": "on D deck the stair opens straight into the reception room",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "candelabrum",
+   "what": "the centre newel on D deck carries a large gilt candelabrum with electric lights instead of a cherub",
+   "conf": "B",
+   "src": [
+    "DDR",
+    "F77",
+    "WFC"
+   ],
+   "note": "The Rau photograph of the reception room and Shipbuilder Fig 77 both show a branched fixture on the centre newel (Olympic, B). The gilt finish rests on WFC alone (C). That Titanic had the same piece is inferred (D). The fixture belongs to the D deck thread"
+  },
+  {
+   "id": "E-F",
+   "what": "at E deck the stair narrows and loses its curve. One plain flight goes on to F deck",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "ceiling-lights",
+   "what": "cut glass bowl lights with gilt rims on the ceilings round the well",
+   "conf": "B",
+   "src": [
+    "RAU"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "A-seats",
+   "what": "cane armchairs in the A deck hall",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "note": "Shipbuilder Fig 73, an illustration. Two of the chairs also show in the Rau photograph. Places on Titanic are open"
+  },
+  {
+   "id": "boat-seats",
+   "what": "long upholstered seat against the forward wall and round-backed chairs under the windows on the starboard side of the boat deck hall",
+   "conf": "B",
+   "src": [
+    "STA"
+   ],
+   "note": "Only the upper halves show above the balustrade. Colour, legs and places on Titanic are open"
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/commons/Grand_Staircase_aboard_the_RMS_Olympic_(William_H._Rau_1911).jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/commons/Olympic_First_Class_Staircase.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-262.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/earlier-film/stairA.jpg",
+   "ship": "Olympic by the earlier index. Checked against the Rau photograph: same balustrade, columns and dome, one camera solution fits both"
+  },
+  {
+   "file": "refs/rooms/ddeck/rau-reception.jpg",
+   "ship": "Olympic"
+  }
+ ],
+ "grids": {
+  "plan": {
+   "cal": "refs/rooms/cal/stair-plan.json",
+   "image": "refs/rooms/grids/stair-plan.png",
+   "error": {
+    "rms_fit_ft": 0.003,
+    "max_fit_ft": 0.003,
+    "rms_check_ft": 0.006,
+    "max_check_ft": 0.006,
+    "n_fit": 4,
+    "n_check": 1
+   },
+   "cells": {
+    "ROOM-stair-fwd-A/PLAN/B5..B8": "three lifts",
+    "ROOM-stair-fwd-A/PLAN/C5..C8": "side flights up to the boat deck",
+    "ROOM-stair-fwd-A/PLAN/D5..E8": "main flight, two halves with a middle balustrade on the centre line, and outer balustrades",
+    "ROOM-stair-fwd-A/PLAN/H2": "port vestibule",
+    "ROOM-stair-fwd-A/PLAN/H11": "starboard vestibule"
+   }
+  },
+  "photo": {
+   "cal": "refs/rooms/cal/stair-elev.json",
+   "image": "refs/rooms/grids/stair-elev.png",
+   "error": {
+    "rms_fit_ft": 0.0,
+    "max_fit_ft": 0.0,
+    "rms_check_ft": null,
+    "max_check_ft": null,
+    "n_fit": 3,
+    "n_check": 0
+   },
+   "note": "Approximate wall grid. Camera looks forward, port at left. v is height over A deck. The landing is set at 6.3 ft from the riser count (12 of 18). An earlier version used 4.75 ft. Scale worked out from the bottom step (20 ft wide on the plan), the landing edge (8.7 ft) and the 11.8 ft run between them, all read from Fig 76. Expect +-15 percent. Three fit points only, so the zero residual proves nothing.",
+   "cells": {
+    "ROOM-stair-fwd-A/ELEV-fore/A6": [
+     "urn on the port landing newel",
+     "port side flight balustrade"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/A9": [
+     "cut glass bowl light"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/B3": [
+     "middle balustrade and handrail, nearer than the wall"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/B4": [
+     "plain oak dado under the clock"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/B5": [
+     "top post of the middle balustrade, nearer than the wall"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/B7": [
+     "large oak panel, port"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/C6": [
+     "lower edge of the clock panel, swags",
+     "urn on the starboard landing newel"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/C7": [
+     "clock"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/C8": [
+     "winged figures of the clock panel",
+     "large oak panel, starboard"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/C9": [
+     "arched head and shell carving"
+    ],
+    "ROOM-stair-fwd-A/ELEV-fore/D6": [
+     "starboard side flight balustrade"
+    ]
+   }
+  }
+ },
+ "titanic_differences": [
+  "No proven Titanic photograph of this stair was found. All geometry here comes from Olympic pictures and the common 1911 plan."
+ ],
+ "corrections": [
+  "2026-12-30, second pass: the A deck stair box moved 1.2 ft to port, now Y -10.3 to 10.1 and symmetric about the centre line. The first pass read the wrong plate rows. The B and C boxes and the lifts had the same error. B and C are now read from their own plates.",
+  "Landing height raised from an assumed 4.75 ft to 6.3 ft. The middle balustrade was missing.",
+  "2026-12-30, third pass, by the stair builder after the first critique: both side riser counts kept, landing height graded D, sources for carpet, seats and candelabrum corrected, seats moved to furniture. Measurements in src/stair/dims.json and parts/stair/inventory-stair.md."
+ ],
+ "plan_points_A": {
+  "port foot newel": [
+   322.3,
+   -8.8
+  ],
+  "starboard foot newel": [
+   322.2,
+   8.8
+  ],
+  "port landing newel": [
+   314.6,
+   -4.5
+  ],
+  "starboard landing newel": [
+   314.6,
+   3.9
+  ],
+  "bottom step, aft edge at centre": [
+   325.1,
+   -0.1
+  ],
+  "forward wall face": [
+   308.6,
+   -0.1
+  ],
+  "tag": "B, GA, +-1 ft. X, Y in ship feet"
+ },
+ "gaps": [
+  "Tread depth, riser height and moulding profiles. The step count is known, so treads can be shared out over the plan run."
+ ],
+ "sources": {
+  "BEV": "Plan \"Titanic's B-deck as she was completed in 1912\", Bruce Beveridge collection, printed in M. Chirnside, Titanic's A-deck promenade enclosure, page 3 (markchirnside.co.uk). Modern reconstruction, copyright. Measured for positions only, not stored",
+  "BI": "British Wreck Commissioner report, 1912, description of the ship (refs/exterior/text/accomo.txt) and evidence (refs/below/inquiry/BritishInquiry.txt)",
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "H1576": "Harland & Wolff photograph H1576, Olympic, aft staircase (Wikimedia Commons)",
+  "HGP": "Colour photograph of the Olympic Honour and Glory panel, 2021 (Wikimedia Commons, CC BY-SA 4.0)",
+  "INF": "Inference by the rooms worker",
+  "KERR": "Plan of the Titanic Marconi suite from Beveridge et al., The Ship Magnificent, printed in D. Kerr, The wireless installation of R.M.S. Titanic, Figure 2 (dougkerr.net). Copyright. Measured for positions only, not stored",
+  "RAU": "William H. Rau photograph, Olympic, forward staircase, 1911 (Wikimedia Commons)",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary",
+  "OFS": "Second photograph of the staircase on Olympic, refs/rooms/commons/Olympic_First_Class_Staircase.jpg",
+  "STA": "Photograph of the staircase on Olympic from the boat deck, refs/earlier-film/stairA.jpg",
+  "DDR": "William H. Rau photograph of the reception room on Olympic, 1911, refs/rooms/ddeck/rau-reception.jpg. Its source entry is in records of the D deck thread",
+  "F77": "The Shipbuilder, June 1911, figure 77, reception room"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "image": "../photos/rms-titanic-3.jpg",
+ "view": "PROFILE",
+ "model": "homography",
+ "plane": "Y=0, the centre plane of the ship. Things on the hull side or the boat deck edge read offset by parallax.",
+ "extent": [
+  -5,
+  20,
+  890,
+  245
+ ],
+ "note": "Starboard bow leaving Southampton, 10 April 1912, F G O Stuart.",
+ "points": [
+  {
+   "name": "fore truck",
+   "px": [
+    3447.4,
+    39.5
+   ],
+   "ship": [
+    142,
+    239.5
+   ]
+  },
+  {
+   "name": "main truck",
+   "px": [
+    689.5,
+    942.1
+   ],
+   "ship": [
+    740.5,
+    239.5
+   ]
+  },
+  {
+   "name": "funnel 1 rim",
+   "px": [
+    2639.5,
+    1139.5
+   ],
+   "ship": [
+    257.3,
+    165
+   ]
+  },
+  {
+   "name": "funnel 2 rim",
+   "px": [
+    2007.9,
+    1252.6
+   ],
+   "ship": [
+    375.0,
+    165
+   ],
+   "check": true
+  },
+  {
+   "name": "funnel 3 rim",
+   "px": [
+    1489.5,
+    1357.9
+   ],
+   "ship": [
+    493.5,
+    165
+   ],
+   "check": true
+  },
+  {
+   "name": "funnel 4 rim",
+   "px": [
+    1060.5,
+    1452.6
+   ],
+   "ship": [
+    609.9,
+    165
+   ]
+  },
+  {
+   "name": "stem head",
+   "px": [
+    4665.8,
+    1947.4
+   ],
+   "ship": [
+    0,
+    86
+   ]
+  },
+  {
+   "name": "stem at water",
+   "px": [
+    4613.2,
+    2689.5
+   ],
+   "ship": [
+    1.5,
+    33.7
+   ]
+  },
+  {
+   "name": "foremast at forecastle deck",
+   "px": [
+    3568.4,
+    2005.3
+   ],
+   "ship": [
+    116.5,
+    81.7
+   ],
+   "check": true
+  }
+ ]
+}

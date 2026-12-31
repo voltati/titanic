@@ -1,0 +1,138 @@
+{
+ "image": "../shipbuilder1911/sb-265.jpg",
+ "view": "ROOM-saloon/PLAN",
+ "model": "affine",
+ "origin": [
+  367.5,
+  -46.5
+ ],
+ "extent": [
+  313,
+  -47,
+  484,
+  47
+ ],
+ "points": [
+  {
+   "name": "casing 2 fwd port corner",
+   "px": [
+    603.2,
+    457.1
+   ],
+   "ship": [
+    340.92,
+    -10.58
+   ],
+   "check": false
+  },
+  {
+   "name": "casing 2 fwd stbd corner",
+   "px": [
+    796.7,
+    455.2
+   ],
+   "ship": [
+    340.92,
+    10.42
+   ],
+   "check": false
+  },
+  {
+   "name": "casing 2 aft port corner",
+   "px": [
+    600.8,
+    943.0
+   ],
+   "ship": [
+    390.5,
+    -10.39
+   ],
+   "check": false
+  },
+  {
+   "name": "casing 2 aft stbd corner",
+   "px": [
+    794.2,
+    943.6
+   ],
+   "ship": [
+    390.5,
+    10.26
+   ],
+   "check": false
+  },
+  {
+   "name": "fan casing 3 fwd port corner",
+   "px": [
+    597.7,
+    1547.6
+   ],
+   "ship": [
+    453.9,
+    -10.36
+   ],
+   "check": false
+  },
+  {
+   "name": "fan casing 3 fwd stbd corner",
+   "px": [
+    789.9,
+    1550.7
+   ],
+   "ship": [
+    453.9,
+    10.55
+   ],
+   "check": false
+  },
+  {
+   "name": "reception fwd wall at port shell",
+   "px": [
+    257.9,
+    191.7
+   ],
+   "ship": [
+    314.05,
+    -46.0
+   ],
+   "check": true
+  },
+  {
+   "name": "reception fwd wall at stbd shell",
+   "px": [
+    1149.5,
+    192.9
+   ],
+   "ship": [
+    314.05,
+    46.0
+   ],
+   "check": true
+  },
+  {
+   "name": "saloon aft wall at port shell",
+   "px": [
+    250.5,
+    1828.5
+   ],
+   "ship": [
+    482.69,
+    -46.25
+   ],
+   "check": false
+  },
+  {
+   "name": "saloon aft wall at stbd shell",
+   "px": [
+    1140.2,
+    1837.8
+   ],
+   "ship": [
+    482.69,
+    46.25
+   ],
+   "check": false
+  }
+ ],
+ "note": "Olympic class plan, The Shipbuilder special number 1911. Ship coordinates come from the 1911 general arrangement plate (see records/rooms-spec.md, calibration)."
+}

@@ -1,0 +1,62 @@
+{
+ "image": "fig119-third-general.png",
+ "view": "ROOM-third-general/ELEV-fore",
+ "model": "homography",
+ "origin": [
+  13,
+  0
+ ],
+ "extent": [
+  14,
+  0,
+  38,
+  8
+ ],
+ "points": [
+  {
+   "name": "14,0",
+   "px": [
+    200.0,
+    1674.2
+   ],
+   "ship": [
+    14,
+    0
+   ]
+  },
+  {
+   "name": "38,0",
+   "px": [
+    1184.3,
+    1567.0
+   ],
+   "ship": [
+    38,
+    0
+   ]
+  },
+  {
+   "name": "38,8",
+   "px": [
+    1187.7,
+    1236.7
+   ],
+   "ship": [
+    38,
+    8
+   ]
+  },
+  {
+   "name": "14,8",
+   "px": [
+    200.1,
+    1175.4
+   ],
+   "ship": [
+    14,
+    8
+   ]
+  }
+ ],
+ "note": "Shipbuilder 1911 Fig 119 (Olympic). Camera solved by tools/roomcam.py from the plan of C deck, with the girder underside taken as 7.7 ft over the deck, rms 1.6 px on a 1009 px view. Forward wall, X 792. u = Y."
+}

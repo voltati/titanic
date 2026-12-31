@@ -1,0 +1,55 @@
+{
+ "image": "../work/photo-stair.jpg",
+ "view": "ROOM-stair-fwd-A/ELEV-fore",
+ "model": "affine",
+ "origin": [
+  -10,
+  0
+ ],
+ "extent": [
+  -12,
+  4,
+  14,
+  20
+ ],
+ "points": [
+  {
+   "name": "clock panel centre line, landing",
+   "px": [
+    785,
+    530
+   ],
+   "ship": [
+    0,
+    6.3
+   ],
+   "check": false
+  },
+  {
+   "name": "5 ft to stbd at 35 px/ft",
+   "px": [
+    960,
+    530
+   ],
+   "ship": [
+    5,
+    6.3
+   ],
+   "check": false
+  },
+  {
+   "name": "5 ft up at 35 px/ft",
+   "px": [
+    785,
+    355
+   ],
+   "ship": [
+    0,
+    11.3
+   ],
+   "check": false
+  }
+ ],
+ "note": "Superseded. Do not measure with this grid. It is kept for the record. All three marks follow from one assumed scale of 35 px to the foot, there is no check point, and the scale was read from Fig 76, which shows the reception room on D deck and not this flight. The perspective cameras in parts/stair-cameras.json replace it. They were solved from the Rau photograph and refs/earlier-film/stairA.jpg together, src/stair/solve_photos.py. Approximate wall grid. Camera looks forward, port at left. v is height over A deck. The landing is set at 6.3 ft from the riser count (12 of 18). An earlier version used 4.75 ft. Scale worked out from the bottom step (20 ft wide on the plan), the landing edge (8.7 ft) and the 11.8 ft run between them, all read from Fig 76. Expect +-15 percent. Three fit points only, so the zero residual proves nothing.",
+ "superseded_by": "parts/stair-cameras.json"
+}

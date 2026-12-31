@@ -1,0 +1,54 @@
+{
+ "image": "../work/photo-cafe.jpg",
+ "view": "ROOM-cafe-parisien/ELEV-fore",
+ "model": "affine",
+ "origin": [
+  25,
+  0
+ ],
+ "extent": [
+  27,
+  0,
+  45,
+  8.4
+ ],
+ "points": [
+  {
+   "name": "end wall inboard, ceiling",
+   "px": [
+    832,
+    422
+   ],
+   "ship": [
+    27,
+    8.4
+   ],
+   "check": false
+  },
+  {
+   "name": "end wall outboard, ceiling",
+   "px": [
+    1043,
+    422
+   ],
+   "ship": [
+    45,
+    8.4
+   ],
+   "check": false
+  },
+  {
+   "name": "end wall inboard, floor",
+   "px": [
+    832,
+    520
+   ],
+   "ship": [
+    27,
+    0
+   ],
+   "check": false
+  }
+ ],
+ "note": "Approximate wall grid. Camera looks forward (windows at right, and the cafe is on the starboard side). The 18 ft width is inferred. With it the end wall comes out 8.4 ft high, which suits the 9 ft deck height. Three points only."
+}

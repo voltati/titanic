@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Shared checks for the Titanic team. "tools/ship" lists the commands, "tools/ship <command>" shows how to use one.
+d=$(cd "$(dirname "$0")" && pwd)/ship.d; c=${1:-}
+if [ -z "$c" ] || [ ! -f "$d/$c.mjs" ]; then
+  [ -z "$c" ] || echo "no command $c" >&2
+  for f in "$d"/*.mjs; do n=$(basename "$f" .mjs); [ "$n" = lib ] || printf '%-9s %s\n' "$n" "$(sed -n '1s#^// ##p' "$f")"; done
+  [ -z "$c" ]; exit
+fi
+shift; [ $# -gt 0 ] || { sed -n '/^\/\/ /!q;s#^// ##p' "$d/$c.mjs"; exit 2; }
+exec node --experimental-strip-types --no-warnings "$d/$c.mjs" "$@"

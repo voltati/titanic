@@ -1,0 +1,78 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Writes reviews/round-1-stair-answers.md. status: fixed, part, unchecked (built, no render compared yet), disputed, open
+A=[
+("005","fixed","The 03:00 model has three cars serving A through D. The 05:00 join has 15 working gates. All three cars completed A to E and back. See parts/stair/joinE-rides.log."),
+("006","fixed","The D well is clear. Plain supplies the lower flights and E hall. Both directions pass on flights 62 and 63 without a hidden stop."),
+("012","fixed","The D deck goings measure about 0.975 ft. The 21 rises share the local height, about 5.94 in each. The route passed 53 points each way."),
+("013","disputed","Seven risers stay. The hand rail, string and panel foot of the side flights rise about 0.53 ft per foot on two photographs. Seven risers give 0.54, six give 0.45. The plate draws 9 lines for the 12 risers of the main flight, so its lines are not a count of risers. Both readings are in the record."),
+("014","fixed","Foot of the D deck stair measured again on the Rau reception photograph. Lowest step at X 327.3, newel centre at X 326.45, piers at X 324.0. 14 main and 7 side risers. The plate has the edge at X 323.9, which fits the piers and not the step."),
+("015","fixed","The first riser of the D deck flight now has the same height as the others."),
+("017","fixed","Rails are swept through sampled curves with tangents, no butt joints."),
+("018","fixed","Eased pieces at the top and foot of the rail."),
+("019","fixed","Three oval masks on each side run, two narrow end panels and a garland in the middle."),
+("020","fixed","Bow panels redrawn from refs/earlier-film/stairA.jpg with mask, swag, twin spirals and rosettes."),
+("021","fixed","Scrolls are arcs of falling radius with square iron and curled ends."),
+("022","fixed","Newel corners are canted. Drops differ by post type and are mirrored on alternate faces."),
+("023","fixed","Finial rebuilt as leafed cup, four curled leaves, scroll foot and cone with cut scales."),
+("024","fixed","Pale edging with a round nose and a row of screws along each tread. Metal stays D."),
+("025","fixed","The first nose and edging share a denser curve. The D tread ends and edging stop at the string. The former pale projection is gone in ddfoot.png."),
+("026","fixed","Stepped string with roll, hollow and fillets, returned at the newels."),
+("027","fixed","The underside and the edge bead meet in the upward view under.png. Finish D because the photographs hide the inside."),
+("028","fixed","Rolled bracket with ribs and a leaf at the foot, narrow carved band along the edge."),
+("029","fixed","Hall capitals have four corner volutes, a carved neck and an abacus with hollow sides. The base has a wide roll, a hollow and a small roll on a thin square block."),
+("030","fixed","Boat Deck capitals have two spreading rows of leaves under corner scrolls."),
+("031","open","The near shaft still does not mask the left edge in Rau. No second view resolves its depth. The remote port post in stairA has a 0.65 ft projected offset. Moving either from this single ray would be speculative."),
+("032","fixed","Paired columns share one pedestal."),
+("033","fixed","Floor border returns beside both ends of the step."),
+("034","fixed","Star field turned and shifted to the three stars that show in the photograph. The rest of the field is D."),
+("035","fixed","Rug on the port side, inner edge and border from the second Olympic photograph. Far extent, colour and presence on Titanic are D."),
+("036","fixed","Cane chairs in the A deck hall, with collision. Places are D."),
+("037","fixed","Long seat against the forward wall and round-backed chairs under the starboard windows. Hidden parts are D."),
+("038","open","Rau at 3598 by 1425 px shows a fragment. Neither its depth nor the lettering can be established. No board added."),
+("039","fixed","Both figures carved again as one relief: profile faces, folds, hands, feathers. The feet of the right figure stay simple."),
+("040","fixed","Roman numerals, minute track, thin hands and a moulded rim. The dial no longer glows."),
+("041","fixed","Globe under the left foot, wreath on the right, tapered pedestal."),
+("042","fixed","Broken pediment with returned scrolls, shell with ribbons, two separate garlands."),
+("043","fixed","Keystone with leaf, filled spandrels, leaf capitals."),
+("044","part","Paired beasts, framed shield and garland are there, still simpler than the photograph."),
+("045","fixed","The rail and stile texture coordinates now follow individual boards. The dado and rakes meet the pilasters."),
+("046","part","The face, bent knee, feathered wings, fingers, tapered curls and folded drapery are modelled. The profile of the raised arm and the curls still differ in the Rau crop. Hidden folds are D."),
+("047","fixed","Flame with stacked tongues over a leafed collar. The glass is below clipping."),
+("048","fixed","24 bays, round shoulder panes, alternating oval and shaped panes and a stepped border at the foot."),
+("049","part","The girder stops at the ring. The transverse glass radius measures 10.05 ft. The three-view fit gives 9.21 ft with 0.50 ft uncertainty. The glass meets the ring, whose fitted transverse radius is 10.13 ft. The crown height remains D."),
+("050","fixed","Two scales of ornament on the ring and a leaf border. The girder ends at the ring."),
+("051","fixed","Lamps moved into the beam bays, with frames in each bay. Those outside the photographs are D."),
+("052","fixed","Bowl has a metal crown, leafed rim, cut rows and a small drop."),
+("054","fixed","Lift front has a crest under the middle pediment, fluted pilasters with caps and straight side pediments. Depth is D."),
+("055","part","Each gate slides with its arched head. All 15 opened and shut on the 05:00 ride test. The wreck account conflicts with the illustrated Olympic grille. Bars and motion are D. There is no evidence for the indicator positions."),
+("056","fixed","Three ceiling frames and floor stars in the lobby. The light level is for the viewer to set."),
+("057","fixed","One sofa and six seats in the B deck hall, with collision. Places D."),
+("058","fixed","All eight B and C passages are open in the visible and collision files. Both directions pass on the four C walks starting at X331.6 Y minus 4. The A lounge corridor also passes."),
+("075","NORMAL","Whole meshes tested, see the end of this file."),
+("076","NORMAL","As 075."),
+("077","fixed","The frame feet now enter the panelling. The former white lines do not appear in the panels and underside checks. The D room cornice belongs to the reception export."),
+("080","fixed","The fitted dial is D, the form is B (Olympic)."),
+("081","fixed","Dome split: ring B, leading D with B for the form of the lower part. Images are named."),
+("082","fixed","Side flights carry their own grade for the riser count, undersides are D."),
+("083","fixed","Plan walls keep B. Vestibule linings, heights and hinges are D."),
+("084","fixed","Beams, lamps and stars: form B, places D."),
+("085","fixed","Everything on B and C deck and the copied D deck parts are D, with the Olympic form named. D deck piers and newel follow the D photograph."),
+("088","fixed","Border split into the part on the photograph (B) and the estimated runs (D)."),
+("090","fixed","Record carries both counts and one common station, X 314.6, with 9.50 ft between A and boat deck. Landing height is D."),
+("091","fixed","The old scale file is marked as superseded, with its faults named. It has no check points and must not be used."),
+("092","fixed","The Titanic reconstruction box has its own grade C. The B well entry in the ledger is C and names both."),
+("093","fixed","records/rooms-lifts.json has a stack table with every deck, the shared model outline and the meaning of each edge."),
+("094","fixed","Carpet and Boat Deck seats have their own photo sources. Seats moved to the furniture list."),
+("096","fixed","Shipbuilder Fig 77 and the Rau reception photograph are linked to the candelabrum. Form B, finish C, fitting on Titanic D."),
+("097","fixed","records/unconfirmed.md has a stair section with one row per open choice."),
+]
+if __name__=='__main__':
+    from collections import Counter
+    import json,os
+    p='parts/stair/audit.json'; audit=json.load(open(p)); n=audit['full']
+    W={'part':'partly fixed','unchecked':'built, not checked'}; rows=[(i,'fixed' if s=='NORMAL' and n and n['bad']==0 else 'part' if s=='NORMAL' else s,t) for i,s,t in A]
+    o="# Answers of the stair thread to the first critique\n\nEvery number was compared with the photograph or plan before it was changed. Partly fixed means that a named difference is left. The viewer, hull and D deck numbers are not in this list.\n\n"
+    o+=', '.join(f"{v} {W.get(k,k)}" for k,v in Counter(s for _,s,_ in rows).items())+".\n\n| Number | State | What was done, or why not |\n|---|---|---|\n"
+    o+=''.join(f"| S1-{i} | {W.get(s,s)} | {t} |\n" for i,s,t in rows)
+    if n: o+=f"\n## Normal test for 075 and 076\n\nThe full test counts any negative dot product of the mean corner normal with the face normal. Across {n['meshes']} meshes and {n['tris']:,} triangles, {n['bad']} fail and {n['tiny']} have zero area. The light files have {audit['light']['tris']:,} triangles and {audit['light']['bad']} fail.\n"+''.join(f"- {b} of {t}: {l}\n" for b,t,l,_ in n['worst'][:12])
+    open('reviews/round-1-stair-answers.md','w').write(o); print(len(rows),Counter(s for _,s,_ in rows))

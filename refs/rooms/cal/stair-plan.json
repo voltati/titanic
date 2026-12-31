@@ -1,0 +1,78 @@
+{
+ "image": "../work/plan-stairA.png",
+ "view": "ROOM-stair-fwd-A/PLAN",
+ "model": "affine",
+ "origin": [
+  299,
+  -30
+ ],
+ "extent": [
+  297,
+  -32,
+  344,
+  32
+ ],
+ "points": [
+  {
+   "name": "plate point 0",
+   "px": [
+    0,
+    0
+   ],
+   "ship": [
+    346.66,
+    -32.75
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 1",
+   "px": [
+    1320,
+    0
+   ],
+   "ship": [
+    289.63,
+    -32.68
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 2",
+   "px": [
+    0,
+    1540
+   ],
+   "ship": [
+    346.66,
+    33.52
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 3",
+   "px": [
+    1320,
+    1540
+   ],
+   "ship": [
+    289.63,
+    33.58
+   ],
+   "check": false
+  },
+  {
+   "name": "plate centre",
+   "px": [
+    660,
+    770
+   ],
+   "ship": [
+    318.14,
+    0.42
+   ],
+   "check": true
+  }
+ ],
+ "note": "Crop at 2x of the 1911 general arrangement plate (both ships). The fit restates the plate calibration in rooms_plan.py, so its residual is not an independent error. Use +-1 ft in X."
+}

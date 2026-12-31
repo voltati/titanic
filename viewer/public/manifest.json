@@ -1,0 +1,485 @@
+{
+ "mock": true,
+ "lights": [
+  [
+   2,
+   1,
+   2.3
+  ],
+  [
+   12,
+   0,
+   2.45
+  ]
+ ],
+ "deckLevels": {
+  "B": 0,
+  "A": 3
+ },
+ "zones": [
+  {
+   "id": "lower",
+   "deck": "B",
+   "bounds": [
+    [
+     0,
+     -5,
+     -0.3
+    ],
+    [
+     18,
+     5,
+     2.95
+    ]
+   ],
+   "neighbours": [
+    "upper",
+    "lifts"
+   ],
+   "full": "lower-full.glb",
+   "light": "lower-light.glb",
+   "collision": "lower-collision.glb",
+   "probe": {
+    "file": "lower-light.bin",
+    "min": [
+     -0.25,
+     -0.55,
+     -5.25
+    ],
+    "dims": [
+     37,
+     8,
+     21
+    ],
+    "step": 0.5,
+    "sees": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     0,
+     1,
+     2
+    ],
+    "views": [
+     [
+      "lower",
+      "upper"
+     ],
+     [
+      "lifts",
+      "lower",
+      "upper"
+     ],
+     [
+      "far",
+      "lifts",
+      "lower",
+      "upper"
+     ]
+    ],
+    "casts": [
+     "Inclined_deck",
+     "Lower_deck",
+     "Partition",
+     "Partition_1",
+     "Header",
+     "Tread_1",
+     "Tread_2",
+     "Tread_3",
+     "Tread_4",
+     "Tread_5",
+     "Tread_6",
+     "Tread_7",
+     "Tread_8",
+     "Tread_9",
+     "Tread_10",
+     "Tread_11",
+     "Tread_12",
+     "Tread_13",
+     "Tread_14",
+     "Tread_15",
+     "Outer_shell",
+     "Outer_shell_1",
+     "Window_reveal",
+     "Window_reveal_1",
+     "Outer_shell_2",
+     "Outer_shell_3",
+     "Window_reveal_2",
+     "Window_reveal_3",
+     "End_wall",
+     "End_wall_1",
+     "Ladder_rung_3",
+     "Ladder_rung_6",
+     "Ladder_rung_7",
+     "Ladder_rung_8",
+     "Ladder_rung_9",
+     "Ladder_rung_10",
+     "Ladder_rail",
+     "Ladder_rail_1",
+     "Locker"
+    ]
+   }
+  },
+  {
+   "id": "upper",
+   "deck": "A",
+   "bounds": [
+    [
+     9,
+     -5,
+     2.95
+    ],
+    [
+     18,
+     5,
+     6
+    ]
+   ],
+   "neighbours": [
+    "lower",
+    "lifts"
+   ],
+   "full": "upper-full.glb",
+   "light": "upper-light.glb",
+   "collision": "upper-collision.glb",
+   "probe": {
+    "file": "upper-light.bin",
+    "min": [
+     8.75,
+     2.7,
+     -5.25
+    ],
+    "dims": [
+     19,
+     8,
+     21
+    ],
+    "step": 0.5,
+    "sees": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "views": [
+     [
+      "lifts",
+      "lower",
+      "upper"
+     ],
+     [
+      "far",
+      "lifts",
+      "lower",
+      "upper"
+     ]
+    ],
+    "casts": [
+     "Upper_deck",
+     "Landing",
+     "Edge",
+     "Edge_1",
+     "Bulwark",
+     "Bulwark_1",
+     "Partition",
+     "Partition_1",
+     "Header",
+     "Seat",
+     "Seat_1",
+     "Seat_2",
+     "Seat_3",
+     "Seat_4",
+     "Seat_5",
+     "Seat_6",
+     "Seat_7"
+    ]
+   }
+  },
+  {
+   "id": "lifts",
+   "deck": "A",
+   "bounds": [
+    [
+     18.1,
+     -1.2,
+     -0.3
+    ],
+    [
+     20.6,
+     1.2,
+     6.3
+    ]
+   ],
+   "neighbours": [
+    "lower",
+    "upper"
+   ],
+   "full": "lifts-full.glb",
+   "light": "lifts-light.glb",
+   "collision": "lifts-collision.glb",
+   "probe": {
+    "file": "lifts-light.bin",
+    "min": [
+     17.85,
+     -0.55,
+     -1.45
+    ],
+    "dims": [
+     6,
+     15,
+     6
+    ],
+    "step": 0.5,
+    "sees": [
+     0,
+     0
+    ],
+    "views": [
+     [
+      "far",
+      "lifts",
+      "lower",
+      "upper"
+     ]
+    ],
+    "casts": [
+     "Shaft_wall",
+     "Shaft_wall_1",
+     "Shaft_back"
+    ]
+   }
+  },
+  {
+   "id": "far",
+   "deck": "A",
+   "bounds": [
+    [
+     36,
+     -5,
+     3
+    ],
+    [
+     46,
+     5,
+     7
+    ]
+   ],
+   "neighbours": [],
+   "detail": "plain",
+   "full": "far-full.glb",
+   "light": "far-light.glb",
+   "collision": "far-collision.glb",
+   "probe": {
+    "file": "far-light.bin",
+    "min": [
+     35.75,
+     2.75,
+     -5.25
+    ],
+    "dims": [
+     21,
+     9,
+     21
+    ],
+    "step": 0.5,
+    "sees": [
+     0,
+     1,
+     1,
+     0,
+     2,
+     3,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3
+    ],
+    "views": [
+     [
+      "far",
+      "lifts",
+      "lower",
+      "upper"
+     ],
+     [
+      "far",
+      "lower",
+      "upper"
+     ],
+     [
+      "far",
+      "lifts",
+      "upper"
+     ],
+     [
+      "far",
+      "upper"
+     ]
+    ],
+    "casts": [
+     "Remote_deck",
+     "Cabin"
+    ]
+   }
+  }
+ ],
+ "places": [
+  [
+   "B",
+   "Fore lobby",
+   1,
+   0,
+   -0.06
+  ],
+  [
+   "B",
+   "Machinery bay",
+   14,
+   0,
+   0
+  ],
+  [
+   "A",
+   "Landing",
+   11.6,
+   0,
+   3
+  ],
+  [
+   "A",
+   "Terrace",
+   16,
+   0,
+   3
+  ],
+  [
+   "A",
+   "Remote platform",
+   37,
+   0,
+   3
+  ]
+ ],
+ "links": [
+  {
+   "type": "ladder",
+   "bottom": [
+    10,
+    -3,
+    0
+   ],
+   "top": [
+    11.6,
+    -3,
+    3
+   ]
+  },
+  {
+   "type": "lift",
+   "bottom": [
+    10,
+    3,
+    0
+   ],
+   "top": [
+    11.6,
+    3,
+    3
+   ]
+  },
+  {
+   "type": "lift",
+   "id": "lift-aft",
+   "car": "Lift car aft",
+   "at": [
+    19.3,
+    0
+   ],
+   "stops": [
+    {
+     "deck": "B",
+     "foot": [
+      17.3,
+      0,
+      0
+     ]
+    },
+    {
+     "deck": "A",
+     "foot": [
+      17.3,
+      0,
+      3
+     ]
+    },
+    {
+     "deck": "boat",
+     "foot": [
+      17.3,
+      0,
+      9
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "PLAN-B": [
+   0,
+   -6,
+   19,
+   6,
+   2.75
+  ],
+  "PLAN-A": [
+   8,
+   -6,
+   19,
+   6,
+   6
+  ],
+  "PROFILE": [
+   0,
+   -1,
+   19,
+   7,
+   0
+  ],
+  "ROOM-bay/PLAN": [
+   11,
+   -5,
+   18,
+   5,
+   2.7
+  ],
+  "ROOM-bay/ELEV-aft": [
+   -5,
+   0,
+   5,
+   3,
+   17
+  ]
+ }
+}

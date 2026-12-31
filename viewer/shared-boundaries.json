@@ -1,0 +1,2069 @@
+{
+ "units": "ship feet",
+ "axes": "X aft, Y starboard",
+ "purpose": "Named interfaces for inspection. No automatic exclusion of face or ray hits.",
+ "boundaries": [
+  {
+   "zone": "stair-lifts",
+   "deck": "D",
+   "name": "Lift shaft walls",
+   "polygon": [
+    [
+     301.38,
+     -9.95
+    ],
+    [
+     308.62,
+     -9.95
+    ],
+    [
+     308.62,
+     9.95
+    ],
+    [
+     301.38,
+     9.95
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "stair-lifts",
+   "deck": "C",
+   "name": "Lift shaft walls",
+   "polygon": [
+    [
+     301.38,
+     -9.95
+    ],
+    [
+     308.62,
+     -9.95
+    ],
+    [
+     308.62,
+     9.95
+    ],
+    [
+     301.38,
+     9.95
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "stair-lifts",
+   "deck": "B",
+   "name": "Lift shaft walls",
+   "polygon": [
+    [
+     301.38,
+     -9.95
+    ],
+    [
+     308.62,
+     -9.95
+    ],
+    [
+     308.62,
+     9.95
+    ],
+    [
+     301.38,
+     9.95
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "stair-lifts",
+   "deck": "A",
+   "name": "Lift shaft walls",
+   "polygon": [
+    [
+     301.38,
+     -9.95
+    ],
+    [
+     308.62,
+     -9.95
+    ],
+    [
+     308.62,
+     9.95
+    ],
+    [
+     301.38,
+     9.95
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "stair-BC",
+   "deck": "B",
+   "name": "Landing perimeter",
+   "polygon": [
+    [
+     340,
+     28
+    ],
+    [
+     307.4,
+     28
+    ],
+    [
+     307.4,
+     18.9
+    ],
+    [
+     296.1,
+     18.9
+    ],
+    [
+     296.1,
+     14.9
+    ],
+    [
+     291,
+     14.9
+    ],
+    [
+     291,
+     -14.9
+    ],
+    [
+     296.1,
+     -14.9
+    ],
+    [
+     296.1,
+     -18.9
+    ],
+    [
+     307.4,
+     -18.9
+    ],
+    [
+     307.4,
+     -28
+    ],
+    [
+     340,
+     -28
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "stair-BC",
+   "deck": "C",
+   "name": "Landing perimeter",
+   "polygon": [
+    [
+     341.3,
+     32
+    ],
+    [
+     317.3,
+     32
+    ],
+    [
+     317.3,
+     23.2
+    ],
+    [
+     291,
+     23.2
+    ],
+    [
+     291,
+     -23.2
+    ],
+    [
+     317.3,
+     -23.2
+    ],
+    [
+     317.3,
+     -32
+    ],
+    [
+     341.3,
+     -32
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "stair-D",
+   "deck": "D",
+   "name": "Entrance hall floor around lower opening",
+   "polygon": [
+    [
+     314.1,
+     -18.2
+    ],
+    [
+     314.1,
+     -10.05
+    ],
+    [
+     300.85,
+     -10.05
+    ],
+    [
+     300.85,
+     10.05
+    ],
+    [
+     314.1,
+     10.05
+    ],
+    [
+     314.1,
+     20.3
+    ],
+    [
+     289.6,
+     20.3
+    ],
+    [
+     289.6,
+     -18.2
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "stair-D",
+   "deck": "D",
+   "name": "Grand Staircase flight and upper opening",
+   "polygon": [
+    [
+     308.9,
+     -10.05
+    ],
+    [
+     322.9,
+     -10.05
+    ],
+    [
+     324,
+     -8.9
+    ],
+    [
+     324,
+     8.9
+    ],
+    [
+     322.9,
+     10.05
+    ],
+    [
+     308.9,
+     10.05
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "stair-D",
+   "deck": "C",
+   "name": "Grand Staircase flight and upper opening",
+   "polygon": [
+    [
+     308.9,
+     -10.05
+    ],
+    [
+     322.9,
+     -10.05
+    ],
+    [
+     324,
+     -8.9
+    ],
+    [
+     324,
+     8.9
+    ],
+    [
+     322.9,
+     10.05
+    ],
+    [
+     308.9,
+     10.05
+    ]
+   ],
+   "source": "src/stair/build.js and src/stair/dims.json"
+  },
+  {
+   "zone": "ddeck-saloon",
+   "deck": "D",
+   "name": "Port pantry return",
+   "polygon": [
+    [
+     482.7,
+     -45.2
+    ],
+    [
+     482.7,
+     -10.6
+    ]
+   ],
+   "source": "src/ddeck/saloon.js after wall"
+  },
+  {
+   "zone": "ddeck-saloon",
+   "deck": "D",
+   "name": "Starboard pantry return",
+   "polygon": [
+    [
+     482.7,
+     10.4
+    ],
+    [
+     482.7,
+     45.2
+    ]
+   ],
+   "source": "src/ddeck/saloon.js after wall"
+  },
+  {
+   "zone": "stair-boat",
+   "deck": "BOAT",
+   "name": "Plain layer reservation",
+   "polygon": [
+    [
+     308.6,
+     -28.3
+    ],
+    [
+     340.6,
+     -28.3
+    ],
+    [
+     340.6,
+     28.6
+    ],
+    [
+     308.6,
+     28.6
+    ]
+   ],
+   "source": "src/plain/detailed.json"
+  },
+  {
+   "zone": "stair-A",
+   "deck": "A",
+   "name": "Plain layer reservation",
+   "polygon": [
+    [
+     291,
+     -14.9
+    ],
+    [
+     296.1,
+     -14.9
+    ],
+    [
+     296.1,
+     14.9
+    ],
+    [
+     291,
+     14.9
+    ]
+   ],
+   "source": "src/plain/detailed.json"
+  },
+  {
+   "zone": "stair-A",
+   "deck": "A",
+   "name": "Plain layer reservation",
+   "polygon": [
+    [
+     296.1,
+     -18.9
+    ],
+    [
+     307.4,
+     -18.9
+    ],
+    [
+     307.4,
+     18.9
+    ],
+    [
+     296.1,
+     18.9
+    ]
+   ],
+   "source": "src/plain/detailed.json"
+  },
+  {
+   "zone": "stair-A",
+   "deck": "A",
+   "name": "Plain layer reservation",
+   "polygon": [
+    [
+     307.4,
+     -28
+    ],
+    [
+     340,
+     -28
+    ],
+    [
+     340,
+     28
+    ],
+    [
+     307.4,
+     28
+    ]
+   ],
+   "source": "src/plain/detailed.json"
+  },
+  {
+   "zone": "stair-A",
+   "deck": "A",
+   "name": "Plain layer reservation",
+   "polygon": [
+    [
+     340,
+     28
+    ],
+    [
+     307.4,
+     28
+    ],
+    [
+     307.4,
+     18.9
+    ],
+    [
+     297.05,
+     18.9
+    ],
+    [
+     297.05,
+     14.9
+    ],
+    [
+     291,
+     14.9
+    ],
+    [
+     291,
+     -14.9
+    ],
+    [
+     297.05,
+     -14.9
+    ],
+    [
+     297.05,
+     -18.9
+    ],
+    [
+     307.4,
+     -18.9
+    ],
+    [
+     307.4,
+     -28
+    ],
+    [
+     340,
+     -28
+    ]
+   ],
+   "source": "src/plain/detailed.json"
+  },
+  {
+   "zone": "adeck-lounge",
+   "deck": "A",
+   "name": "Plain layer reservation",
+   "polygon": [
+    [
+     412,
+     -32
+    ],
+    [
+     472,
+     -32
+    ],
+    [
+     472,
+     32
+    ],
+    [
+     412,
+     32
+    ]
+   ],
+   "source": "src/plain/detailed.json"
+  },
+  {
+   "zone": "adeck-corridor",
+   "deck": "A",
+   "name": "Plain layer reservation",
+   "polygon": [
+    [
+     340,
+     10.8
+    ],
+    [
+     412,
+     10.8
+    ],
+    [
+     412,
+     16.54
+    ],
+    [
+     340,
+     16.54
+    ]
+   ],
+   "source": "src/plain/detailed.json"
+  },
+  {
+   "zone": "ddeck-entrance",
+   "deck": "D",
+   "name": "Plain layer reservation",
+   "polygon": [
+    [
+     281.1,
+     -47
+    ],
+    [
+     314.5,
+     -47
+    ],
+    [
+     314.5,
+     47
+    ],
+    [
+     281.1,
+     47
+    ]
+   ],
+   "source": "src/plain/detailed.json"
+  },
+  {
+   "zone": "ddeck-entrance",
+   "plain": "plain-S2-D",
+   "deck": "D",
+   "name": "Stair 19 port well guard",
+   "polygon": [
+    [
+     297.95,
+     -22.4
+    ],
+    [
+     306.35,
+     -22.4
+    ],
+    [
+     306.35,
+     -18.9
+    ],
+    [
+     297.95,
+     -18.9
+    ]
+   ],
+   "height_ft": [
+    0,
+    3.21
+   ],
+   "source": "PLAN-D, records/openings.json, src/plain/flights.mjs",
+   "part": "plain-S2-D-stair",
+   "collision": "plain-S2-D-collision"
+  },
+  {
+   "zone": "ddeck-entrance",
+   "plain": "plain-S3-D",
+   "deck": "D",
+   "name": "Stair 19 after guard",
+   "polygon": [
+    [
+     306.2,
+     -22.35
+    ],
+    [
+     306.4,
+     -22.35
+    ],
+    [
+     306.4,
+     -18.95
+    ],
+    [
+     306.2,
+     -18.95
+    ]
+   ],
+   "height_ft": [
+    0,
+    3.21
+   ],
+   "source": "PLAN-D, records/openings.json, src/plain/flights.mjs",
+   "part": "plain-S3-D-stair",
+   "collision": "plain-S3-D-collision"
+  },
+  {
+   "zone": "ddeck-entrance",
+   "plain": "plain-S2-E",
+   "deck": "D",
+   "name": "Stair 19 upper handrail",
+   "polygon": [
+    [
+     297.99,
+     -22.32
+    ],
+    [
+     306.12,
+     -22.32
+    ],
+    [
+     306.12,
+     -18.98
+    ],
+    [
+     297.99,
+     -18.98
+    ]
+   ],
+   "height_ft": [
+    0,
+    2.52
+   ],
+   "source": "PLAN-D, records/openings.json, src/plain/flights.mjs",
+   "part": "plain-S2-E-stair",
+   "collision": "plain-S2-E-collision"
+  },
+  {
+   "zone": "ddeck-entrance",
+   "plain": "plain-S3-E",
+   "deck": "D",
+   "name": "Stair 63 upper handrail",
+   "polygon": [
+    [
+     308.93,
+     -10.06
+    ],
+    [
+     314.62,
+     -10.06
+    ],
+    [
+     314.62,
+     10.06
+    ],
+    [
+     308.93,
+     10.06
+    ]
+   ],
+   "height_ft": [
+    0,
+    2.55
+   ],
+   "source": "PLAN-D, records/openings.json, src/plain/flights.mjs",
+   "part": "plain-S3-E-stair",
+   "collision": "plain-S3-E-collision"
+  },
+  {
+   "zone": "ddeck-reception",
+   "plain": "plain-S3-E",
+   "deck": "D",
+   "name": "Stair 63 opening at reception",
+   "polygon": [
+    [
+     313.1,
+     -10.06
+    ],
+    [
+     314.62,
+     -10.06
+    ],
+    [
+     314.62,
+     10.06
+    ],
+    [
+     313.1,
+     10.06
+    ]
+   ],
+   "height_ft": [
+    0,
+    2.55
+   ],
+   "source": "PLAN-D, records/openings.json, src/plain/flights.mjs",
+   "part": "plain-S3-E-stair",
+   "collision": "plain-S3-E-collision"
+  },
+  {
+   "zone": "stair-D",
+   "plain": "plain-S3-E",
+   "deck": "D",
+   "name": "Stair 63 upper handrails and guards",
+   "polygon": [
+    [
+     308.93,
+     -9.55
+    ],
+    [
+     314.62,
+     -9.55
+    ],
+    [
+     314.62,
+     9.55
+    ],
+    [
+     308.93,
+     9.55
+    ]
+   ],
+   "height_ft": [
+    0,
+    2.55
+   ],
+   "source": "PLAN-D, records/openings.json, src/plain/flights.mjs",
+   "part": "plain-S3-E-stair",
+   "collision": "plain-S3-E-collision"
+  },
+  {
+   "zone": "ddeck-saloon",
+   "plain": "plain-S4-D",
+   "deck": "D",
+   "name": "Pantry return port",
+   "polygon": [
+    [
+     482.58,
+     -10.36
+    ],
+    [
+     482.7,
+     -10.36
+    ],
+    [
+     482.7,
+     -10.1
+    ],
+    [
+     482.58,
+     -10.1
+    ]
+   ],
+   "height_ft": [
+    0,
+    10.37
+   ],
+   "source": "PLAN-D, src/ddeck/saloon.js after wall",
+   "part": "plain-S4-D-wall",
+   "collision": "plain-S4-D-collision"
+  },
+  {
+   "zone": "ddeck-saloon",
+   "plain": "plain-S4-D",
+   "deck": "D",
+   "name": "Pantry return starboard",
+   "polygon": [
+    [
+     482.58,
+     9.95
+    ],
+    [
+     482.7,
+     9.95
+    ],
+    [
+     482.7,
+     10.22
+    ],
+    [
+     482.58,
+     10.22
+    ]
+   ],
+   "height_ft": [
+    0,
+    10.37
+   ],
+   "source": "PLAN-D, src/ddeck/saloon.js after wall",
+   "part": "plain-S4-D-wall",
+   "collision": "plain-S4-D-collision"
+  },
+  {
+   "zone": "stair-lifts",
+   "deck": "E",
+   "name": "E-stair30 floor reservation 1",
+   "polygon": [
+    [
+     300.85,
+     -10.05
+    ],
+    [
+     308.9,
+     -10.05
+    ],
+    [
+     308.9,
+     10.05
+    ],
+    [
+     300.85,
+     10.05
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 1",
+   "polygon": [
+    [
+     371.8,
+     -28.3
+    ],
+    [
+     411.9,
+     -28.3
+    ],
+    [
+     411.9,
+     -10
+    ],
+    [
+     371.8,
+     -10
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 2",
+   "polygon": [
+    [
+     387.3,
+     -10
+    ],
+    [
+     411.9,
+     -10
+    ],
+    [
+     411.9,
+     10.3
+    ],
+    [
+     387.3,
+     10.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 3",
+   "polygon": [
+    [
+     389.4,
+     -28.806029290149652
+    ],
+    [
+     389.875,
+     -28.806029290149652
+    ],
+    [
+     389.875,
+     -28.3
+    ],
+    [
+     389.4,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 4",
+   "polygon": [
+    [
+     389.875,
+     -29.17015720129686
+    ],
+    [
+     390.35,
+     -29.17015720129686
+    ],
+    [
+     390.35,
+     -28.3
+    ],
+    [
+     389.875,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 5",
+   "polygon": [
+    [
+     390.34999999999997,
+     -29.500973558665578
+    ],
+    [
+     390.825,
+     -29.500973558665578
+    ],
+    [
+     390.825,
+     -28.3
+    ],
+    [
+     390.34999999999997,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 6",
+   "polygon": [
+    [
+     390.825,
+     -29.80147406979777
+    ],
+    [
+     391.3,
+     -29.80147406979777
+    ],
+    [
+     391.3,
+     -28.3
+    ],
+    [
+     390.825,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 7",
+   "polygon": [
+    [
+     391.29999999999995,
+     -30.074075441380145
+    ],
+    [
+     391.775,
+     -30.074075441380145
+    ],
+    [
+     391.775,
+     -28.3
+    ],
+    [
+     391.29999999999995,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 8",
+   "polygon": [
+    [
+     391.775,
+     -30.32075213247694
+    ],
+    [
+     392.25,
+     -30.32075213247694
+    ],
+    [
+     392.25,
+     -28.3
+    ],
+    [
+     391.775,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 9",
+   "polygon": [
+    [
+     392.25,
+     -30.543133011827862
+    ],
+    [
+     392.725,
+     -30.543133011827862
+    ],
+    [
+     392.725,
+     -28.3
+    ],
+    [
+     392.25,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 10",
+   "polygon": [
+    [
+     392.72499999999997,
+     -30.742571323447628
+    ],
+    [
+     393.2,
+     -30.742571323447628
+    ],
+    [
+     393.2,
+     -28.3
+    ],
+    [
+     392.72499999999997,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 11",
+   "polygon": [
+    [
+     393.2,
+     -30.920196344983715
+    ],
+    [
+     393.675,
+     -30.920196344983715
+    ],
+    [
+     393.675,
+     -28.3
+    ],
+    [
+     393.2,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 12",
+   "polygon": [
+    [
+     393.67499999999995,
+     -31.076952153286776
+    ],
+    [
+     394.15,
+     -31.076952153286776
+    ],
+    [
+     394.15,
+     -28.3
+    ],
+    [
+     393.67499999999995,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 13",
+   "polygon": [
+    [
+     394.15,
+     -31.21362709029134
+    ],
+    [
+     394.625,
+     -31.21362709029134
+    ],
+    [
+     394.625,
+     -28.3
+    ],
+    [
+     394.15,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 14",
+   "polygon": [
+    [
+     394.625,
+     -31.33087636953026
+    ],
+    [
+     395.1,
+     -31.33087636953026
+    ],
+    [
+     395.1,
+     -28.3
+    ],
+    [
+     394.625,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 15",
+   "polygon": [
+    [
+     395.09999999999997,
+     -31.42923951299843
+    ],
+    [
+     395.575,
+     -31.42923951299843
+    ],
+    [
+     395.575,
+     -28.3
+    ],
+    [
+     395.09999999999997,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 16",
+   "polygon": [
+    [
+     395.575,
+     -31.509153806354487
+    ],
+    [
+     396.05,
+     -31.509153806354487
+    ],
+    [
+     396.05,
+     -28.3
+    ],
+    [
+     395.575,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 17",
+   "polygon": [
+    [
+     396.04999999999995,
+     -31.570964616520882
+    ],
+    [
+     396.525,
+     -31.570964616520882
+    ],
+    [
+     396.525,
+     -28.3
+    ],
+    [
+     396.04999999999995,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 18",
+   "polygon": [
+    [
+     396.525,
+     -31.61493317384963
+    ],
+    [
+     397,
+     -31.61493317384963
+    ],
+    [
+     397,
+     -28.3
+    ],
+    [
+     396.525,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 19",
+   "polygon": [
+    [
+     397,
+     -31.641242246028227
+    ],
+    [
+     397.475,
+     -31.641242246028227
+    ],
+    [
+     397.475,
+     -28.3
+    ],
+    [
+     397,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 20",
+   "polygon": [
+    [
+     397.47499999999997,
+     -31.650000000000002
+    ],
+    [
+     397.95,
+     -31.650000000000002
+    ],
+    [
+     397.95,
+     -28.3
+    ],
+    [
+     397.47499999999997,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 21",
+   "polygon": [
+    [
+     397.95,
+     -31.650000000000002
+    ],
+    [
+     398.425,
+     -31.650000000000002
+    ],
+    [
+     398.425,
+     -28.3
+    ],
+    [
+     397.95,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 22",
+   "polygon": [
+    [
+     398.42499999999995,
+     -31.641242246028227
+    ],
+    [
+     398.9,
+     -31.641242246028227
+    ],
+    [
+     398.9,
+     -28.3
+    ],
+    [
+     398.42499999999995,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 23",
+   "polygon": [
+    [
+     398.9,
+     -31.61493317384963
+    ],
+    [
+     399.375,
+     -31.61493317384963
+    ],
+    [
+     399.375,
+     -28.3
+    ],
+    [
+     398.9,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 24",
+   "polygon": [
+    [
+     399.375,
+     -31.570964616520882
+    ],
+    [
+     399.85,
+     -31.570964616520882
+    ],
+    [
+     399.85,
+     -28.3
+    ],
+    [
+     399.375,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 25",
+   "polygon": [
+    [
+     399.84999999999997,
+     -31.509153806354487
+    ],
+    [
+     400.325,
+     -31.509153806354487
+    ],
+    [
+     400.325,
+     -28.3
+    ],
+    [
+     399.84999999999997,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 26",
+   "polygon": [
+    [
+     400.325,
+     -31.42923951299843
+    ],
+    [
+     400.8,
+     -31.42923951299843
+    ],
+    [
+     400.8,
+     -28.3
+    ],
+    [
+     400.325,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 27",
+   "polygon": [
+    [
+     400.79999999999995,
+     -31.33087636953026
+    ],
+    [
+     401.275,
+     -31.33087636953026
+    ],
+    [
+     401.275,
+     -28.3
+    ],
+    [
+     400.79999999999995,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 28",
+   "polygon": [
+    [
+     401.275,
+     -31.21362709029134
+    ],
+    [
+     401.75,
+     -31.21362709029134
+    ],
+    [
+     401.75,
+     -28.3
+    ],
+    [
+     401.275,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 29",
+   "polygon": [
+    [
+     401.75,
+     -31.076952153286776
+    ],
+    [
+     402.225,
+     -31.076952153286776
+    ],
+    [
+     402.225,
+     -28.3
+    ],
+    [
+     401.75,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 30",
+   "polygon": [
+    [
+     402.22499999999997,
+     -30.920196344983715
+    ],
+    [
+     402.7,
+     -30.920196344983715
+    ],
+    [
+     402.7,
+     -28.3
+    ],
+    [
+     402.22499999999997,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 31",
+   "polygon": [
+    [
+     402.7,
+     -30.742571323447628
+    ],
+    [
+     403.175,
+     -30.742571323447628
+    ],
+    [
+     403.175,
+     -28.3
+    ],
+    [
+     402.7,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 32",
+   "polygon": [
+    [
+     403.17499999999995,
+     -30.543133011827862
+    ],
+    [
+     403.65,
+     -30.543133011827862
+    ],
+    [
+     403.65,
+     -28.3
+    ],
+    [
+     403.17499999999995,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 33",
+   "polygon": [
+    [
+     403.65,
+     -30.32075213247694
+    ],
+    [
+     404.125,
+     -30.32075213247694
+    ],
+    [
+     404.125,
+     -28.3
+    ],
+    [
+     403.65,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 34",
+   "polygon": [
+    [
+     404.125,
+     -30.074075441380145
+    ],
+    [
+     404.6,
+     -30.074075441380145
+    ],
+    [
+     404.6,
+     -28.3
+    ],
+    [
+     404.125,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 35",
+   "polygon": [
+    [
+     404.59999999999997,
+     -29.80147406979777
+    ],
+    [
+     405.075,
+     -29.80147406979777
+    ],
+    [
+     405.075,
+     -28.3
+    ],
+    [
+     404.59999999999997,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 36",
+   "polygon": [
+    [
+     405.075,
+     -29.500973558665578
+    ],
+    [
+     405.55,
+     -29.500973558665578
+    ],
+    [
+     405.55,
+     -28.3
+    ],
+    [
+     405.075,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 37",
+   "polygon": [
+    [
+     405.54999999999995,
+     -29.17015720129686
+    ],
+    [
+     406.025,
+     -29.17015720129686
+    ],
+    [
+     406.025,
+     -28.3
+    ],
+    [
+     405.54999999999995,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "adeck-reading",
+   "deck": "A",
+   "name": "A-76 floor reservation 38",
+   "polygon": [
+    [
+     406.025,
+     -28.806029290149652
+    ],
+    [
+     406.5,
+     -28.806029290149652
+    ],
+    [
+     406.5,
+     -28.3
+    ],
+    [
+     406.025,
+     -28.3
+    ]
+   ],
+   "source": "src/plain/rooms.mjs"
+  },
+  {
+   "zone": "ddeck-second",
+   "plain": "plain-S5-D",
+   "deck": "D",
+   "name": "Stair flight in the floor well of the second class saloon",
+   "polygon": [
+    [
+     639.027,
+     -34.491
+    ],
+    [
+     640.791,
+     -34.491
+    ],
+    [
+     640.791,
+     -31.609
+    ],
+    [
+     639.027,
+     -31.609
+    ]
+   ],
+   "height_ft": [
+    0,
+    3.201
+   ],
+   "source": "parts/ddeck/second/plan.json holes. Captain, release 6",
+   "part": "plain-S5-D-stair",
+   "collision": "plain-S5-D-collision"
+  },
+  {
+   "zone": "poop-S7-C",
+   "deck": "C",
+   "name": "C-388 traced footprint before shell clipping",
+   "polygon": [
+    [
+     775.893,
+     -14.5
+    ],
+    [
+     791.92,
+     -14.5
+    ],
+    [
+     799.826,
+     -14.5
+    ],
+    [
+     799.346,
+     -8.969999999999999
+    ],
+    [
+     791,
+     -8.969999999999999
+    ],
+    [
+     791,
+     0.15
+    ],
+    [
+     791,
+     9.33
+    ],
+    [
+     799.346,
+     9.33
+    ],
+    [
+     799.346,
+     14.017
+    ],
+    [
+     791.2,
+     14.017
+    ],
+    [
+     775.563,
+     14.017
+    ],
+    [
+     775.563,
+     9.35
+    ],
+    [
+     775.563,
+     0.15
+    ],
+    [
+     775.793,
+     -9.45
+    ]
+   ],
+   "source": "PLAN-C and parts/plain/trace-C.json"
+  },
+  {
+   "zone": "poop-S7-C",
+   "deck": "C",
+   "name": "C-391 traced footprint before shell clipping",
+   "polygon": [
+    [
+     799.026,
+     0.1
+    ],
+    [
+     825.15,
+     0.1
+    ],
+    [
+     825.15,
+     2.6
+    ],
+    [
+     827.995,
+     2.6
+    ],
+    [
+     827.295,
+     25.45
+    ],
+    [
+     827.295,
+     34.4
+    ],
+    [
+     809.7,
+     37.2
+    ],
+    [
+     790.7,
+     38.8
+    ],
+    [
+     791.2,
+     14.017
+    ],
+    [
+     799.346,
+     14.017
+    ],
+    [
+     799.346,
+     9.33
+    ]
+   ],
+   "source": "PLAN-C and parts/plain/trace-C.json"
+  },
+  {
+   "zone": "poop-S7-C",
+   "deck": "C",
+   "name": "C-392 traced footprint before shell clipping",
+   "polygon": [
+    [
+     791.92,
+     -30.85
+    ],
+    [
+     791.92,
+     -39.6
+    ],
+    [
+     814.5,
+     -37.4
+    ],
+    [
+     828.248,
+     -34.9
+    ],
+    [
+     828.248,
+     -29.7
+    ],
+    [
+     828.248,
+     -25.95
+    ],
+    [
+     828.248,
+     -2.3
+    ],
+    [
+     825.15,
+     -2.3
+    ],
+    [
+     825.15,
+     0.1
+    ],
+    [
+     799.026,
+     0.1
+    ],
+    [
+     799.346,
+     -8.969999999999999
+    ],
+    [
+     799.826,
+     -14.5
+    ],
+    [
+     791.92,
+     -14.5
+    ]
+   ],
+   "source": "PLAN-C and parts/plain/trace-C.json"
+  },
+  {
+   "zone": "poop-S7-C",
+   "deck": "C",
+   "name": "C-stair0 traced footprint before shell clipping",
+   "polygon": [
+    [
+     799.346,
+     -8.969999999999999
+    ],
+    [
+     799.026,
+     0.1
+    ],
+    [
+     799.346,
+     9.33
+    ],
+    [
+     791,
+     9.33
+    ],
+    [
+     791,
+     0.15
+    ],
+    [
+     791,
+     -8.969999999999999
+    ]
+   ],
+   "source": "PLAN-C and parts/plain/trace-C.json"
+  },
+  {
+   "zone": "poop-S7-C",
+   "deck": "C",
+   "name": "C-8 well. Detailed room supplies three visible guards. Plain retains collision.",
+   "polygon": [
+    [
+     792,
+     -8.7
+    ],
+    [
+     801.454,
+     -8.7
+    ],
+    [
+     801.454,
+     9
+    ],
+    [
+     792,
+     9
+    ]
+   ],
+   "source": "records/openings.json plain-well-C-8 and G10784",
+   "interface_plain": "plain-S7-C"
+  },
+  {
+   "zone": "poop-S7-C",
+   "plain": "plain-S7-C",
+   "deck": "C",
+   "name": "Partition thickness on the poop room boundaries, ceil",
+   "polygon": [
+    [
+     775.88,
+     -14.501
+    ],
+    [
+     827.51,
+     -14.501
+    ],
+    [
+     827.51,
+     38.801
+    ],
+    [
+     775.88,
+     38.801
+    ]
+   ],
+   "height_ft": [
+    8.301,
+    8.783
+   ],
+   "source": "parts/ends-rooms/release/README.md. Captain, release 6",
+   "part": "plain-S7-C-ceil",
+   "collision": "plain-S7-C-collision"
+  },
+  {
+   "zone": "poop-S7-C",
+   "plain": "plain-S7-C",
+   "deck": "C",
+   "name": "Partition thickness on the poop room boundaries, wall",
+   "polygon": [
+    [
+     775.562,
+     -31.026
+    ],
+    [
+     828.249,
+     -31.026
+    ],
+    [
+     828.249,
+     25.576
+    ],
+    [
+     775.562,
+     25.576
+    ]
+   ],
+   "height_ft": [
+    0,
+    8.883
+   ],
+   "source": "parts/ends-rooms/release/README.md. Captain, release 6",
+   "part": "plain-S7-C-wall",
+   "collision": "plain-S7-C-collision"
+  }
+ ]
+}

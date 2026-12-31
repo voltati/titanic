@@ -1,0 +1,122 @@
+{
+  "axes": "X aft from stem, Y starboard, feet and metres. Boxes are xmin,xmax,ymin,ymax. Z follows DAT at each point.",
+  "sources": {
+    "BOT": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php",
+    "NOAA": "https://sanctuaries.noaa.gov/maritime/titanic/expedition_results.html",
+    "SB": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909",
+    "RMG": "https://www.rmg.co.uk/collections/objects/rmgc-object-20395",
+    "H1576": "refs/rooms/commons/1st_Class_Aft_Grand_Staircase.jpg",
+    "H1579": "refs/rooms/commons/Olympic_1st_Class_Aft_Staircase_ADeck_Level.jpg",
+    "GA": "refs/below/plans/PLAN-{deck}.png, plates III to V",
+    "BEV": "records/rooms-grand-staircase-aft.json sources.BEV",
+    "DAT": "records/datum.json",
+    "IF": "records/openings.json",
+    "G10776": "https://www.rmg.co.uk/collections/objects/rmgc-object-20500"
+  },
+  "evidence": [
+    {
+      "what": "B starboard upward flight, column, string and ten guard balusters. Transfer of type only",
+      "conf": "C",
+      "src": "G10776, Olympic 1914, and Fig 112, 1911"
+    },
+    {
+      "what": "Forward stair Boat to F. No A exit. Central lift Boat to F.",
+      "conf": "A",
+      "src": "BOT Boat and A"
+    },
+    {
+      "what": "Six served levels, oak, turned spindles and panelled casing",
+      "conf": "B",
+      "src": "SB pp95,98 Fig112"
+    },
+    {
+      "what": "B to G aft access, five decks of oak stair B through F with a narrower G connection",
+      "conf": "A",
+      "src": "BOT B and access routes for N to O. GA G shows one narrower flight. Five deck extent B per SB p95"
+    },
+    {
+      "what": "Waygood collapsible gate. First class cage about 5 ft 4 in by 6 ft by 7 ft high, 1.626 by 1.829 by 2.134 m. Second class more plainly furnished.",
+      "conf": "B",
+      "src": "SB p107"
+    },
+    {
+      "what": "Hand away from the B view, landing split, rail pitch, cage orientation, bars, furniture omission and assignment of G link",
+      "conf": "D",
+      "src": "GA and IF. SB p107 gives no separate second class dimensions."
+    }
+  ],
+  "boxes": [
+    {
+      "id": "forward",
+      "xy_ft": [
+        642.3,
+        655.4,
+        -9.6,
+        9.8
+      ],
+      "xy_m": [
+        195.773,
+        199.7659,
+        -2.9261,
+        2.987
+      ],
+      "conf": "D",
+      "src": "GA and plain-well-boat-3",
+      "error_ft": 1
+    },
+    {
+      "id": "car-well",
+      "xy_ft": [
+        648.6,
+        655.4,
+        -3.7,
+        3.7
+      ],
+      "xy_m": [
+        197.6933,
+        199.7659,
+        -1.1278,
+        1.1278
+      ],
+      "conf": "D",
+      "src": "GA, records/below-second-class.json",
+      "error_ft": 1
+    },
+    {
+      "id": "after",
+      "xy_ft": [
+        720.2,
+        733.4,
+        -9.2,
+        9.6
+      ],
+      "xy_m": [
+        219.517,
+        223.5403,
+        -2.8042,
+        2.9261
+      ],
+      "conf": "D",
+      "src": "GA and IF",
+      "error_ft": 1
+    },
+    {
+      "id": "G-link",
+      "xy_ft": [
+        718.8,
+        728.74,
+        -8.3,
+        -4.2
+      ],
+      "xy_m": [
+        219.0902,
+        222.12,
+        -2.5298,
+        -1.2802
+      ],
+      "conf": "D",
+      "src": "GA G and IF plain-well-F-6",
+      "error_ft": 1
+    }
+  ]
+}

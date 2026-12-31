@@ -1,0 +1,32 @@
+{
+ "item": "stair-aft-1st",
+ "what": "Opening of the aft first class stair through the Boat Deck, A deck and B deck",
+ "units": "ft, X aft of the stem, Y to starboard",
+ "used": {
+  "x_ft": [
+   543,
+   559
+  ],
+  "y_ft": [
+   -9.6,
+   9.7
+  ],
+  "conf": "C",
+  "error_ft": 1.5
+ },
+ "source": "Read on B deck of the plan \"Titanic's B-deck as she was completed in 1912\", Bruce Beveridge collection, printed in Mark Chirnside, \"The Enclosure of Titanic's Forward A-Deck Promenade: Popular Myth?\", British Titanic Society, Atlantic Daily Bulletin, March 2016, page 3 of the PDF at markchirnside.co.uk. Our reading was X 543 to 558.7, Y -9.4 to 9.5. The model uses one rounded opening for all three decks.",
+ "credit": "Bruce Beveridge collection, printed by Mark Chirnside. Copyright of the authors. We keep this one size and no picture, crop or trace of the plan.",
+ "other_reading": {
+  "x_ft": [
+   543,
+   557
+  ],
+  "y_ft": [
+   -9.55,
+   9.55
+  ],
+  "source": "The Shipbuilder, June 1911, deck plans, stair marks",
+  "note": "The aft end differs by 2 ft. This length is partly derived from the slope of the flight, not measured directly."
+ },
+ "decided": "Kept as a credited measurement, 31 December 2026. If the author objects, replace it here and in src/hull/openings.mjs (stair-aft-1st), then export the hull and the after stair again."
+}

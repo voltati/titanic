@@ -1,0 +1,66 @@
+{
+ "image": "../work/photo-gym.jpg",
+ "view": "ROOM-gymnasium/ELEV-aft",
+ "model": "homography",
+ "origin": [
+  5,
+  0
+ ],
+ "extent": [
+  10,
+  0,
+  27,
+  9.5
+ ],
+ "points": [
+  {
+   "name": "end wall stbd corner, ceiling",
+   "px": [
+    40,
+    435
+   ],
+   "ship": [
+    27.5,
+    9.5
+   ],
+   "check": false
+  },
+  {
+   "name": "end wall port corner, ceiling",
+   "px": [
+    490,
+    440
+   ],
+   "ship": [
+    10.7,
+    9.5
+   ],
+   "check": false
+  },
+  {
+   "name": "end wall stbd corner, floor",
+   "px": [
+    40,
+    632
+   ],
+   "ship": [
+    27.5,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "end wall port corner, floor",
+   "px": [
+    490,
+    622
+   ],
+   "ship": [
+    10.7,
+    0
+   ],
+   "check": false
+  }
+ ],
+ "note": "Approximate wall grid. Camera looks aft (window side at left, and the gymnasium is on the starboard side). Horizontal 26.8 px/ft against vertical 20 px/ft: a 25 percent mismatch that shows the corner or height is misread. Use it for order, not size."
+}

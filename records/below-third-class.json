@@ -1,0 +1,1034 @@
+{
+ "area": "third-class",
+ "title": "Third class spaces",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "axes": "X ft aft of stem, Y ft to starboard, Z ft above base line; see BRIEF.md",
+ "conf_key": "A Titanic evidence, B Olympic or shared plans, C secondary, D inferred",
+ "spaces": [
+  {
+   "id": "general-room",
+   "title": "Third class general room, C deck under the poop, starboard",
+   "items": [
+    {
+     "id": "room",
+     "what": "SB: 36 ft long, 38 ft wide; inner side runs round the entrance casing",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       791.0,
+       827.7
+      ],
+      "y_ft": [
+       0.3,
+       38.8
+      ],
+      "x_m": [
+       241.1,
+       252.28
+      ],
+      "y_m": [
+       0.09,
+       11.83
+      ],
+      "length_ft": 36.7,
+      "breadth_ft": 38.5,
+      "floor_z_ft_at_centre_line": 68.25,
+      "floor_z_m": 20.8,
+      "partition_ids": [
+       "C-391"
+      ]
+     }
+    },
+    {
+     "id": "walls",
+     "what": "pine panelling and framing, white enamel, darker dado about 3 ft high",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "furniture",
+     "what": "teak settees with curved arms and sparred seats back to back at the pillars, chairs and tables",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "pillars",
+     "what": "two fore and aft rows of round white pillars, about Y +18 and +28, about 5 ft apart, under a steel girder",
+     "conf": "C",
+     "src": [
+      "SB",
+      "INF"
+     ],
+     "note": "from the camera solution of Fig 119 with the girder taken as 7.7 ft over the deck, 1 ft error"
+    },
+    {
+     "id": "ceiling",
+     "what": "open white deck beams, wood sheathing, no ceiling panels",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "forward-wall",
+     "what": "four narrow upright windows with dark frames and arched glass, one door between the first and second from inboard",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "sidelights",
+     "what": "round sidelights at the ship side",
+     "conf": "B",
+     "src": [
+      "SB"
+     ],
+     "see": "records/exterior-ports.json"
+    },
+    {
+     "id": "floor",
+     "what": "plain dark floor covering, seen on the photograph",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "floor-colour",
+     "what": "red-brown linoleum or composition",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "dated colour description or wreck fragment of the poop"
+    },
+    {
+     "id": "piano",
+     "what": "upright piano",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-299.jpg",
+     "ship": "Olympic, retouched print"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": [
+    "BoT text puts both rooms on B deck; the plan and SB put them on C, the shelter deck. C is used."
+   ]
+  },
+  {
+   "id": "smoking-room",
+   "title": "Third class smoking room, C deck under the poop, port",
+   "items": [
+    {
+     "id": "room",
+     "what": "same size as the general room",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       792.1,
+       828.1
+      ],
+      "y_ft": [
+       -39.6,
+       -0.1
+      ],
+      "x_m": [
+       241.43,
+       252.4
+      ],
+      "y_m": [
+       -12.07,
+       -0.03
+      ],
+      "length_ft": 36.0,
+      "breadth_ft": 39.5,
+      "floor_z_ft_at_centre_line": 68.27,
+      "floor_z_m": 20.81,
+      "partition_ids": [
+       "C-392"
+      ]
+     }
+    },
+    {
+     "id": "walls",
+     "what": "oak panelled and framed",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "furniture",
+     "what": "teak, like the general room",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "bar",
+     "what": "bar outside the forward end, port",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       784.3,
+       792.1
+      ],
+      "y_ft": [
+       -40.4,
+       -30.9
+      ],
+      "x_m": [
+       239.05,
+       241.43
+      ],
+      "y_m": [
+       -12.31,
+       -9.42
+      ],
+      "length_ft": 7.8,
+      "breadth_ft": 9.5,
+      "floor_z_ft_at_centre_line": 67.91,
+      "floor_z_m": 20.7,
+      "partition_ids": [
+       "C-390"
+      ]
+     }
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": [
+    "No photograph found in the sources read; the drawing of it on Wikipedia was not downloaded"
+   ]
+  },
+  {
+   "id": "after-entrance",
+   "title": "Third class main entrance and stair, aft",
+   "items": [
+    {
+     "id": "entrance",
+     "what": "entrance hall under the poop, C deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       775.4,
+       799.6
+      ],
+      "y_ft": [
+       -14.5,
+       13.8
+      ],
+      "x_m": [
+       236.34,
+       243.72
+      ],
+      "y_m": [
+       -4.42,
+       4.21
+      ],
+      "length_ft": 24.2,
+      "breadth_ft": 28.3,
+      "floor_z_ft_at_centre_line": 67.89,
+      "floor_z_m": 20.69,
+      "partition_ids": [
+       "C-388"
+      ]
+     }
+    },
+    {
+     "id": "stair",
+     "what": "stair from C to G deck; effective width 16 ft down to E, 8 ft from E to F",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       791.6,
+       803.6
+      ],
+      "y_ft": [
+       -9,
+       9
+      ],
+      "x_m": [
+       241.28,
+       244.94
+      ],
+      "y_m": [
+       -2.74,
+       2.74
+      ],
+      "length_ft": 12.0,
+      "breadth_ft": 18,
+      "floor_z_ft_at_centre_line": 58.32,
+      "floor_z_m": 17.78
+     }
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "dining-saloon",
+   "title": "Third class dining saloon, F deck, two rooms",
+   "items": [
+    {
+     "id": "forward-room",
+     "what": "between bulkheads G and H",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "F",
+      "x_ft": [
+       365.4,
+       420.0
+      ],
+      "y_ft": [
+       -44.8,
+       45.7
+      ],
+      "x_m": [
+       111.37,
+       128.02
+      ],
+      "y_m": [
+       -13.66,
+       13.93
+      ],
+      "length_ft": 54.6,
+      "breadth_ft": 90.5,
+      "floor_z_ft_at_centre_line": 37.08,
+      "floor_z_m": 11.3,
+      "partition_ids": [
+       "F-172"
+      ]
+     }
+    },
+    {
+     "id": "after-room",
+     "what": "between bulkhead H and the pantries",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "F",
+      "x_ft": [
+       420.1,
+       468.0
+      ],
+      "y_ft": [
+       -45.2,
+       46.0
+      ],
+      "x_m": [
+       128.05,
+       142.65
+      ],
+      "y_m": [
+       -13.78,
+       14.02
+      ],
+      "length_ft": 47.9,
+      "breadth_ft": 91.2,
+      "floor_z_ft_at_centre_line": 37.01,
+      "floor_z_m": 11.28,
+      "partition_ids": [
+       "F-180",
+       "F-182"
+      ]
+     }
+    },
+    {
+     "id": "size",
+     "what": "100 ft long over both, 473 seats",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "casings",
+     "what": "boiler casings stand in the middle of both rooms, about 20 ft each side of the centre line, so each room is a U",
+     "conf": "B",
+     "src": [
+      "GA",
+      "F44"
+     ]
+    },
+    {
+     "id": "stair",
+     "what": "stair 20 ft wide from the working passage on E, on the centre line at bulkhead H",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "F",
+      "x_ft": [
+       415,
+       427
+      ],
+      "y_ft": [
+       -9,
+       10
+      ],
+      "x_m": [
+       126.49,
+       130.15
+      ],
+      "y_m": [
+       -2.74,
+       3.05
+      ],
+      "length_ft": 12,
+      "breadth_ft": 19,
+      "floor_z_ft_at_centre_line": 37.0,
+      "floor_z_m": 11.28
+     }
+    },
+    {
+     "id": "finish",
+     "what": "white enamel walls and ceiling, round white pillars, sidelights",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "furniture",
+     "what": "long tables athwart and fore and aft, loose wooden chairs with round spindle backs and arms",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "floor-colour",
+     "what": "dark covering",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "colour description or wreck view of F deck"
+    },
+    {
+     "id": "posters",
+     "what": "White Star posters on the walls",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-298.jpg",
+     "ship": "Olympic, retouched print"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "open-space",
+   "title": "Third class open space, D deck forward, below the well deck",
+   "items": [
+    {
+     "id": "room",
+     "what": "full width between the firemen and the first class rooms, hatches 2 and 3 pass through it",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       100.1,
+       178.8
+      ],
+      "y_ft": [
+       -41.2,
+       41.7
+      ],
+      "x_m": [
+       30.51,
+       54.5
+      ],
+      "y_m": [
+       -12.56,
+       12.71
+      ],
+      "length_ft": 78.7,
+      "breadth_ft": 82.9,
+      "floor_z_ft_at_centre_line": 60.41,
+      "floor_z_m": 18.41,
+      "partition_ids": [
+       "D-13"
+      ]
+     }
+    },
+    {
+     "id": "stairs",
+     "what": "four stair groups with two ladders 4 ft wide each: forward pair up to C, forward starboard also down to G; after pair down to E, port one on to F",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "D",
+       "x_ft": [
+        109.2,
+        119.3
+       ],
+       "y_ft": [
+        -22,
+        -15
+       ],
+       "x_m": [
+        33.28,
+        36.36
+       ],
+       "y_m": [
+        -6.71,
+        -4.57
+       ],
+       "length_ft": 10.1,
+       "breadth_ft": 7,
+       "floor_z_ft_at_centre_line": 61.49,
+       "floor_z_m": 18.74
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        110.2,
+        118.3
+       ],
+       "y_ft": [
+        16,
+        23
+       ],
+       "x_m": [
+        33.59,
+        36.06
+       ],
+       "y_m": [
+        4.88,
+        7.01
+       ],
+       "length_ft": 8.1,
+       "breadth_ft": 7,
+       "floor_z_ft_at_centre_line": 61.49,
+       "floor_z_m": 18.74
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        162.4,
+        171.0
+       ],
+       "y_ft": [
+        -25,
+        -17
+       ],
+       "x_m": [
+        49.5,
+        52.12
+       ],
+       "y_m": [
+        -7.62,
+        -5.18
+       ],
+       "length_ft": 8.6,
+       "breadth_ft": 8,
+       "floor_z_ft_at_centre_line": 59.34,
+       "floor_z_m": 18.09
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        163.4,
+        171.0
+       ],
+       "y_ft": [
+        18,
+        26
+       ],
+       "x_m": [
+        49.8,
+        52.12
+       ],
+       "y_m": [
+        5.49,
+        7.92
+       ],
+       "length_ft": 7.6,
+       "breadth_ft": 8,
+       "floor_z_ft_at_centre_line": 59.32,
+       "floor_z_m": 18.08
+      }
+     ]
+    },
+    {
+     "id": "furniture",
+     "what": "tables and seats along the sides",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "floor",
+     "what": "red linoleum, white enamelled steel sides, bar and drinking fountains",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "berths-forward",
+   "title": "Third class berths forward",
+   "items": [
+    {
+     "id": "e-deck",
+     "what": "cabins with 2 to 10 berths between hatch 2 and bulkhead D, starboard",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "E",
+      "x_ft": [
+       103.4,
+       179.5
+      ],
+      "y_ft": [
+       0,
+       40
+      ],
+      "x_m": [
+       31.52,
+       54.71
+      ],
+      "y_m": [
+       0.0,
+       12.19
+      ],
+      "length_ft": 76.1,
+      "breadth_ft": 40,
+      "floor_z_ft_at_centre_line": 51.33,
+      "floor_z_m": 15.64
+     }
+    },
+    {
+     "id": "f-deck",
+     "what": "three compartments over 147 ft of length",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "F",
+      "x_ft": [
+       100,
+       249
+      ],
+      "y_ft": [
+       -40,
+       40
+      ],
+      "x_m": [
+       30.48,
+       75.9
+      ],
+      "y_m": [
+       -12.19,
+       12.19
+      ],
+      "length_ft": 149,
+      "breadth_ft": 80,
+      "floor_z_ft_at_centre_line": 41.55,
+      "floor_z_m": 12.67
+     }
+    },
+    {
+     "id": "g-deck-fwd",
+     "what": "TITANIC: 26 rooms for 106 people. The 1911 plan and SB show 164 open berths here instead",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ],
+     "box": {
+      "deck": "G",
+      "x_ft": [
+       100.4,
+       143.8
+      ],
+      "y_ft": [
+       -31.7,
+       32.5
+      ],
+      "x_m": [
+       30.6,
+       43.83
+      ],
+      "y_m": [
+       -9.66,
+       9.91
+      ],
+      "length_ft": 43.4,
+      "breadth_ft": 64.2,
+      "floor_z_ft_at_centre_line": 35.65,
+      "floor_z_m": 10.87,
+      "partition_ids": [
+       "G-19"
+      ]
+     }
+    },
+    {
+     "id": "g-deck-fwd-layout",
+     "what": "partition lines of the 26 rooms",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "Titanic G deck plan in the US limitation of liability case"
+    },
+    {
+     "id": "g-deck-d",
+     "what": "TITANIC: 7 third class rooms for 34 people port of the squash court. The 1911 plan shows open berths",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ],
+     "box": {
+      "deck": "G",
+      "x_ft": [
+       165.3,
+       194.4
+      ],
+      "y_ft": [
+       -39.5,
+       -9.8
+      ],
+      "x_m": [
+       50.38,
+       59.25
+      ],
+      "y_m": [
+       -12.04,
+       -2.99
+      ],
+      "length_ft": 29.1,
+      "breadth_ft": 29.7,
+      "floor_z_ft_at_centre_line": 33.36,
+      "floor_z_m": 10.17,
+      "partition_ids": [
+       "G-29"
+      ]
+     }
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [
+    {
+     "what": "open berths on G deck forward replaced by rooms: 26 rooms for 106 and 7 rooms for 34",
+     "conf": "A",
+     "src": "BOT against GA and SB"
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "id": "berths-aft",
+   "title": "Third class berths aft",
+   "items": [
+    {
+     "id": "g-deck",
+     "what": "186 people in 60 rooms in the two compartments between N and P",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ],
+     "box": {
+      "deck": "G",
+      "x_ft": [
+       705,
+       816
+      ],
+      "y_ft": [
+       -34,
+       34
+      ],
+      "x_m": [
+       214.88,
+       248.72
+      ],
+      "y_m": [
+       -10.36,
+       10.36
+      ],
+      "length_ft": 111,
+      "breadth_ft": 68,
+      "floor_z_ft_at_centre_line": 32.1,
+      "floor_z_m": 9.78
+     },
+     "note": "1911 plan marks part of this as second class"
+    },
+    {
+     "id": "d-e-f-decks",
+     "what": "cabins aft of the second class rooms",
+     "conf": "B",
+     "src": [
+      "GA"
+     ]
+    },
+    {
+     "id": "finish",
+     "what": "white painted pine, metal frame berths; wash basins in the after rooms",
+     "conf": "C",
+     "src": [
+      "WP2"
+     ]
+    },
+    {
+     "id": "lavatories",
+     "what": "main lavatories on D deck aft, women starboard, men port",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "D",
+      "x_ft": [
+       805.1,
+       822.5
+      ],
+      "y_ft": [
+       -35.6,
+       36.8
+      ],
+      "x_m": [
+       245.39,
+       250.7
+      ],
+      "y_m": [
+       -10.85,
+       11.22
+      ],
+      "length_ft": 17.4,
+      "breadth_ft": 72.4,
+      "floor_z_ft_at_centre_line": 58.66,
+      "floor_z_m": 17.88,
+      "partition_ids": [
+       "D-270",
+       "D-271"
+      ]
+     }
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "scotland-road",
+   "title": "Working passage on E deck, called Scotland Road",
+   "items": [
+    {
+     "id": "passage",
+     "what": "about 8.5 ft wide, port side, from the cross passage forward to the after stairs",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "E",
+      "x_ft": [
+       150.1,
+       759.0
+      ],
+      "y_ft": [
+       -18,
+       -9.5
+      ],
+      "x_m": [
+       45.75,
+       231.34
+      ],
+      "y_m": [
+       -5.49,
+       -2.9
+      ],
+      "length_ft": 608.9,
+      "breadth_ft": 8.5,
+      "floor_z_ft_at_centre_line": 45.52,
+      "floor_z_m": 13.88
+     }
+    },
+    {
+     "id": "cross-forward",
+     "what": "cross passage 9 ft wide at the sides and 15 ft at the centre, gangway doors both sides",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "E",
+      "x_ft": [
+       179.5,
+       188.6
+      ],
+      "y_ft": [
+       -42,
+       42
+      ],
+      "x_m": [
+       54.71,
+       57.49
+      ],
+      "y_m": [
+       -12.8,
+       12.8
+      ],
+      "length_ft": 9.1,
+      "breadth_ft": 84,
+      "floor_z_ft_at_centre_line": 49.71,
+      "floor_z_m": 15.15
+     }
+    },
+    {
+     "id": "cross-after",
+     "what": "cross passage about 9 ft wide at the after second class stair, gangway doors both sides, a dividing door on it",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ],
+     "box": {
+      "deck": "E",
+      "x_ft": [
+       718.0,
+       727.0
+      ],
+      "y_ft": [
+       -40,
+       40
+      ],
+      "x_m": [
+       218.85,
+       221.59
+      ],
+      "y_m": [
+       -12.19,
+       12.19
+      ],
+      "length_ft": 9.0,
+      "breadth_ft": 80,
+      "floor_z_ft_at_centre_line": 47.93,
+      "floor_z_m": 14.61
+     },
+     "note": "extent set to the stair, 3 ft error"
+    },
+    {
+     "id": "emergency-door",
+     "what": "sliding emergency door to the first class stair, normally closed",
+     "conf": "A",
+     "src": [
+      "BOTQ"
+     ]
+    },
+    {
+     "id": "floor",
+     "what": "bare or covered deck",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "published wreck footage of E deck, which has been entered"
+    },
+    {
+     "id": "ceiling",
+     "what": "pipes and cables under open beams",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "same footage"
+    },
+    {
+     "id": "wreck",
+     "what": "parts of the passage have been entered on the wreck",
+     "conf": "C",
+     "src": [
+      "WPW"
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  }
+ ],
+ "sources": {
+  "BOT": "British Wreck Commissioner report 1912, description of the ship (Titanic), refs/exterior/text/accomo.txt and refs/below/inquiry/",
+  "BOTQ": "British Wreck Commissioner inquiry 1912, evidence, refs/below/inquiry/BritishInquiry.txt",
+  "F44": "The Shipbuilder June 1911, Fig 44, section through boiler rooms 1 and 2, refs/below/sections/fig44-boiler-rooms-1-2.json, fit 0.5 ft",
+  "GA": "The Shipbuilder June 1911, Plates III to V, one general arrangement for both ships, read through refs/below/plans/PLAN-<deck>.png. X error 0.8 ft on T, O, G, F, E and 1.5 ft above, Y 0.5 ft",
+  "INF": "Inference by the below worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic, refs/below/shipbuilder/",
+  "WP2": "Wikipedia, Second- and third-class facilities on the Titanic, read 2026-12-30, refs/below/web/wiki23.txt (secondary, cites Beveridge 2008 and 2009)",
+  "WPW": "Wikipedia, Wreck of the Titanic, read 2026-12-30, refs/below/web/wreck.txt (secondary, cites Ballard, Lynch and others)"
+ }
+}

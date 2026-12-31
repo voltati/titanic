@@ -1,0 +1,152 @@
+{
+ "image": "../photos/rms-titanic-3.jpg",
+ "view": "PROFILE",
+ "model": "homography",
+ "plane": "Y about +46 ft, the starboard side plane, x 185 to 720",
+ "extent": [
+  177,
+  30,
+  730,
+  110
+ ],
+ "note": "Starboard side plane, Y about +46 ft, not the centre plane. Good for x 185 to 720 only, where the side is nearly flat. B window heights are assumed 5.45 ft over the deck.",
+ "points": [
+  {
+   "name": "C port 187.5",
+   "px": [
+    2563.1,
+    2146.2
+   ],
+   "ship": [
+    187.5,
+    73.72
+   ]
+  },
+  {
+   "name": "C window 655.7",
+   "px": [
+    493.3,
+    2243.3
+   ],
+   "ship": [
+    655.7,
+    71.27
+   ]
+  },
+  {
+   "name": "C window 717.9",
+   "px": [
+    330.0,
+    2244.7
+   ],
+   "ship": [
+    717.9,
+    71.99
+   ]
+  },
+  {
+   "name": "underside of A overhang at 281",
+   "px": [
+    1990.8,
+    2055.4
+   ],
+   "ship": [
+    281.3,
+    83.73
+   ]
+  },
+  {
+   "name": "underside of A overhang at 515",
+   "px": [
+    951.3,
+    2122.0
+   ],
+   "ship": [
+    515.5,
+    82.58
+   ]
+  },
+  {
+   "name": "underside of A overhang at 644",
+   "px": [
+    528.0,
+    2147.3
+   ],
+   "ship": [
+    644.4,
+    83.46
+   ]
+  },
+  {
+   "name": "B window 221.5",
+   "px": [
+    2346.2,
+    2050.8
+   ],
+   "ship": [
+    221.5,
+    81.86
+   ]
+  },
+  {
+   "name": "B window 242.4",
+   "px": [
+    2217.7,
+    2065.4
+   ],
+   "ship": [
+    242.4,
+    81.35
+   ],
+   "check": true
+  },
+  {
+   "name": "B window 263.5",
+   "px": [
+    2093.1,
+    2076.2
+   ],
+   "ship": [
+    263.5,
+    80.88
+   ],
+   "check": true
+  },
+  {
+   "name": "B window 506.0",
+   "px": [
+    985.3,
+    2154.0
+   ],
+   "ship": [
+    506,
+    79.34
+   ],
+   "check": true
+  },
+  {
+   "name": "B window 572.7",
+   "px": [
+    750.0,
+    2163.3
+   ],
+   "ship": [
+    572.7,
+    79.68
+   ],
+   "check": true
+  },
+  {
+   "name": "B window 560.3",
+   "px": [
+    794.7,
+    2162.0
+   ],
+   "ship": [
+    560.3,
+    79.6
+   ],
+   "check": true
+  }
+ ]
+}

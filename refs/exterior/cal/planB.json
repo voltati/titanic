@@ -1,0 +1,118 @@
+{
+ "image": "../../below/plates/p319.png",
+ "view": "PLAN-B",
+ "model": "affine",
+ "extent": [
+  -5,
+  -50,
+  890,
+  50
+ ],
+ "note": "Plate IV: B deck, with the forecastle and poop on the same line. X residuals ft: stem at forecastle rail -0.0, B front, frame 83F -0.3, casings, registered to C +0.6, poop front, frame 117A -0.3, poop end +0.0. Scale 11.671 px/ft.",
+ "points": [
+  {
+   "name": "line 100/-40",
+   "px": [
+    9511.7,
+    506.6
+   ],
+   "ship": [
+    100,
+    -40
+   ]
+  },
+  {
+   "name": "line 100/40",
+   "px": [
+    9519.4,
+    1438.6
+   ],
+   "ship": [
+    100,
+    40
+   ]
+  },
+  {
+   "name": "line 800/-40",
+   "px": [
+    1342.0,
+    574.0
+   ],
+   "ship": [
+    800,
+    -40
+   ]
+  },
+  {
+   "name": "line 800/40",
+   "px": [
+    1349.7,
+    1506.0
+   ],
+   "ship": [
+    800,
+    40
+   ]
+  },
+  {
+   "name": "stem at forecastle rail",
+   "px": [
+    10683,
+    963.0
+   ],
+   "ship": [
+    0,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "B front, frame 83F",
+   "px": [
+    8620,
+    980.0
+   ],
+   "ship": [
+    177,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "casings, registered to C",
+   "px": [
+    5424,
+    1006.3
+   ],
+   "ship": [
+    450,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "poop front, frame 117A",
+   "px": [
+    1635,
+    1037.7
+   ],
+   "ship": [
+    775.5,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "poop end",
+   "px": [
+    380,
+    1048.0
+   ],
+   "ship": [
+    882.75,
+    0
+   ],
+   "check": true
+  }
+ ]
+}

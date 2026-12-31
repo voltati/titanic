@@ -1,0 +1,1167 @@
+{
+ "area": "holds",
+ "title": "Holds, hatches, orlop and tanks",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "axes": "X ft aft of stem, Y ft to starboard, Z ft above base line; see BRIEF.md",
+ "conf_key": "A Titanic evidence, B Olympic or shared plans, C secondary, D inferred",
+ "spaces": [
+  {
+   "id": "hatches",
+   "title": "Cargo hatches",
+   "items": [
+    {
+     "id": "hatch-1",
+     "what": "No 1 hatch, forecastle",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "B",
+       "x_ft": [
+        73.6,
+        85.3
+       ],
+       "y_ft": [
+        -6.9,
+        6.6
+       ],
+       "x_m": [
+        22.43,
+        26.0
+       ],
+       "y_m": [
+        -2.1,
+        2.01
+       ],
+       "length_ft": 11.7,
+       "breadth_ft": 13.5,
+       "floor_z_ft_at_centre_line": 81.65,
+       "floor_z_m": 24.89
+      },
+      {
+       "deck": "C",
+       "x_ft": [
+        75.2,
+        87.0
+       ],
+       "y_ft": [
+        -7.4,
+        7.5
+       ],
+       "x_m": [
+        22.92,
+        26.52
+       ],
+       "y_m": [
+        -2.26,
+        2.29
+       ],
+       "length_ft": 11.8,
+       "breadth_ft": 14.9,
+       "floor_z_ft_at_centre_line": 72.57,
+       "floor_z_m": 22.12
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        74.9,
+        87.3
+       ],
+       "y_ft": [
+        -7.0,
+        7.0
+       ],
+       "x_m": [
+        22.83,
+        26.61
+       ],
+       "y_m": [
+        -2.13,
+        2.13
+       ],
+       "length_ft": 12.4,
+       "breadth_ft": 14.0,
+       "floor_z_ft_at_centre_line": 63.06,
+       "floor_z_m": 19.22
+      },
+      {
+       "deck": "E",
+       "x_ft": [
+        75.4,
+        86.9
+       ],
+       "y_ft": [
+        -5.9,
+        7.5
+       ],
+       "x_m": [
+        22.98,
+        26.49
+       ],
+       "y_m": [
+        -1.8,
+        2.29
+       ],
+       "length_ft": 11.5,
+       "breadth_ft": 13.4,
+       "floor_z_ft_at_centre_line": 54.06,
+       "floor_z_m": 16.48
+      },
+      {
+       "deck": "F",
+       "x_ft": [
+        74.6,
+        86.8
+       ],
+       "y_ft": [
+        -1.1,
+        5.9
+       ],
+       "x_m": [
+        22.74,
+        26.46
+       ],
+       "y_m": [
+        -0.34,
+        1.8
+       ],
+       "length_ft": 12.2,
+       "breadth_ft": 7.0,
+       "floor_z_ft_at_centre_line": 45.58,
+       "floor_z_m": 13.89
+      },
+      {
+       "deck": "G",
+       "x_ft": [
+        75.2,
+        87.4
+       ],
+       "y_ft": [
+        -7.1,
+        6.9
+       ],
+       "x_m": [
+        22.92,
+        26.64
+       ],
+       "y_m": [
+        -2.16,
+        2.1
+       ],
+       "length_ft": 12.2,
+       "breadth_ft": 14.0,
+       "floor_z_ft_at_centre_line": 37.55,
+       "floor_z_m": 11.45
+      },
+      {
+       "deck": "O",
+       "x_ft": [
+        75.5,
+        87.7
+       ],
+       "y_ft": [
+        -6.8,
+        7.2
+       ],
+       "x_m": [
+        23.01,
+        26.73
+       ],
+       "y_m": [
+        -2.07,
+        2.19
+       ],
+       "length_ft": 12.2,
+       "breadth_ft": 14.0,
+       "floor_z_ft_at_centre_line": 29.54,
+       "floor_z_m": 9.0
+      }
+     ]
+    },
+    {
+     "id": "hatch-2",
+     "what": "No 2 hatch, forward well",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "C",
+       "x_ft": [
+        126.9,
+        143.3
+       ],
+       "y_ft": [
+        -9.9,
+        10.2
+       ],
+       "x_m": [
+        38.68,
+        43.68
+       ],
+       "y_m": [
+        -3.02,
+        3.11
+       ],
+       "length_ft": 16.4,
+       "breadth_ft": 20.1,
+       "floor_z_ft_at_centre_line": 70.39,
+       "floor_z_m": 21.45
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        126.5,
+        143.7
+       ],
+       "y_ft": [
+        -9.8,
+        10.4
+       ],
+       "x_m": [
+        38.56,
+        43.8
+       ],
+       "y_m": [
+        -2.99,
+        3.17
+       ],
+       "length_ft": 17.2,
+       "breadth_ft": 20.2,
+       "floor_z_ft_at_centre_line": 60.59,
+       "floor_z_m": 18.47
+      },
+      {
+       "deck": "E",
+       "x_ft": [
+        126.9,
+        143.3
+       ],
+       "y_ft": [
+        -9.1,
+        10.5
+       ],
+       "x_m": [
+        38.68,
+        43.68
+       ],
+       "y_m": [
+        -2.77,
+        3.2
+       ],
+       "length_ft": 16.4,
+       "breadth_ft": 19.6,
+       "floor_z_ft_at_centre_line": 51.59,
+       "floor_z_m": 15.72
+      },
+      {
+       "deck": "F",
+       "x_ft": [
+        126.5,
+        143.3
+       ],
+       "y_ft": [
+        -10.5,
+        10.0
+       ],
+       "x_m": [
+        38.56,
+        43.68
+       ],
+       "y_m": [
+        -3.2,
+        3.05
+       ],
+       "length_ft": 16.8,
+       "breadth_ft": 20.5,
+       "floor_z_ft_at_centre_line": 43.1,
+       "floor_z_m": 13.14
+      },
+      {
+       "deck": "G",
+       "x_ft": [
+        126.3,
+        143.8
+       ],
+       "y_ft": [
+        -9.4,
+        11.1
+       ],
+       "x_m": [
+        38.5,
+        43.83
+       ],
+       "y_m": [
+        -2.87,
+        3.38
+       ],
+       "length_ft": 17.5,
+       "breadth_ft": 20.5,
+       "floor_z_ft_at_centre_line": 35.09,
+       "floor_z_m": 10.7
+      },
+      {
+       "deck": "O",
+       "x_ft": [
+        126.9,
+        143.5
+       ],
+       "y_ft": [
+        -10.0,
+        9.8
+       ],
+       "x_m": [
+        38.68,
+        43.74
+       ],
+       "y_m": [
+        -3.05,
+        2.99
+       ],
+       "length_ft": 16.6,
+       "breadth_ft": 19.8,
+       "floor_z_ft_at_centre_line": 27.09,
+       "floor_z_m": 8.26
+      }
+     ]
+    },
+    {
+     "id": "hatch-3",
+     "what": "No 3 or bunker hatch, two 2.5 ton electric cranes of 27 ft radius, two 3 ton winches",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "C",
+       "x_ft": [
+        152.6,
+        164.3
+       ],
+       "y_ft": [
+        -9.8,
+        10.3
+       ],
+       "x_m": [
+        46.51,
+        50.08
+       ],
+       "y_m": [
+        -2.99,
+        3.14
+       ],
+       "length_ft": 11.7,
+       "breadth_ft": 20.1,
+       "floor_z_ft_at_centre_line": 69.56,
+       "floor_z_m": 21.2
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        152.7,
+        164.0
+       ],
+       "y_ft": [
+        -10.0,
+        9.9
+       ],
+       "x_m": [
+        46.54,
+        49.99
+       ],
+       "y_m": [
+        -3.05,
+        3.02
+       ],
+       "length_ft": 11.3,
+       "breadth_ft": 19.9,
+       "floor_z_ft_at_centre_line": 59.66,
+       "floor_z_m": 18.18
+      },
+      {
+       "deck": "E",
+       "x_ft": [
+        153.0,
+        164.3
+       ],
+       "y_ft": [
+        -9.1,
+        10.3
+       ],
+       "x_m": [
+        46.63,
+        50.08
+       ],
+       "y_m": [
+        -2.77,
+        3.14
+       ],
+       "length_ft": 11.3,
+       "breadth_ft": 19.4,
+       "floor_z_ft_at_centre_line": 50.64,
+       "floor_z_m": 15.44
+      },
+      {
+       "deck": "F",
+       "x_ft": [
+        152.9,
+        164.5
+       ],
+       "y_ft": [
+        -10.7,
+        9.9
+       ],
+       "x_m": [
+        46.6,
+        50.14
+       ],
+       "y_m": [
+        -3.26,
+        3.02
+       ],
+       "length_ft": 11.6,
+       "breadth_ft": 20.6,
+       "floor_z_ft_at_centre_line": 42.14,
+       "floor_z_m": 12.84
+      },
+      {
+       "deck": "O",
+       "x_ft": [
+        152.8,
+        164.1
+       ],
+       "y_ft": [
+        -9.7,
+        9.8
+       ],
+       "x_m": [
+        46.57,
+        50.02
+       ],
+       "y_m": [
+        -2.96,
+        2.99
+       ],
+       "length_ft": 11.3,
+       "breadth_ft": 19.5,
+       "floor_z_ft_at_centre_line": 26.15,
+       "floor_z_m": 7.97
+      }
+     ]
+    },
+    {
+     "id": "hatch-4",
+     "what": "two small No 4 hatches in the second class part, one 1.5 ton crane each, 21 ft radius; the box spans both, see partitions.json for each",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "C",
+       "x_ft": [
+        694.8,
+        704.4
+       ],
+       "y_ft": [
+        -32.3,
+        32.9
+       ],
+       "x_m": [
+        211.78,
+        214.7
+       ],
+       "y_m": [
+        -9.85,
+        10.03
+       ],
+       "length_ft": 9.6,
+       "breadth_ft": 65.2,
+       "floor_z_ft_at_centre_line": 66.66,
+       "floor_z_m": 20.32
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        694.8,
+        704.4
+       ],
+       "y_ft": [
+        -30.9,
+        31.7
+       ],
+       "x_m": [
+        211.78,
+        214.7
+       ],
+       "y_m": [
+        -9.42,
+        9.66
+       ],
+       "length_ft": 9.6,
+       "breadth_ft": 62.6,
+       "floor_z_ft_at_centre_line": 56.57,
+       "floor_z_m": 17.24
+      },
+      {
+       "deck": "G",
+       "x_ft": [
+        695.2,
+        704.5
+       ],
+       "y_ft": [
+        -29.7,
+        31.7
+       ],
+       "x_m": [
+        211.9,
+        214.73
+       ],
+       "y_m": [
+        -9.05,
+        9.66
+       ],
+       "length_ft": 9.3,
+       "breadth_ft": 61.4,
+       "floor_z_ft_at_centre_line": 31.08,
+       "floor_z_m": 9.47
+      }
+     ]
+    },
+    {
+     "id": "hatch-5",
+     "what": "No 5 hatch, after well, two 2.5 ton cranes of 28 or 29 ft radius, one 3 ton winch",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "C",
+       "x_ft": [
+        734.6,
+        747.0
+       ],
+       "y_ft": [
+        -9.5,
+        8.9
+       ],
+       "x_m": [
+        223.91,
+        227.69
+       ],
+       "y_m": [
+        -2.9,
+        2.71
+       ],
+       "length_ft": 12.4,
+       "breadth_ft": 18.4,
+       "floor_z_ft_at_centre_line": 67.19,
+       "floor_z_m": 20.48
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        734.7,
+        746.9
+       ],
+       "y_ft": [
+        -9.0,
+        9.5
+       ],
+       "x_m": [
+        223.94,
+        227.66
+       ],
+       "y_m": [
+        -2.74,
+        2.9
+       ],
+       "length_ft": 12.2,
+       "breadth_ft": 18.5,
+       "floor_z_ft_at_centre_line": 57.24,
+       "floor_z_m": 17.45
+      },
+      {
+       "deck": "E",
+       "x_ft": [
+        735.3,
+        746.9
+       ],
+       "y_ft": [
+        -7.2,
+        10.3
+       ],
+       "x_m": [
+        224.12,
+        227.66
+       ],
+       "y_m": [
+        -2.19,
+        3.14
+       ],
+       "length_ft": 11.6,
+       "breadth_ft": 17.5,
+       "floor_z_ft_at_centre_line": 48.25,
+       "floor_z_m": 14.71
+      },
+      {
+       "deck": "G",
+       "x_ft": [
+        735.0,
+        746.6
+       ],
+       "y_ft": [
+        -8.6,
+        9.4
+       ],
+       "x_m": [
+        224.03,
+        227.56
+       ],
+       "y_m": [
+        -2.62,
+        2.87
+       ],
+       "length_ft": 11.6,
+       "breadth_ft": 18.0,
+       "floor_z_ft_at_centre_line": 31.74,
+       "floor_z_m": 9.68
+      },
+      {
+       "deck": "O",
+       "x_ft": [
+        733.0,
+        746.1
+       ],
+       "y_ft": [
+        -8.3,
+        9.1
+       ],
+       "x_m": [
+        223.42,
+        227.41
+       ],
+       "y_m": [
+        -2.53,
+        2.77
+       ],
+       "length_ft": 13.1,
+       "breadth_ft": 17.4,
+       "floor_z_ft_at_centre_line": 23.72,
+       "floor_z_m": 7.23
+      }
+     ]
+    },
+    {
+     "id": "hatch-6",
+     "what": "No 6 hatch, after well, same gear",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "C",
+       "x_ft": [
+        765.5,
+        775.6
+       ],
+       "y_ft": [
+        -9.3,
+        9.2
+       ],
+       "x_m": [
+        233.32,
+        236.4
+       ],
+       "y_m": [
+        -2.83,
+        2.8
+       ],
+       "length_ft": 10.1,
+       "breadth_ft": 18.5,
+       "floor_z_ft_at_centre_line": 67.63,
+       "floor_z_m": 20.61
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        765.5,
+        775.5
+       ],
+       "y_ft": [
+        -8.8,
+        9.8
+       ],
+       "x_m": [
+        233.32,
+        236.37
+       ],
+       "y_m": [
+        -2.68,
+        2.99
+       ],
+       "length_ft": 10.0,
+       "breadth_ft": 18.6,
+       "floor_z_ft_at_centre_line": 57.79,
+       "floor_z_m": 17.61
+      },
+      {
+       "deck": "E",
+       "x_ft": [
+        765.7,
+        776.0
+       ],
+       "y_ft": [
+        -7.0,
+        10.3
+       ],
+       "x_m": [
+        233.39,
+        236.52
+       ],
+       "y_m": [
+        -2.13,
+        3.14
+       ],
+       "length_ft": 10.3,
+       "breadth_ft": 17.3,
+       "floor_z_ft_at_centre_line": 48.79,
+       "floor_z_m": 14.87
+      }
+     ]
+    },
+    {
+     "id": "steam-winches",
+     "what": "three steam winches for hatches 1 and 2, foremast derrick for motor cars",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "coamings",
+     "what": "coaming height and cover boards below the weather deck",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "hatch detail drawing"
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "holds",
+   "title": "Cargo holds and spaces below G deck",
+   "items": [
+    {
+     "id": "hold-1",
+     "what": "hold 1, A to B, with the lower orlop deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       46.4,
+       92.5
+      ],
+      "y_ft": [
+       -18.4,
+       18.0
+      ],
+      "x_m": [
+       14.14,
+       28.19
+      ],
+      "y_m": [
+       -5.61,
+       5.49
+      ],
+      "length_ft": 46.1,
+      "breadth_ft": 36.4,
+      "floor_z_ft_at_centre_line": 30.15,
+      "floor_z_m": 9.19,
+      "partition_ids": [
+       "O-4"
+      ]
+     }
+    },
+    {
+     "id": "hold-2",
+     "what": "hold 2, B to C, motor cars on the orlop",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       92.9,
+       143.6
+      ],
+      "y_ft": [
+       -28.9,
+       28.8
+      ],
+      "x_m": [
+       28.32,
+       43.77
+      ],
+      "y_m": [
+       -8.81,
+       8.78
+      ],
+      "length_ft": 50.7,
+      "breadth_ft": 57.7,
+      "floor_z_ft_at_centre_line": 27.82,
+      "floor_z_m": 8.48,
+      "partition_ids": [
+       "O-12"
+      ]
+     }
+    },
+    {
+     "id": "hold-3",
+     "what": "C to D: baggage, mail and specie on the orlop, cargo or reserve coal below",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       143.8,
+       194.4
+      ],
+      "y_ft": [
+       -37.9,
+       38.0
+      ],
+      "x_m": [
+       43.83,
+       59.25
+      ],
+      "y_m": [
+       -11.55,
+       11.58
+      ],
+      "length_ft": 50.6,
+      "breadth_ft": 75.9,
+      "floor_z_ft_at_centre_line": 25.75,
+      "floor_z_m": 7.85,
+      "partition_ids": [
+       "O-18"
+      ]
+     }
+    },
+    {
+     "id": "specie",
+     "what": "specie room",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       144.0,
+       152.5
+      ],
+      "y_ft": [
+       0.3,
+       9.8
+      ],
+      "x_m": [
+       43.89,
+       46.48
+      ],
+      "y_m": [
+       0.09,
+       2.99
+      ],
+      "length_ft": 8.5,
+      "breadth_ft": 9.5,
+      "floor_z_ft_at_centre_line": 26.55,
+      "floor_z_m": 8.09,
+      "partition_ids": [
+       "O-19"
+      ]
+     }
+    },
+    {
+     "id": "hold-4",
+     "what": "M to N on the orlop: refrigerated cargo and stores",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       639.0,
+       694.7
+      ],
+      "y_ft": [
+       15.4,
+       41.6
+      ],
+      "x_m": [
+       194.77,
+       211.74
+      ],
+      "y_m": [
+       4.69,
+       12.68
+      ],
+      "length_ft": 55.7,
+      "breadth_ft": 26.2,
+      "floor_z_ft_at_centre_line": 22.61,
+      "floor_z_m": 6.89,
+      "partition_ids": [
+       "O-149"
+      ]
+     }
+    },
+    {
+     "id": "hold-5",
+     "what": "N to O on the orlop, insulated spaces",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       705.6,
+       758.1
+      ],
+      "y_ft": [
+       -35.4,
+       35.4
+      ],
+      "x_m": [
+       215.07,
+       231.07
+      ],
+      "y_m": [
+       -10.79,
+       10.79
+      ],
+      "length_ft": 52.5,
+      "breadth_ft": 70.8,
+      "floor_z_ft_at_centre_line": 23.59,
+      "floor_z_m": 7.19,
+      "partition_ids": [
+       "O-171",
+       "O-172"
+      ]
+     }
+    },
+    {
+     "id": "hold-6",
+     "what": "O to P",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       758.9,
+       811.7
+      ],
+      "y_ft": [
+       -24.1,
+       24.8
+      ],
+      "x_m": [
+       231.31,
+       247.41
+      ],
+      "y_m": [
+       -7.35,
+       7.56
+      ],
+      "length_ft": 52.8,
+      "breadth_ft": 48.9,
+      "floor_z_ft_at_centre_line": 24.57,
+      "floor_z_m": 7.49,
+      "partition_ids": [
+       "O-183"
+      ]
+     }
+    },
+    {
+     "id": "first-class-baggage",
+     "what": "first class baggage, G deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "G",
+      "x_ft": [
+       144.2,
+       170.0
+      ],
+      "y_ft": [
+       -36.2,
+       0.1
+      ],
+      "x_m": [
+       43.95,
+       51.82
+      ],
+      "y_m": [
+       -11.03,
+       0.03
+      ],
+      "length_ft": 25.8,
+      "breadth_ft": 36.3,
+      "floor_z_ft_at_centre_line": 34.2,
+      "floor_z_m": 10.43,
+      "partition_ids": [
+       "G-24"
+      ]
+     }
+    },
+    {
+     "id": "ceiling",
+     "what": "wood ceiling on the hold floor and cargo battens on the frames",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "hold photograph or specification"
+    },
+    {
+     "id": "fresh-water",
+     "what": "fresh water tanks beside the firemen tunnel at bulkhead C",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       143.8,
+       150.0
+      ],
+      "y_ft": [
+       -30.4,
+       31.1
+      ],
+      "x_m": [
+       43.83,
+       45.72
+      ],
+      "y_m": [
+       -9.27,
+       9.48
+      ],
+      "length_ft": 6.2,
+      "breadth_ft": 61.5,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6,
+      "partition_ids": [
+       "T-17",
+       "T-18",
+       "T-21",
+       "T-22"
+      ]
+     }
+    },
+    {
+     "id": "chain-locker",
+     "what": "chain locker abaft the fore peak bulkhead line, orlop to F deck",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       33.9,
+       46.0
+      ],
+      "y_ft": [
+       -8.4,
+       7.9
+      ],
+      "x_m": [
+       10.33,
+       14.02
+      ],
+      "y_m": [
+       -2.56,
+       2.41
+      ],
+      "length_ft": 12.1,
+      "breadth_ft": 16.3,
+      "floor_z_ft_at_centre_line": 31.73,
+      "floor_z_m": 9.67,
+      "partition_ids": [
+       "O-3"
+      ]
+     }
+    },
+    {
+     "id": "wreck",
+     "what": "the orlop holds have been entered; cargo could not be made out under silt",
+     "conf": "C",
+     "src": [
+      "WPW"
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "orlop",
+   "title": "Orlop deck in general",
+   "items": [
+    {
+     "id": "extent",
+     "what": "orlop forward of boiler room 6 and aft of the turbine room, plus flats in the engine rooms; the lower orlop only in the fore peak and hold 1",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  }
+ ],
+ "sources": {
+  "BOT": "British Wreck Commissioner report 1912, description of the ship (Titanic), refs/exterior/text/accomo.txt and refs/below/inquiry/",
+  "GA": "The Shipbuilder June 1911, Plates III to V, one general arrangement for both ships, read through refs/below/plans/PLAN-<deck>.png. X error 0.8 ft on T, O, G, F, E and 1.5 ft above, Y 0.5 ft",
+  "INF": "Inference by the below worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic, refs/below/shipbuilder/",
+  "WPW": "Wikipedia, Wreck of the Titanic, read 2026-12-30, refs/below/web/wreck.txt (secondary, cites Ballard, Lynch and others)"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "image": "../photos/poop-deck-from-boat-deck.jpg",
+ "view": "PLAN-poop",
+ "model": "homography",
+ "extent": [
+  772,
+  -44,
+  882,
+  44
+ ],
+ "note": "Poop deck plane, looking aft, so starboard is on the left. Queenstown, 11 April 1912, Cork Examiner. Weak aft of x 800, where nothing pins it.",
+ "points": [
+  {
+   "name": "starboard crane drum, outer side at deck",
+   "px": [
+    350,
+    520
+   ],
+   "ship": [
+    787.3,
+    30.7
+   ]
+  },
+  {
+   "name": "starboard crane drum, inner side at deck",
+   "px": [
+    597,
+    521
+   ],
+   "ship": [
+    787.3,
+    18.3
+   ]
+  },
+  {
+   "name": "port crane drum, inner side at deck",
+   "px": [
+    1308,
+    497
+   ],
+   "ship": [
+    788,
+    -18.2
+   ]
+  },
+  {
+   "name": "port crane drum, outer side at deck",
+   "px": [
+    1536,
+    500
+   ],
+   "ship": [
+    788,
+    -30.6
+   ]
+  },
+  {
+   "name": "poop front, starboard corner",
+   "px": [
+    62,
+    596
+   ],
+   "ship": [
+    775,
+    41.4
+   ]
+  },
+  {
+   "name": "poop front at starboard ladder",
+   "px": [
+    512,
+    576
+   ],
+   "ship": [
+    775.4,
+    22.6
+   ]
+  },
+  {
+   "name": "starboard crane drum, front at deck",
+   "px": [
+    470,
+    556
+   ],
+   "ship": [
+    781.1,
+    24.5
+   ],
+   "check": true
+  },
+  {
+   "name": "port crane drum, front at deck",
+   "px": [
+    1420,
+    522
+   ],
+   "ship": [
+    781.8,
+    -24.4
+   ],
+   "check": true
+  }
+ ]
+}

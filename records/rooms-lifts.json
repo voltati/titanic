@@ -1,0 +1,184 @@
+{
+ "room": "lifts",
+ "title": "First class lifts",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "items": [
+  {
+   "id": "shafts",
+   "what": "three lift shafts side by side, just forward of the stair, doors facing forward",
+   "conf": "B",
+   "src": [
+    "GA",
+    "SB"
+   ],
+   "box": {
+    "deck": "A",
+    "x_ft": [
+     300.9,
+     308.5
+    ],
+    "y_ft": [
+     -9.9,
+     9.8
+    ],
+    "x_m": [
+     91.71,
+     94.03
+    ],
+    "y_m": [
+     -3.02,
+     2.99
+    ],
+    "length_ft": 7.6,
+    "breadth_ft": 19.7,
+    "floor_z_ft_at_centre_line": 83.94,
+    "floor_z_m": 25.58
+   }
+  },
+  {
+   "id": "by-deck",
+   "what": "shaft front and back in X by deck: B 301.2 to 308.4, C 300.3 to 307.6, D 299.8 to 307.5, E 300.6 to 308.3",
+   "conf": "B",
+   "src": [
+    "GA"
+   ]
+  },
+  {
+   "id": "each",
+   "what": "each shaft about 7 ft wide athwart and 7 ft fore and aft, outside",
+   "conf": "B",
+   "src": [
+    "GA"
+   ]
+  },
+  {
+   "id": "travel",
+   "what": "cars run from E deck to A deck and not to the boat deck",
+   "conf": "A",
+   "src": [
+    "BI"
+   ]
+  },
+  {
+   "id": "gates",
+   "what": "decorated entrances in the style of the hall, as in Fig 74",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "gates-Titanic",
+   "what": "the lift grille pattern on Titanic differed from Olympic",
+   "conf": "C",
+   "src": [
+    "CAM"
+   ]
+  },
+  {
+   "id": "grille-pattern",
+   "what": "exact Titanic grille pattern",
+   "conf": "D",
+   "src": [
+    "CAM"
+   ],
+   "settle": "Stills from the 2001 dive at D deck"
+  }
+ ],
+ "lighting": [],
+ "furniture": [],
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-263.jpg",
+   "ship": "Olympic"
+  }
+ ],
+ "titanic_differences": [
+  "Different grilles, by wreck evidence."
+ ],
+ "gaps": [
+  "Car interior size."
+ ],
+ "sources": {
+  "BI": "British Wreck Commissioner report, 1912, description of the ship (refs/exterior/text/accomo.txt) and evidence (refs/below/inquiry/BritishInquiry.txt)",
+  "CAM": "Accounts of the 2001 and 2005 Cameron dives, read at second hand",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)"
+ },
+ "stack": {
+  "what": "A lift shaft is vertical, so one outline has to serve every deck. The plates differ by up to 1.4 ft, which is drawing and measuring error. All values are feet from the stem",
+  "plan_shaft_x_ft": {
+   "A": [
+    300.9,
+    308.5
+   ],
+   "B": [
+    301.2,
+    308.4
+   ],
+   "C": [
+    300.3,
+    307.6
+   ],
+   "D": [
+    299.8,
+    307.5
+   ],
+   "E": [
+    300.6,
+    308.3
+   ]
+  },
+  "plan_shaft_centre_ft": {
+   "A": 304.7,
+   "B": 304.8,
+   "C": 303.95,
+   "D": 303.65,
+   "E": 304.45
+  },
+  "mean_centre_ft": 304.31,
+  "model_shaft_x_ft": [
+   301.0,
+   307.9
+  ],
+  "model_centre_ft": 304.45,
+  "model_shaft_y_ft": [
+   -9.85,
+   9.85
+  ],
+  "plan_stair_opening_x_ft": {
+   "A": [
+    308.6,
+    325.1
+   ],
+   "B": [
+    309.1,
+    324.4
+   ],
+   "C": [
+    308.2,
+    325.2
+   ],
+   "D": [
+    307.4,
+    323.9
+   ],
+   "E": [
+    300.6,
+    323.8
+   ]
+  },
+  "model_well_cut_x_ft": {
+   "A, B, C": [
+    308.9,
+    322.6
+   ],
+   "D": [
+    308.9,
+    324.0
+   ]
+  },
+  "edges": "The plan box runs to the end of the drawn steps and rails. The well cut is the hole in the floor and is shorter, because the lowest steps stand on the floor. The tread outline and the guard are the meshes of the stair zones. On D deck the lowest step ends at X 327.3 by the Rau photograph",
+  "conf": "B for the plan boxes, D for the single model outline"
+ }
+}

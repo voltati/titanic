@@ -1,0 +1,768 @@
+{
+ "area": "bulkheads",
+ "title": "Watertight subdivision and double bottom",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "axes": "X ft aft of stem, Y ft to starboard, Z ft above base line; see BRIEF.md",
+ "conf_key": "A Titanic evidence, B Olympic or shared plans, C secondary, D inferred",
+ "spaces": [
+  {
+   "id": "bulkheads",
+   "title": "Fifteen transverse watertight bulkheads",
+   "items": [
+    {
+     "id": "bulkhead-A",
+     "what": "frame 133F, watertight to C deck; steps forward to about X 33 above the orlop",
+     "conf": "B",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 46.5,
+      "x_m": 14.17
+     },
+     "lower_doors": {
+      "floor": 0
+     },
+     "upper_doors": {
+      "F_to_E": 0,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-B",
+     "what": "frame 113F, watertight to D deck; steps aft to about X 100 on G, F and E",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 93,
+      "x_m": 28.35
+     },
+     "lower_doors": {
+      "floor": 0
+     },
+     "upper_doors": {
+      "F_to_E": 0,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-C",
+     "what": "frame 94F, watertight to E deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 144,
+      "x_m": 43.89
+     },
+     "lower_doors": {
+      "floor": 0
+     },
+     "upper_doors": {
+      "F_to_E": 1,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-D",
+     "what": "frame 77F, watertight to E deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 195,
+      "x_m": 59.44
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 1,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-E",
+     "what": "frame 59F, watertight to E deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 249,
+      "x_m": 75.9
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 1,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-F",
+     "what": "frame 40F, watertight to E deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 306,
+      "x_m": 93.27
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 2,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-G",
+     "what": "frame 21F, watertight to E deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 363,
+      "x_m": 110.64
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 1,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-H",
+     "what": "frame 2F, watertight to E deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 420,
+      "x_m": 128.02
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 2,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-J",
+     "what": "frame 18A, watertight to E deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 480,
+      "x_m": 146.3
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 2,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "bulkhead-K",
+     "what": "frame 30A, watertight to D deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT",
+      "P8"
+     ],
+     "box": {
+      "x_ft": 516,
+      "x_m": 157.28
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 0,
+      "E_to_D": 2
+     }
+    },
+    {
+     "id": "bulkhead-L",
+     "what": "frame 53A, watertight to D deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT",
+      "P8"
+     ],
+     "box": {
+      "x_ft": 585,
+      "x_m": 178.31
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 0,
+      "E_to_D": 2
+     }
+    },
+    {
+     "id": "bulkhead-M",
+     "what": "frame 71A, watertight to D deck; recessed aft to frame 72A, X 642, between about Y -10 and +10 at the tank top (Plates V and VIII)",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT",
+      "P8"
+     ],
+     "box": {
+      "x_ft": 639,
+      "x_m": 194.77
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 1,
+      "E_to_D": 2
+     }
+    },
+    {
+     "id": "bulkhead-N",
+     "what": "frame 93A, watertight to D deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 705,
+      "x_m": 214.88
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 1,
+      "E_to_D": 2
+     }
+    },
+    {
+     "id": "bulkhead-O",
+     "what": "frame 111A, watertight to D deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 759,
+      "x_m": 231.34
+     },
+     "lower_doors": {
+      "floor": 1
+     },
+     "upper_doors": {
+      "F_to_E": 0,
+      "E_to_D": 1
+     }
+    },
+    {
+     "id": "bulkhead-P",
+     "what": "frame 133A, watertight to D deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA",
+      "DT"
+     ],
+     "box": {
+      "x_ft": 816.5,
+      "x_m": 248.87
+     },
+     "lower_doors": {
+      "floor": 0
+     },
+     "upper_doors": {
+      "F_to_E": 0,
+      "E_to_D": 0
+     }
+    },
+    {
+     "id": "lengths",
+     "what": "compartment lengths 46, 45, 51, 51, 54, 57, 57, 57, 60, 36, 69, 57, 63, 54, 57, 36 ft, sum 850",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "frame-A",
+     "what": "A stands at 132F, 133F or 134F; all fit the lengths within 2.5 ft",
+     "conf": "D",
+     "src": [
+      "GA",
+      "BOT"
+     ],
+     "settle": "shell plan with the bulkhead frame printed"
+    },
+    {
+     "id": "plating",
+     "what": "plating thickness and stiffeners, not extracted here",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "BoT report annex and SB structure pages, see Fig 14"
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "lower-doors",
+   "title": "Vertical doors at the inner bottom, 12 in all",
+   "items": [
+    {
+     "id": "type",
+     "what": "drop doors, gravity with cataract cylinder, 25 to 30 s; released from the bridge by electric magnets, by hand or by float",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "second-d",
+     "what": "bulkhead D has a second door at the after end of the watertight passage through the bunker",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "bunker",
+     "what": "doors E to J stand at the end of a passage about 9 ft long through the bunker",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        240.5,
+        248.2
+       ],
+       "y_ft": [
+        1.2,
+        6.4
+       ],
+       "x_m": [
+        73.3,
+        75.65
+       ],
+       "y_m": [
+        0.37,
+        1.95
+       ],
+       "length_ft": 7.7,
+       "breadth_ft": 5.2,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-46"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        248.9,
+        256.9
+       ],
+       "y_ft": [
+        0.2,
+        5.9
+       ],
+       "x_m": [
+        75.86,
+        78.3
+       ],
+       "y_m": [
+        0.06,
+        1.8
+       ],
+       "length_ft": 8.0,
+       "breadth_ft": 5.7,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-52"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        294.8,
+        305.6
+       ],
+       "y_ft": [
+        -0.1,
+        6.4
+       ],
+       "x_m": [
+        89.86,
+        93.15
+       ],
+       "y_m": [
+        -0.03,
+        1.95
+       ],
+       "length_ft": 10.8,
+       "breadth_ft": 6.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-67"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        306.5,
+        316.0
+       ],
+       "y_ft": [
+        -0.1,
+        5.6
+       ],
+       "x_m": [
+        93.42,
+        96.32
+       ],
+       "y_m": [
+        -0.03,
+        1.71
+       ],
+       "length_ft": 9.5,
+       "breadth_ft": 5.7,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-74"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        353.9,
+        362.4
+       ],
+       "y_ft": [
+        0.0,
+        6.3
+       ],
+       "x_m": [
+        107.87,
+        110.46
+       ],
+       "y_m": [
+        0.0,
+        1.92
+       ],
+       "length_ft": 8.5,
+       "breadth_ft": 6.3,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-93"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        411.0,
+        419.7
+       ],
+       "y_ft": [
+        0.0,
+        6.4
+       ],
+       "x_m": [
+        125.27,
+        127.92
+       ],
+       "y_m": [
+        0.0,
+        1.95
+       ],
+       "length_ft": 8.7,
+       "breadth_ft": 6.4,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-108"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        471.5,
+        479.7
+       ],
+       "y_ft": [
+        0.1,
+        6.6
+       ],
+       "x_m": [
+        143.71,
+        146.21
+       ],
+       "y_m": [
+        0.03,
+        2.01
+       ],
+       "length_ft": 8.2,
+       "breadth_ft": 6.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-126"
+      }
+     ]
+    },
+    {
+     "id": "orlop",
+     "what": "extra door on the orlop at N",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "size",
+     "what": "door opening size",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "Harland and Wolff door drawing or a scaled Fig photo"
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "upper-doors",
+   "title": "Horizontal sliding doors on F and E deck",
+   "items": [
+    {
+     "id": "count",
+     "what": "see upper_doors on each bulkhead; moved by hand from the deck and from the deck above",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "sluices",
+     "what": "no sluice valves in the bulkheads",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "places",
+     "what": "athwart place of each door",
+     "conf": "D",
+     "src": [
+      "GA"
+     ],
+     "settle": "bulkhead plan annexed to the British report; the 1911 plan shows gaps but does not letter them all"
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "inner-bottom",
+   "title": "Double bottom",
+   "items": [
+    {
+     "id": "depth",
+     "what": "63 in deep, 78 in under the reciprocating engines",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "extent",
+     "what": "from bulkhead A to 20 ft before P, carried up the sides 7 ft above the keel",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ],
+     "box": {
+      "x_ft": [
+       46.5,
+       796.5
+      ],
+      "x_m": [
+       14.17,
+       242.77
+      ]
+     }
+    },
+    {
+     "id": "division",
+     "what": "watertight centre division for 670 ft, longitudinals 30 ft from it for 447 ft, 17 transverse divisions, 46 compartments",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "peaks",
+     "what": "fore peak ahead of A; after peak aft of P",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        2,
+        46.5
+       ],
+       "y_ft": [
+        -7,
+        7
+       ],
+       "x_m": [
+        0.61,
+        14.17
+       ],
+       "y_m": [
+        -2.13,
+        2.13
+       ],
+       "length_ft": 44.5,
+       "breadth_ft": 14,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        816.8,
+        839.2
+       ],
+       "y_ft": [
+        -3.1,
+        4.4
+       ],
+       "x_m": [
+        248.96,
+        255.79
+       ],
+       "y_m": [
+        -0.94,
+        1.34
+       ],
+       "length_ft": 22.4,
+       "breadth_ft": 7.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_ids": [
+        "T-230"
+       ]
+      }
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "structure",
+   "title": "Frames and pillars for the inner spaces",
+   "items": [
+    {
+     "id": "frames",
+     "what": "10 in channels 3 ft apart amidships, 24 in forward, 27 in aft; web frames 30 in deep",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "pillars",
+     "what": "solid round pillars 9 ft apart in the accommodation and in the boiler rooms; wide spaced built pillars of circular section below F deck in the engine rooms and holds",
+     "conf": "B",
+     "src": [
+      "SB",
+      "F44"
+     ]
+    },
+    {
+     "id": "deck-covering",
+     "what": "Litosilo on the inside decks",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-212.jpg",
+     "ship": "both ships"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  }
+ ],
+ "sources": {
+  "BOT": "British Wreck Commissioner report 1912, description of the ship (Titanic), refs/exterior/text/accomo.txt and refs/below/inquiry/",
+  "DT": "records/datum.json",
+  "F44": "The Shipbuilder June 1911, Fig 44, section through boiler rooms 1 and 2, refs/below/sections/fig44-boiler-rooms-1-2.json, fit 0.5 ft",
+  "GA": "The Shipbuilder June 1911, Plates III to V, one general arrangement for both ships, read through refs/below/plans/PLAN-<deck>.png. X error 0.8 ft on T, O, G, F, E and 1.5 ft above, Y 0.5 ft",
+  "INF": "Inference by the below worker",
+  "P8": "The Shipbuilder June 1911, Plate VIII, plan of engine rooms, refs/below/sections/plate8-engine-plan.json, fit 0.4 ft",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic, refs/below/shipbuilder/"
+ }
+}

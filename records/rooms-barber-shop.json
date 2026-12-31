@@ -1,0 +1,118 @@
+{
+ "room": "barber-shop",
+ "title": "First class barber shop and maids' and valets' saloon",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "C",
+  "x_ft": [
+   534.3,
+   549.1
+  ],
+  "y_ft": [
+   -23.5,
+   -10.1
+  ],
+  "x_m": [
+   162.85,
+   167.37
+  ],
+  "y_m": [
+   -7.16,
+   -3.08
+  ],
+  "length_ft": 14.8,
+  "breadth_ft": 13.4,
+  "floor_z_ft_at_centre_line": 65.3,
+  "floor_z_m": 19.9
+ },
+ "geometry": [
+  {
+   "id": "barber",
+   "what": "barber shop on the port side by the aft stair",
+   "conf": "B",
+   "src": [
+    "GA"
+   ]
+  },
+  {
+   "id": "maids",
+   "what": "maids' and valets' saloon, starboard",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "C",
+    "x_ft": [
+     499.1,
+     549.1
+    ],
+    "y_ft": [
+     10.7,
+     24.0
+    ],
+    "x_m": [
+     152.13,
+     167.37
+    ],
+    "y_m": [
+     3.26,
+     7.32
+    ],
+    "length_ft": 50.0,
+    "breadth_ft": 13.3,
+    "floor_z_ft_at_centre_line": 65.21,
+    "floor_z_m": 19.88
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "chairs",
+   "what": "two swivel chairs, marble counter with two basins, padded bench",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "shop",
+   "what": "postcards, trinkets, tobacco, dolls, penknives and hats on sale",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "chair-places",
+   "what": "positions of the fittings",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "C deck plan in detail or a photograph"
+  },
+  {
+   "id": "maids-tables",
+   "what": "long tables for about 56",
+   "conf": "D",
+   "src": [
+    "TRMA"
+   ],
+   "settle": "Titanic C deck plan in detail"
+  }
+ ],
+ "lighting": [],
+ "furniture": [],
+ "photos": [],
+ "titanic_differences": [],
+ "gaps": [
+  "No photograph found."
+ ],
+ "sources": {
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "TRMA": "Titanic general arrangement by B. Beveridge, preview at trmaarchive.com. Viewed only, copyright, not copied",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

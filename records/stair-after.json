@@ -1,0 +1,172 @@
+{
+  "axes": "X aft from stem, Y starboard, feet and metres. Boxes are xmin,xmax,ymin,ymax. Z follows DAT at each point.",
+  "sources": {
+    "BOT": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php",
+    "NOAA": "https://sanctuaries.noaa.gov/maritime/titanic/expedition_results.html",
+    "SB": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909",
+    "RMG": "https://www.rmg.co.uk/collections/objects/rmgc-object-20395",
+    "H1576": "refs/rooms/commons/1st_Class_Aft_Grand_Staircase.jpg",
+    "H1579": "refs/rooms/commons/Olympic_1st_Class_Aft_Staircase_ADeck_Level.jpg",
+    "GA": "refs/below/plans/PLAN-{deck}.png, plates III to V",
+    "BEV": "records/rooms-grand-staircase-aft.json sources.BEV",
+    "DAT": "records/datum.json",
+    "IF": "records/openings.json"
+  },
+  "evidence": [
+    {
+      "what": "First class A through B to C immediately ahead of smoke room",
+      "conf": "A",
+      "src": "BOT A, B and SB p69"
+    },
+    {
+      "what": "Aft domed skylight, circular centre with fret and radial bars",
+      "conf": "A",
+      "src": "NOAA expedition results, 2004 image"
+    },
+    {
+      "what": "Oak, bronze ornament and wrought iron in shared style",
+      "conf": "B",
+      "src": "SB p69, H1576 and H1579"
+    },
+    {
+      "what": "Central rail, swept foot, three ovals and paired scrolls on first upper straight panel",
+      "conf": "B",
+      "src": "H1576 and H1579"
+    },
+    {
+      "what": "Round dial in square projecting frame, swags, arch, central key and carved spandrels",
+      "conf": "B",
+      "src": "H1576 and H1579, A/B half landing only"
+    },
+    {
+      "what": "Cherub on B centre pedestal in restaurant reception design",
+      "conf": "A",
+      "src": "RMG G10671 March 1912, design only"
+    },
+    {
+      "what": "Flame shade, branch pose, side chimney lamp, urns and ceiling bowls",
+      "conf": "B",
+      "src": "H1576, H1579"
+    },
+    {
+      "what": "A36 and A37 change the A lobby",
+      "conf": "C",
+      "src": "records/exterior-spec.md MEN, rooms-entrances.json"
+    },
+    {
+      "what": "A and B aperture sizes in private test, 11 plus 7 risers per level, lamp dimensions, pane count, pitch, hidden side symmetry, finishes and C rail pattern",
+      "conf": "D",
+      "src": "IF, GA, BEV, H1576 and H1579. See records/stair-after.md"
+    }
+  ],
+  "boxes": [
+    {
+      "id": "A-plan",
+      "xy_ft": [
+        540.5,
+        563.8,
+        -9.9,
+        10.2
+      ],
+      "xy_m": [
+        164.7444,
+        171.8462,
+        -3.0175,
+        3.109
+      ],
+      "conf": "B",
+      "src": "GA p317 per rooms record",
+      "error_ft": 1
+    },
+    {
+      "id": "B-1912",
+      "xy_ft": [
+        543,
+        558.7,
+        -9.4,
+        9.5
+      ],
+      "xy_m": [
+        165.5064,
+        170.2918,
+        -2.8651,
+        2.8956
+      ],
+      "conf": "C",
+      "src": "BEV p3",
+      "error_ft": 1.5
+    },
+    {
+      "id": "C-plan",
+      "xy_ft": [
+        544.5,
+        560.6,
+        -10.2,
+        10.4
+      ],
+      "xy_m": [
+        165.9636,
+        170.8709,
+        -3.109,
+        3.1699
+      ],
+      "conf": "B",
+      "src": "GA p319",
+      "error_ft": 1
+    },
+    {
+      "id": "A-test",
+      "xy_ft": [
+        543,
+        563,
+        -9.55,
+        9.55
+      ],
+      "xy_m": [
+        165.5064,
+        171.6024,
+        -2.9108,
+        2.9108
+      ],
+      "conf": "D",
+      "src": "Private 07:00 stair-aft-1st-A, elliptical end beyond X560",
+      "error_ft": 1
+    },
+    {
+      "id": "B-test",
+      "xy_ft": [
+        543,
+        559,
+        -9.6,
+        9.7
+      ],
+      "xy_m": [
+        165.5064,
+        170.3832,
+        -2.9261,
+        2.9566
+      ],
+      "conf": "D",
+      "src": "Private 07:00 stair-aft-1st-B, threshold begins at X557",
+      "error_ft": 1
+    },
+    {
+      "id": "housing",
+      "xy_ft": [
+        541.8,
+        563,
+        -10,
+        10.4
+      ],
+      "xy_m": [
+        165.1406,
+        171.6024,
+        -3.048,
+        3.1699
+      ],
+      "conf": "D",
+      "src": "src/hull/super.mjs DOME2",
+      "error_ft": 1
+    }
+  ]
+}

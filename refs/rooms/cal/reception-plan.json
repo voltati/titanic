@@ -1,0 +1,138 @@
+{
+ "image": "../work/reception-plan-src.png",
+ "view": "ROOM-reception/PLAN",
+ "model": "affine",
+ "origin": [
+  313,
+  -47.5
+ ],
+ "extent": [
+  313,
+  -47.5,
+  369,
+  47.5
+ ],
+ "points": [
+  {
+   "name": "casing 2 fwd port corner",
+   "px": [
+    634.4,
+    488.1
+   ],
+   "ship": [
+    340.92,
+    -10.58
+   ],
+   "check": false
+  },
+  {
+   "name": "casing 2 fwd stbd corner",
+   "px": [
+    963.4,
+    484.8
+   ],
+   "ship": [
+    340.92,
+    10.42
+   ],
+   "check": false
+  },
+  {
+   "name": "casing 2 aft port corner",
+   "px": [
+    630.4,
+    1314.1
+   ],
+   "ship": [
+    390.5,
+    -10.39
+   ],
+   "check": false
+  },
+  {
+   "name": "casing 2 aft stbd corner",
+   "px": [
+    959.1,
+    1315.1
+   ],
+   "ship": [
+    390.5,
+    10.26
+   ],
+   "check": false
+  },
+  {
+   "name": "fan casing 3 fwd port corner",
+   "px": [
+    625.1,
+    2341.9
+   ],
+   "ship": [
+    453.9,
+    -10.36
+   ],
+   "check": false
+  },
+  {
+   "name": "fan casing 3 fwd stbd corner",
+   "px": [
+    951.8,
+    2347.2
+   ],
+   "ship": [
+    453.9,
+    10.55
+   ],
+   "check": false
+  },
+  {
+   "name": "reception fwd wall at port shell",
+   "px": [
+    47.4,
+    36.9
+   ],
+   "ship": [
+    314.05,
+    -46.0
+   ],
+   "check": true
+  },
+  {
+   "name": "reception fwd wall at stbd shell",
+   "px": [
+    1563.1,
+    38.9
+   ],
+   "ship": [
+    314.05,
+    46.0
+   ],
+   "check": true
+  },
+  {
+   "name": "saloon aft wall at port shell",
+   "px": [
+    34.9,
+    2819.4
+   ],
+   "ship": [
+    482.69,
+    -46.25
+   ],
+   "check": false
+  },
+  {
+   "name": "saloon aft wall at stbd shell",
+   "px": [
+    1547.3,
+    2835.3
+   ],
+   "ship": [
+    482.69,
+    46.25
+   ],
+   "check": false
+  }
+ ],
+ "note": "Olympic class plan, The Shipbuilder special number 1911. Ship coordinates come from the 1911 general arrangement plate (see records/rooms-spec.md, calibration). Image is sb-265.jpg cropped to [230, 170, 1170, 740] and enlarged 1.7x."
+}

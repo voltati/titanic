@@ -1,0 +1,123 @@
+{
+ "image": "fig53-reciprocating-engine-room.png",
+ "view": "SECTION-recip",
+ "model": "affine",
+ "extent": [
+  -50,
+  -2,
+  50,
+  72
+ ],
+ "points": [
+  {
+   "name": "C stbd side",
+   "px": [
+    260,
+    180
+   ],
+   "ship": [
+    45.8,
+    65.15
+   ],
+   "check": false
+  },
+  {
+   "name": "C port side",
+   "px": [
+    2534,
+    180
+   ],
+   "ship": [
+    -45.8,
+    65.15
+   ],
+   "check": false
+  },
+  {
+   "name": "D stbd",
+   "px": [
+    250,
+    442
+   ],
+   "ship": [
+    46,
+    54.75
+   ],
+   "check": true
+  },
+  {
+   "name": "E port",
+   "px": [
+    2542,
+    668
+   ],
+   "ship": [
+    -46,
+    45.75
+   ],
+   "check": true
+  },
+  {
+   "name": "F stbd",
+   "px": [
+    246,
+    882
+   ],
+   "ship": [
+    46,
+    37.25
+   ],
+   "check": false
+  },
+  {
+   "name": "F port",
+   "px": [
+    2546,
+    882
+   ],
+   "ship": [
+    -46,
+    37.25
+   ],
+   "check": false
+  },
+  {
+   "name": "G centre",
+   "px": [
+    1396,
+    1064
+   ],
+   "ship": [
+    0,
+    29.5
+   ],
+   "check": true
+  },
+  {
+   "name": "tank top",
+   "px": [
+    1396,
+    1612
+   ],
+   "ship": [
+    0,
+    6.5
+   ],
+   "check": true
+  },
+  {
+   "name": "keel",
+   "px": [
+    1396,
+    1772
+   ],
+   "ship": [
+    0,
+    0
+   ],
+   "check": false
+  }
+ ],
+ "note": "Shipbuilder June 1911 Fig 53, looking aft: starboard on the left. Station taken as X 560, not printed.",
+ "x": 560
+}

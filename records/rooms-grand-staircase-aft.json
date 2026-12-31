@@ -1,0 +1,269 @@
+{
+ "room": "grand-staircase-aft",
+ "title": "Aft Grand Staircase, A to C deck",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "levels": [
+  {
+   "id": "aft-A",
+   "what": "stair opening at A deck",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "A",
+    "x_ft": [
+     540.5,
+     563.8
+    ],
+    "y_ft": [
+     -9.9,
+     10.2
+    ],
+    "x_m": [
+     164.74,
+     171.85
+    ],
+    "y_m": [
+     -3.02,
+     3.11
+    ],
+    "length_ft": 23.3,
+    "breadth_ft": 20.1,
+    "floor_z_ft_at_centre_line": 83.35,
+    "floor_z_m": 25.41
+   }
+  },
+  {
+   "id": "aft-B",
+   "what": "stair opening at B deck, on the Olympic plan",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     549.0,
+     560.0
+    ],
+    "y_ft": [
+     -10.1,
+     10.1
+    ],
+    "x_m": [
+     167.34,
+     170.69
+    ],
+    "y_m": [
+     -3.08,
+     3.08
+    ],
+    "length_ft": 11.0,
+    "breadth_ft": 20.2,
+    "floor_z_ft_at_centre_line": 74.37,
+    "floor_z_m": 22.67
+   }
+  },
+  {
+   "id": "aft-C",
+   "what": "stair opening at C deck",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "C",
+    "x_ft": [
+     544.5,
+     560.6
+    ],
+    "y_ft": [
+     -10.2,
+     10.4
+    ],
+    "x_m": [
+     165.96,
+     170.87
+    ],
+    "y_m": [
+     -3.11,
+     3.17
+    ],
+    "length_ft": 16.1,
+    "breadth_ft": 20.6,
+    "floor_z_ft_at_centre_line": 65.35,
+    "floor_z_m": 19.92
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "newel-alnwick",
+   "what": "light oak newel with carved fruit panels on bowed faces and a leaf urn finial, dark metal scroll panels in the balustrade",
+   "conf": "C",
+   "src": [
+    "WSH"
+   ],
+   "note": "From Olympic by the hotel account. I found no source for its place on the ship."
+  },
+  {
+   "id": "middle-balustrade",
+   "what": "two half flights with a balustrade up the middle, as in the forward stair",
+   "conf": "B",
+   "src": [
+    "H1576",
+    "BEV"
+   ]
+  },
+  {
+   "id": "B-titanic",
+   "what": "stair opening on Titanic B deck",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     543.0,
+     558.7
+    ],
+    "y_ft": [
+     -9.4,
+     9.5
+    ],
+    "x_m": [
+     165.51,
+     170.29
+    ],
+    "y_m": [
+     -2.87,
+     2.9
+    ],
+    "length_ft": 15.7,
+    "breadth_ft": 18.9,
+    "floor_z_ft_at_centre_line": 74.35,
+    "floor_z_m": 22.66,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "style",
+   "what": "same oak, iron and bronze as the forward stair, on a smaller scale",
+   "conf": "B",
+   "src": [
+    "SB",
+    "H1576"
+   ]
+  },
+  {
+   "id": "clock",
+   "what": "plain square clock in a carved oak frame on the landing panel, not Honour and Glory",
+   "conf": "B",
+   "src": [
+    "H1576"
+   ]
+  },
+  {
+   "id": "lamp",
+   "what": "bronze cherub with a flame lamp on the centre newel",
+   "conf": "B",
+   "src": [
+    "H1576"
+   ]
+  },
+  {
+   "id": "lamp-Titanic",
+   "what": "the same cherub stood at the foot of the B deck flight on Titanic",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ],
+   "note": "Drawing, not a photograph"
+  },
+  {
+   "id": "foot",
+   "what": "curved bottom steps, quarter-round stair opening rail with iron panels",
+   "conf": "B",
+   "src": [
+    "H1576"
+   ]
+  },
+  {
+   "id": "dome",
+   "what": "smaller dome over the stair",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "pale tiles with dark star and border patterns",
+   "conf": "B",
+   "src": [
+    "H1576"
+   ]
+  },
+  {
+   "id": "floor-colour",
+   "what": "white or cream with black, as forward",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Titanic wreck fragment or lino maker record"
+  },
+  {
+   "id": "B-floor",
+   "what": "at B deck, pale square tiles with small patterned squares, and a large patterned carpet",
+   "conf": "A",
+   "src": [
+    "RMG"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "bowls",
+   "what": "glass bowl ceiling lights",
+   "conf": "B",
+   "src": [
+    "H1576"
+   ]
+  }
+ ],
+ "furniture": [],
+ "photos": [
+  {
+   "file": "refs/rooms/commons/1st_Class_Aft_Grand_Staircase.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/commons/Olympic_1st_Class_Aft_Staircase_ADeck_Level.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/commons/Titanic's_1st_Class_Restaurant_Reception.jpg",
+   "ship": "Titanic, drawing"
+  }
+ ],
+ "titanic_differences": [
+  "Cabins A 36 and A 37 were added in the A deck entrance on Titanic (C, TRMA). They are not on the 1911 plan.",
+  "On B deck the entrance became the restaurant reception room."
+ ],
+ "gaps": [
+  "A 36 and A 37: exact walls."
+ ],
+ "sources": {
+  "BEV": "Plan \"Titanic's B-deck as she was completed in 1912\", Bruce Beveridge collection, printed in M. Chirnside, Titanic's A-deck promenade enclosure, page 3 (markchirnside.co.uk). Modern reconstruction, copyright. Measured for positions only, not stored",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "H1576": "Harland & Wolff photograph H1576, Olympic, aft staircase (Wikimedia Commons)",
+  "INF": "Inference by the rooms worker",
+  "RMG": "Harland & Wolff drawing, Titanic, restaurant reception room, RMG 20395 (Wikimedia Commons)",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary",
+  "WSH": "Colour photographs of Olympic fittings in the White Swan Hotel, Alnwick, 2012 (Wikimedia Commons, CC BY-SA 4.0)"
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "room": "swimming-bath",
+ "title": "Swimming bath",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "F",
+  "x_ft": [
+   249.1,
+   296.6
+  ],
+  "y_ft": [
+   19.5,
+   46.2
+  ],
+  "x_m": [
+   75.93,
+   90.4
+  ],
+  "y_m": [
+   5.94,
+   14.08
+  ],
+  "length_ft": 47.5,
+  "breadth_ft": 26.7,
+  "floor_z_ft_at_centre_line": 38.69,
+  "floor_z_m": 11.79
+ },
+ "geometry": [
+  {
+   "id": "basin",
+   "what": "basin 30 x 14 ft",
+   "conf": "B",
+   "src": [
+    "SB",
+    "GA"
+   ],
+   "box": {
+    "deck": "F",
+    "x_ft": [
+     254.6,
+     287.2
+    ],
+    "y_ft": [
+     29.4,
+     43.2
+    ],
+    "x_m": [
+     77.6,
+     87.54
+    ],
+    "y_m": [
+     8.96,
+     13.17
+    ],
+    "length_ft": 32.6,
+    "breadth_ft": 13.8,
+    "floor_z_ft_at_centre_line": 38.73,
+    "floor_z_m": 11.81
+   }
+  },
+  {
+   "id": "boxes",
+   "what": "thirteen dressing boxes along the inboard side, two showers at the after end",
+   "conf": "B",
+   "src": [
+    "SB",
+    "GA"
+   ],
+   "conflict": "The plate shows eleven doors and two alcoves, which I read as the showers.",
+   "box": {
+    "deck": "F",
+    "x_ft": [
+     249.1,
+     296.6
+    ],
+    "y_ft": [
+     19.1,
+     24.2
+    ],
+    "x_m": [
+     75.93,
+     90.4
+    ],
+    "y_m": [
+     5.82,
+     7.38
+    ],
+    "length_ft": 47.5,
+    "breadth_ft": 5.1,
+    "floor_z_ft_at_centre_line": 38.69,
+    "floor_z_m": 11.79
+   }
+  },
+  {
+   "id": "steps",
+   "what": "steps at the outboard corners, one at each end",
+   "conf": "B",
+   "src": [
+    "GA"
+   ]
+  },
+  {
+   "id": "door",
+   "what": "door at the after end",
+   "conf": "B",
+   "src": [
+    "GA"
+   ]
+  },
+  {
+   "id": "depth",
+   "what": "basin 7 ft deep. Water 5 ft 4 in at the deep end and 4 ft 6 in at the shallow end",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "deep-end",
+   "what": "which end is deep",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "Section drawing of F and G decks"
+  }
+ ],
+ "items": [
+  {
+   "id": "walls",
+   "what": "white painted plating, plain",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "rail",
+   "what": "rail along the dressing boxes",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "floor-colour",
+   "what": "blue and white lino tiles",
+   "conf": "C",
+   "src": [
+    "WFC",
+    "BRY"
+   ]
+  },
+  {
+   "id": "basin-tiles",
+   "what": "marble steps with teak treads into the basin",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "bulbs",
+   "what": "plain ceiling lights",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A photograph that shows the ceiling"
+  }
+ ],
+ "furniture": [],
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-277.jpg",
+   "ship": "Olympic"
+  }
+ ],
+ "titanic_differences": [],
+ "gaps": [
+  "No Titanic photograph found."
+ ],
+ "sources": {
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

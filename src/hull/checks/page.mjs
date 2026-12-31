@@ -1,0 +1,21 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// tools/bk --run node src/hull/checks/page.mjs   Loads the hull zones in the built viewer page and walks E deck across X 516 and 642.
+import { createServer } from 'node:http'; import { readFileSync, existsSync, statSync, mkdtempSync, rmSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join, extname, normalize } from 'node:path'; import { createRequire } from 'node:module';
+import { S, ROOT } from '../model.mjs'; import { PLATE_DROP } from '../../lib/ship.js';
+const { chromium } = createRequire(ROOT + 'viewer/package.json')('playwright-core'), ty = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.glb': 'model/gltf-binary', '.woff2': 'font/woff2' };
+import { resolve } from 'node:path';
+const args = process.argv.slice(2), dir = resolve(ROOT, args[0] === '--dir' ? args[1] : args[0] || 'export/hull');
+const p = (x, y, d = 'E') => [x * .3048, y * .3048, (S.deckZ(d, x, y) - PLATE_DROP) * .3048], M = JSON.parse(readFileSync(dir + '/hull-manifest.json'));
+M.places = [['E', 'Port passage', ...p(500, -25.4), 180]]; M.lights = [];
+const srv = createServer((q, r) => { const u = normalize(decodeURIComponent(new URL(q.url, 'http://x').pathname)); if (u === '/hull-manifest.json') return void r.writeHead(200, { 'content-type': 'application/json' }).end(JSON.stringify(M)); const f = u.startsWith('/hull/') ? join(dir,u.slice(6)) : join(ROOT + 'viewer/dist', u === '/' ? 'index.html' : u); if (u.includes('..') || !existsSync(f) || !statSync(f).isFile()) return void r.writeHead(404).end(); r.writeHead(200, { 'content-type': ty[extname(f)] || 'application/octet-stream' }).end(readFileSync(f)); });
+await new Promise(d => srv.listen(0, '127.0.0.1', d)); const prof = mkdtempSync(join(tmpdir(), 'hull-')), err = []; let c;
+try { c = await chromium.launchPersistentContext(prof, { executablePath: '/usr/bin/chromium-browser', headless: true, viewport: { width: 1280, height: 720 }, timeout: 15000, env: { ...process.env, XDG_CONFIG_HOME: prof, XDG_CACHE_HOME: prof }, args: ['--enable-gpu', '--use-gl=angle', '--use-angle=gl', '--ozone-platform=x11', '--ignore-gpu-blocklist'] });
+  const g = c.pages()[0]; g.on('pageerror', e => err.push('page: ' + e.message)); g.on('console', m => m.type() === 'error' && err.push(m.text().slice(0, 300)));
+  await g.goto(`http://127.0.0.1:${srv.address().port}/?data=hull-manifest`); await g.waitForSelector('html[data-ready]', { timeout: 40000, state: 'attached' });
+  const way = [[530, -25.4], [545, -27.8], [579, -27.8], [582, -33], [588, -33], [622, -33], [632, -29], [650, -29]].map(q => p(...q));
+  const r = await g.evaluate(async way => { const { app } = window, { T, world, zones, state } = app; app.setMode('ship'); const start = world.feet.clone(), log = [], wait = () => new Promise(requestAnimationFrame), seen = new Set(), t0 = performance.now(); let low = 0;
+    for (const w of way) { const e = new T.Vector3(w[0], w[2], -w[1]); const end = Math.abs(world.feet.z - e.z) < 6 ? e : e.setZ(-e.z); let n = 0; for (; n < 450; n++) { const d = end.clone().sub(world.feet).setY(0); if (d.length() < .05) break; for (let k = 0; k < 4; k++) world.step(end.clone().sub(world.feet).setY(0).clampLength(0, .03), 1 / 120); seen.add(zones.current?.id); low = Math.min(low, world.feet.y - end.y); await wait(); }
+      log.push({ target: end.toArray().map(v => +v.toFixed(2)), feet: world.feet.toArray().map(v => +v.toFixed(2)), frames: n, reached: n < 450 }); if (n >= 450) break; }
+    return { start: start.toArray(), log, zones: [...seen], failed: [...zones.failed], solids: world.solids.size, active: [...zones.active].map(([k, v]) => k + ':' + v.mode).filter(k => k.endsWith('full')), seconds: (performance.now() - t0) / 1000, info: app.renderer.info.render }; }, way);
+  console.log(JSON.stringify(r, null, 1)); if (r.failed.length || r.log.length !== way.length || r.log.some(p=>!p.reached) || err.length) process.exitCode = 1; await g.screenshot({ path: ROOT + 'parts/hull/work/viewer-walk.png' });
+} finally { if (err.length) console.log('problems', err.slice(0, 5)); await c?.close(); srv.close(); rmSync(prof, { recursive: true, force: true }); }

@@ -1,0 +1,250 @@
+{
+ "image": "../../below/plates/p321.png",
+ "view": "PLAN-F",
+ "model": "affine",
+ "extent": [
+  -5,
+  -50,
+  890,
+  50
+ ],
+ "note": "X from 16 of 26 bulkhead hits, rms 0.78 ft, max 1.44 ft. Y from the deck side amidships, rms 0.15 ft. Scale 11.666 px/ft along, 11.615 px/ft across.",
+ "points": [
+  {
+   "name": "fitted line 100/P40",
+   "px": [
+    9235.7,
+    524.6
+   ],
+   "ship": [
+    100,
+    -40
+   ]
+  },
+  {
+   "name": "fitted line 100/S40",
+   "px": [
+    9243.5,
+    1453.9
+   ],
+   "ship": [
+    100,
+    40
+   ]
+  },
+  {
+   "name": "fitted line 800/P40",
+   "px": [
+    1069.2,
+    600.7
+   ],
+   "ship": [
+    800,
+    -40
+   ]
+  },
+  {
+   "name": "fitted line 800/S40",
+   "px": [
+    1077.0,
+    1529.9
+   ],
+   "ship": [
+    800,
+    40
+   ]
+  },
+  {
+   "name": "bulkhead B port (255)",
+   "px": [
+    9323.0,
+    756.2
+   ],
+   "ship": [
+    93.0,
+    -20
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead B stbd (255)",
+   "px": [
+    9322.5,
+    1220.8
+   ],
+   "ship": [
+    93.0,
+    20
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead C port (255)",
+   "px": [
+    8732.7,
+    901.1
+   ],
+   "ship": [
+    144.0,
+    -8
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead C stbd (255)",
+   "px": [
+    8736.2,
+    1296.1
+   ],
+   "ship": [
+    144.0,
+    26
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead D port (255)",
+   "px": [
+    8136.4,
+    906.7
+   ],
+   "ship": [
+    195.0,
+    -8
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead D stbd (255)",
+   "px": [
+    8137.9,
+    1092.5
+   ],
+   "ship": [
+    195.0,
+    8
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead E port (255)",
+   "px": [
+    7490.8,
+    912.5
+   ],
+   "ship": [
+    249.0,
+    -8
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead E stbd (255)",
+   "px": [
+    7491.8,
+    1307.5
+   ],
+   "ship": [
+    249.0,
+    26
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead H port (255)",
+   "px": [
+    5496.3,
+    861.4
+   ],
+   "ship": [
+    420.0,
+    -14
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead H stbd (255)",
+   "px": [
+    5497.3,
+    1326.0
+   ],
+   "ship": [
+    420.0,
+    26
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead J port (255)",
+   "px": [
+    4800.2,
+    937.6
+   ],
+   "ship": [
+    480.0,
+    -8
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead J stbd (255)",
+   "px": [
+    4801.2,
+    1332.6
+   ],
+   "ship": [
+    480.0,
+    26
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead K port (255)",
+   "px": [
+    4383.1,
+    941.5
+   ],
+   "ship": [
+    516.0,
+    -8
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead K stbd (255)",
+   "px": [
+    4383.6,
+    1336.5
+   ],
+   "ship": [
+    516.0,
+    26
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead L port (255)",
+   "px": [
+    3597.2,
+    949.0
+   ],
+   "ship": [
+    585.0,
+    -8
+   ],
+   "check": true
+  },
+  {
+   "name": "bulkhead L stbd (255)",
+   "px": [
+    3600.7,
+    1344.0
+   ],
+   "ship": [
+    585.0,
+    26
+   ],
+   "check": true
+  }
+ ]
+}

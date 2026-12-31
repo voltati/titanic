@@ -1,0 +1,4597 @@
+{
+ "area": "machinery",
+ "title": "Boilers, engines and auxiliary machinery",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "axes": "X ft aft of stem, Y ft to starboard, Z ft above base line; see BRIEF.md",
+ "conf_key": "A Titanic evidence, B Olympic or shared plans, C secondary, D inferred",
+ "spaces": [
+  {
+   "id": "boiler-rooms",
+   "title": "Six boiler rooms and 29 boilers",
+   "items": [
+    {
+     "id": "room-6",
+     "what": "boiler room 6, clear length between bunker faces",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       204,
+       240
+      ],
+      "y_ft": [
+       -40,
+       40
+      ],
+      "x_m": [
+       62.18,
+       73.15
+      ],
+      "y_m": [
+       -12.19,
+       12.19
+      ],
+      "length_ft": 36,
+      "breadth_ft": 80,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "room-5",
+     "what": "boiler room 5, clear length between bunker faces",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       257,
+       295
+      ],
+      "y_ft": [
+       -44,
+       44
+      ],
+      "x_m": [
+       78.33,
+       89.92
+      ],
+      "y_m": [
+       -13.41,
+       13.41
+      ],
+      "length_ft": 38,
+      "breadth_ft": 88,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "room-4",
+     "what": "boiler room 4, clear length between bunker faces",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       316,
+       354
+      ],
+      "y_ft": [
+       -44,
+       44
+      ],
+      "x_m": [
+       96.32,
+       107.9
+      ],
+      "y_m": [
+       -13.41,
+       13.41
+      ],
+      "length_ft": 38,
+      "breadth_ft": 88,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "room-3",
+     "what": "boiler room 3, clear length between bunker faces",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       372,
+       411
+      ],
+      "y_ft": [
+       -44,
+       44
+      ],
+      "x_m": [
+       113.39,
+       125.27
+      ],
+      "y_m": [
+       -13.41,
+       13.41
+      ],
+      "length_ft": 39,
+      "breadth_ft": 88,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "room-2",
+     "what": "boiler room 2, clear length between bunker faces",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       433,
+       471
+      ],
+      "y_ft": [
+       -44,
+       44
+      ],
+      "x_m": [
+       131.98,
+       143.56
+      ],
+      "y_m": [
+       -13.41,
+       13.41
+      ],
+      "length_ft": 38,
+      "breadth_ft": 88,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "room-1",
+     "what": "boiler room 1, clear length between bunker faces",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       493,
+       516
+      ],
+      "y_ft": [
+       -44,
+       44
+      ],
+      "x_m": [
+       150.27,
+       157.28
+      ],
+      "y_m": [
+       -13.41,
+       13.41
+      ],
+      "length_ft": 23,
+      "breadth_ft": 88,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "boiler-type",
+     "what": "24 double-ended 15 ft 9 in diameter by 20 ft, 5 single-ended 15 ft 9 in by 11 ft 9 in, shell 1 11/16 in mild steel, three shell strakes on the long ones and one on the short, 215 lb per sq in",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "furnaces",
+     "what": "159 Morison corrugated furnaces 3 ft 9 in inside diameter, Downie boltless fronts, Campbell firebars; per boiler end one low at Z 10.1 on the boiler axis and two at Z 12.5, 4.2 ft either side",
+     "conf": "B",
+     "src": [
+      "SB",
+      "F44"
+     ]
+    },
+    {
+     "id": "surface",
+     "what": "heating surface 144,142 sq ft, grate 3,466 sq ft",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "height",
+     "what": "boiler axis at Z 15.8, so the lowest point of the shell is at Z 7.9; the seats under it are not described in the text",
+     "conf": "B",
+     "src": [
+      "F44"
+     ]
+    },
+    {
+     "id": "stokehold-floor",
+     "what": "plate floor over the bilge pipes",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "boiler room section with the floor plates marked"
+    },
+    {
+     "id": "colours",
+     "what": "boilers lagged and painted, fronts bare or black",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "photograph of an Olympic stokehold in service"
+    },
+    {
+     "id": "boiler-6-1",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       212.5,
+       232.5
+      ],
+      "centre_y_ft": -26.2,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       64.77,
+       70.87
+      ],
+      "centre_y_m": -7.99,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-35"
+    },
+    {
+     "id": "boiler-6-2",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       212.5,
+       232.5
+      ],
+      "centre_y_ft": -8.2,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       64.77,
+       70.87
+      ],
+      "centre_y_m": -2.5,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-36"
+    },
+    {
+     "id": "boiler-6-3",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       212.5,
+       232.5
+      ],
+      "centre_y_ft": 9.2,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       64.77,
+       70.87
+      ],
+      "centre_y_m": 2.8,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-37"
+    },
+    {
+     "id": "boiler-6-4",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       212.5,
+       232.5
+      ],
+      "centre_y_ft": 27.2,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       64.77,
+       70.87
+      ],
+      "centre_y_m": 8.29,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-38"
+    },
+    {
+     "id": "boiler-5-1",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       265.9,
+       285.9
+      ],
+      "centre_y_ft": -34.4,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       81.06,
+       87.15
+      ],
+      "centre_y_m": -10.49,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-58"
+    },
+    {
+     "id": "boiler-5-2",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       265.9,
+       285.9
+      ],
+      "centre_y_ft": -16.8,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       81.06,
+       87.15
+      ],
+      "centre_y_m": -5.12,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-59"
+    },
+    {
+     "id": "boiler-5-3",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       265.9,
+       285.9
+      ],
+      "centre_y_ft": 0.7,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       81.06,
+       87.15
+      ],
+      "centre_y_m": 0.21,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-60"
+    },
+    {
+     "id": "boiler-5-4",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       265.9,
+       285.9
+      ],
+      "centre_y_ft": 18.2,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       81.06,
+       87.15
+      ],
+      "centre_y_m": 5.55,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-62"
+    },
+    {
+     "id": "boiler-5-5",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       265.9,
+       285.9
+      ],
+      "centre_y_ft": 35.2,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       81.06,
+       87.15
+      ],
+      "centre_y_m": 10.73,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-63"
+    },
+    {
+     "id": "boiler-4-1",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       324.5,
+       344.5
+      ],
+      "centre_y_ft": -35.0,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       98.92,
+       105.02
+      ],
+      "centre_y_m": -10.67,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-82"
+    },
+    {
+     "id": "boiler-4-2",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       324.5,
+       344.5
+      ],
+      "centre_y_ft": -17.1,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       98.92,
+       105.02
+      ],
+      "centre_y_m": -5.21,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-84"
+    },
+    {
+     "id": "boiler-4-3",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       324.5,
+       344.5
+      ],
+      "centre_y_ft": 0.2,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       98.92,
+       105.02
+      ],
+      "centre_y_m": 0.06,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-85"
+    },
+    {
+     "id": "boiler-4-4",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       324.5,
+       344.5
+      ],
+      "centre_y_ft": 17.8,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       98.92,
+       105.02
+      ],
+      "centre_y_m": 5.43,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-83"
+    },
+    {
+     "id": "boiler-4-5",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       324.5,
+       344.5
+      ],
+      "centre_y_ft": 34.8,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       98.92,
+       105.02
+      ],
+      "centre_y_m": 10.61,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-80"
+    },
+    {
+     "id": "boiler-3-1",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       380.6,
+       400.6
+      ],
+      "centre_y_ft": -34.8,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       116.0,
+       122.1
+      ],
+      "centre_y_m": -10.61,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-100"
+    },
+    {
+     "id": "boiler-3-2",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       380.6,
+       400.6
+      ],
+      "centre_y_ft": -17.1,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       116.0,
+       122.1
+      ],
+      "centre_y_m": -5.21,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-101"
+    },
+    {
+     "id": "boiler-3-3",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       380.6,
+       400.6
+      ],
+      "centre_y_ft": 0.5,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       116.0,
+       122.1
+      ],
+      "centre_y_m": 0.15,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-102"
+    },
+    {
+     "id": "boiler-3-4",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       380.6,
+       400.6
+      ],
+      "centre_y_ft": 17.9,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       116.0,
+       122.1
+      ],
+      "centre_y_m": 5.46,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-104"
+    },
+    {
+     "id": "boiler-3-5",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       380.6,
+       400.6
+      ],
+      "centre_y_ft": 34.9,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       116.0,
+       122.1
+      ],
+      "centre_y_m": 10.64,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-105"
+    },
+    {
+     "id": "boiler-2-1",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       442.1,
+       462.1
+      ],
+      "centre_y_ft": -34.8,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       134.74,
+       140.84
+      ],
+      "centre_y_m": -10.61,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-120"
+    },
+    {
+     "id": "boiler-2-2",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       442.1,
+       462.1
+      ],
+      "centre_y_ft": -17.1,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       134.74,
+       140.84
+      ],
+      "centre_y_m": -5.21,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-121"
+    },
+    {
+     "id": "boiler-2-3",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       442.1,
+       462.1
+      ],
+      "centre_y_ft": 0.2,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       134.74,
+       140.84
+      ],
+      "centre_y_m": 0.06,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-X0"
+    },
+    {
+     "id": "boiler-2-4",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       442.1,
+       462.1
+      ],
+      "centre_y_ft": 17.7,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       134.74,
+       140.84
+      ],
+      "centre_y_m": 5.39,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-118"
+    },
+    {
+     "id": "boiler-2-5",
+     "what": "double-ended boiler, 6 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       442.1,
+       462.1
+      ],
+      "centre_y_ft": 34.6,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 20,
+      "x_m": [
+       134.74,
+       140.84
+      ],
+      "centre_y_m": 10.55,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-119"
+    },
+    {
+     "id": "boiler-1-1",
+     "what": "single-ended boiler, 3 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       500.8,
+       512.5
+      ],
+      "centre_y_ft": -34.9,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 11.75,
+      "x_m": [
+       152.64,
+       156.22
+      ],
+      "centre_y_m": -10.64,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-138"
+    },
+    {
+     "id": "boiler-1-2",
+     "what": "single-ended boiler, 3 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       500.8,
+       512.5
+      ],
+      "centre_y_ft": -16.9,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 11.75,
+      "x_m": [
+       152.64,
+       156.22
+      ],
+      "centre_y_m": -5.15,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-137"
+    },
+    {
+     "id": "boiler-1-3",
+     "what": "single-ended boiler, 3 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       500.8,
+       512.5
+      ],
+      "centre_y_ft": 0.4,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 11.75,
+      "x_m": [
+       152.64,
+       156.22
+      ],
+      "centre_y_m": 0.12,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-135"
+    },
+    {
+     "id": "boiler-1-4",
+     "what": "single-ended boiler, 3 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       500.8,
+       512.5
+      ],
+      "centre_y_ft": 17.9,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 11.75,
+      "x_m": [
+       152.64,
+       156.22
+      ],
+      "centre_y_m": 5.46,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-133"
+    },
+    {
+     "id": "boiler-1-5",
+     "what": "single-ended boiler, 3 furnaces",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB",
+      "F44"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       500.8,
+       512.5
+      ],
+      "centre_y_ft": 35.0,
+      "centre_z_ft": 15.8,
+      "dia_ft": 15.75,
+      "length_ft": 11.75,
+      "x_m": [
+       152.64,
+       156.22
+      ],
+      "centre_y_m": 10.67,
+      "centre_z_m": 4.82,
+      "dia_m": 4.8
+     },
+     "partition_id": "T-134"
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-237.jpg",
+     "ship": "Olympic or shared drawing"
+    },
+    {
+     "file": "refs/below/figs/p-238.jpg",
+     "ship": "boilers in the Belfast works; the caption does not say which ship"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "uptakes",
+   "title": "Uptakes, casings, funnels bases and fans",
+   "items": [
+    {
+     "id": "uptakes",
+     "what": "each funnel takes the smoke of two adjoining rooms (first funnel rooms 6 and 5, second 4 and 3, third 2 and 1); branches join above the bulkhead between them",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P6"
+     ]
+    },
+    {
+     "id": "uptake-shape",
+     "what": "from the boiler tops at Z 24 to 28 the uptakes slope up and inward, pass F deck about 21 ft off the centre line and join at Z 54, D deck, into one trunk 19.4 ft fore and aft",
+     "conf": "B",
+     "src": [
+      "P6",
+      "F44"
+     ]
+    },
+    {
+     "id": "casing-1",
+     "what": "boiler casing 1 at B deck, about 20 ft wide",
+     "conf": "B",
+     "src": [
+      "GA",
+      "F44"
+     ],
+     "box": {
+      "deck": "B",
+      "x_ft": [
+       228.3,
+       261
+      ],
+      "y_ft": [
+       -10,
+       10
+      ],
+      "x_m": [
+       69.59,
+       79.55
+      ],
+      "y_m": [
+       -3.05,
+       3.05
+      ],
+      "length_ft": 32.7,
+      "breadth_ft": 20,
+      "floor_z_ft_at_centre_line": 76.09,
+      "floor_z_m": 23.19
+     }
+    },
+    {
+     "id": "casing-2",
+     "what": "boiler casing 2 at B deck, about 20 ft wide",
+     "conf": "B",
+     "src": [
+      "GA",
+      "F44"
+     ],
+     "box": {
+      "deck": "B",
+      "x_ft": [
+       345.7,
+       378.2
+      ],
+      "y_ft": [
+       -10,
+       10
+      ],
+      "x_m": [
+       105.37,
+       115.28
+      ],
+      "y_m": [
+       -3.05,
+       3.05
+      ],
+      "length_ft": 32.5,
+      "breadth_ft": 20,
+      "floor_z_ft_at_centre_line": 74.26,
+      "floor_z_m": 22.63
+     }
+    },
+    {
+     "id": "casing-3",
+     "what": "boiler casing 3 at B deck, about 20 ft wide",
+     "conf": "B",
+     "src": [
+      "GA",
+      "F44"
+     ],
+     "box": {
+      "deck": "B",
+      "x_ft": [
+       462.6,
+       496
+      ],
+      "y_ft": [
+       -10,
+       10
+      ],
+      "x_m": [
+       141.0,
+       151.18
+      ],
+      "y_m": [
+       -3.05,
+       3.05
+      ],
+      "length_ft": 33.4,
+      "breadth_ft": 20,
+      "floor_z_ft_at_centre_line": 74.06,
+      "floor_z_m": 22.57
+     }
+    },
+    {
+     "id": "fans",
+     "what": "12 Sirocco stokehold fans on F deck, two for each room, eight 55 in, two 50 in, two 40 in, Allen motors, air shafts from the boat deck beside the casings",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P6"
+     ]
+    },
+    {
+     "id": "fan-places",
+     "what": "boiler room 1 pair at X 505, room 2 pair at X 440; the other fan flats are named regions of F deck",
+     "conf": "B",
+     "src": [
+      "P6",
+      "GA"
+     ],
+     "box": {
+      "deck": "F",
+      "x_ft": [
+       204.1,
+       515.5
+      ],
+      "y_ft": [
+       -10.6,
+       12.6
+      ],
+      "x_m": [
+       62.21,
+       157.12
+      ],
+      "y_m": [
+       -3.23,
+       3.84
+      ],
+      "length_ft": 311.4,
+      "breadth_ft": 23.2,
+      "floor_z_ft_at_centre_line": 37.32,
+      "floor_z_m": 11.37,
+      "partition_ids": [
+       "F-90",
+       "F-135",
+       "F-176",
+       "F-183",
+       "F-184",
+       "F-203"
+      ]
+     }
+    },
+    {
+     "id": "fan-sizes",
+     "what": "which rooms had the 50 and 40 in fans",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "fan order book of Davidson and Co, probably rooms 1 and 6"
+    },
+    {
+     "id": "escape",
+     "what": "each boiler room has its own escape ladder (questions 4230 and 1991 of the inquiry); its exact line is not given",
+     "conf": "A",
+     "src": [
+      "BOTQ"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-239.jpg",
+     "ship": "Olympic or shared drawing"
+    },
+    {
+     "file": "refs/below/figs/p-237.jpg",
+     "ship": "Olympic or shared drawing"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "bunkers",
+   "title": "Coal bunkers",
+   "items": [
+    {
+     "id": "bunker-6-forward",
+     "what": "cross bunker, boiler room 6 forward",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       195.3,
+       204.4
+      ],
+      "y_ft": [
+       -38.4,
+       38.4
+      ],
+      "x_m": [
+       59.53,
+       62.3
+      ],
+      "y_m": [
+       -11.7,
+       11.7
+      ],
+      "length_ft": 9.1,
+      "breadth_ft": 76.8,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-6-after",
+     "what": "cross bunker, boiler room 6 after",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       240.0,
+       248.2
+      ],
+      "y_ft": [
+       -40.0,
+       40.0
+      ],
+      "x_m": [
+       73.15,
+       75.65
+      ],
+      "y_m": [
+       -12.19,
+       12.19
+      ],
+      "length_ft": 8.2,
+      "breadth_ft": 80.0,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-5-forward",
+     "what": "cross bunker, boiler room 5 forward",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       248.9,
+       257.0
+      ],
+      "y_ft": [
+       -41.0,
+       41.0
+      ],
+      "x_m": [
+       75.86,
+       78.33
+      ],
+      "y_m": [
+       -12.5,
+       12.5
+      ],
+      "length_ft": 8.1,
+      "breadth_ft": 82.0,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-5-after",
+     "what": "cross bunker, boiler room 5 after",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       294.5,
+       305.5
+      ],
+      "y_ft": [
+       -44.7,
+       44.7
+      ],
+      "x_m": [
+       89.76,
+       93.12
+      ],
+      "y_m": [
+       -13.62,
+       13.62
+      ],
+      "length_ft": 11.0,
+      "breadth_ft": 89.4,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-4-forward",
+     "what": "cross bunker, boiler room 4 forward",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       306.3,
+       316.0
+      ],
+      "y_ft": [
+       -45.1,
+       45.1
+      ],
+      "x_m": [
+       93.36,
+       96.32
+      ],
+      "y_m": [
+       -13.75,
+       13.75
+      ],
+      "length_ft": 9.7,
+      "breadth_ft": 90.2,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-4-after",
+     "what": "cross bunker, boiler room 4 after",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       353.7,
+       362.5
+      ],
+      "y_ft": [
+       -45.6,
+       45.6
+      ],
+      "x_m": [
+       107.81,
+       110.49
+      ],
+      "y_m": [
+       -13.9,
+       13.9
+      ],
+      "length_ft": 8.8,
+      "breadth_ft": 91.2,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-3-forward",
+     "what": "cross bunker, boiler room 3 forward",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       363.2,
+       372.4
+      ],
+      "y_ft": [
+       -45.6,
+       45.6
+      ],
+      "x_m": [
+       110.7,
+       113.51
+      ],
+      "y_m": [
+       -13.9,
+       13.9
+      ],
+      "length_ft": 9.2,
+      "breadth_ft": 91.2,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-3-after",
+     "what": "cross bunker, boiler room 3 after",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       410.9,
+       419.8
+      ],
+      "y_ft": [
+       -45.6,
+       45.6
+      ],
+      "x_m": [
+       125.24,
+       127.96
+      ],
+      "y_m": [
+       -13.9,
+       13.9
+      ],
+      "length_ft": 8.9,
+      "breadth_ft": 91.2,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-2-forward",
+     "what": "cross bunker, boiler room 2 forward",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       420.2,
+       433.4
+      ],
+      "y_ft": [
+       -45.6,
+       45.6
+      ],
+      "x_m": [
+       128.08,
+       132.1
+      ],
+      "y_m": [
+       -13.9,
+       13.9
+      ],
+      "length_ft": 13.2,
+      "breadth_ft": 91.2,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-2-after",
+     "what": "cross bunker, boiler room 2 after",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       471.2,
+       480.0
+      ],
+      "y_ft": [
+       -45.5,
+       45.5
+      ],
+      "x_m": [
+       143.62,
+       146.3
+      ],
+      "y_m": [
+       -13.87,
+       13.87
+      ],
+      "length_ft": 8.8,
+      "breadth_ft": 91.0,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "bunker-1-forward",
+     "what": "cross bunker, boiler room 1 forward",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       480.4,
+       492.8
+      ],
+      "y_ft": [
+       -45.4,
+       45.4
+      ],
+      "x_m": [
+       146.43,
+       150.21
+      ],
+      "y_m": [
+       -13.84,
+       13.84
+      ],
+      "length_ft": 12.4,
+      "breadth_ft": 90.8,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "side",
+     "what": "side bunkers between G and F deck, from about 36 ft off the centre line to the ship side; at boiler room 1 they are Y 36 to 43.4, Z 29 to 36; coal goes from there to the cross bunkers",
+     "conf": "B",
+     "src": [
+      "SB",
+      "F44"
+     ]
+    },
+    {
+     "id": "doors",
+     "what": "bunker doors at stokehold level opposite the furnaces",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "passage",
+     "what": "passage through the bunkers near the centre line, about 9 ft long, watertight door at the bulkhead",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        240.5,
+        248.2
+       ],
+       "y_ft": [
+        1.2,
+        6.4
+       ],
+       "x_m": [
+        73.3,
+        75.65
+       ],
+       "y_m": [
+        0.37,
+        1.95
+       ],
+       "length_ft": 7.7,
+       "breadth_ft": 5.2,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-46"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        248.9,
+        256.9
+       ],
+       "y_ft": [
+        0.2,
+        5.9
+       ],
+       "x_m": [
+        75.86,
+        78.3
+       ],
+       "y_m": [
+        0.06,
+        1.8
+       ],
+       "length_ft": 8.0,
+       "breadth_ft": 5.7,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-52"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        294.8,
+        305.6
+       ],
+       "y_ft": [
+        -0.1,
+        6.4
+       ],
+       "x_m": [
+        89.86,
+        93.15
+       ],
+       "y_m": [
+        -0.03,
+        1.95
+       ],
+       "length_ft": 10.8,
+       "breadth_ft": 6.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-67"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        306.5,
+        316.0
+       ],
+       "y_ft": [
+        -0.1,
+        5.6
+       ],
+       "x_m": [
+        93.42,
+        96.32
+       ],
+       "y_m": [
+        -0.03,
+        1.71
+       ],
+       "length_ft": 9.5,
+       "breadth_ft": 5.7,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-74"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        353.9,
+        362.4
+       ],
+       "y_ft": [
+        0.0,
+        6.3
+       ],
+       "x_m": [
+        107.87,
+        110.46
+       ],
+       "y_m": [
+        0.0,
+        1.92
+       ],
+       "length_ft": 8.5,
+       "breadth_ft": 6.3,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-93"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        411.0,
+        419.7
+       ],
+       "y_ft": [
+        0.0,
+        6.4
+       ],
+       "x_m": [
+        125.27,
+        127.92
+       ],
+       "y_m": [
+        0.0,
+        1.95
+       ],
+       "length_ft": 8.7,
+       "breadth_ft": 6.4,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-108"
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        471.5,
+        479.7
+       ],
+       "y_ft": [
+        0.1,
+        6.6
+       ],
+       "x_m": [
+        143.71,
+        146.21
+       ],
+       "y_m": [
+        0.03,
+        2.01
+       ],
+       "length_ft": 8.2,
+       "breadth_ft": 6.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_id": "T-126"
+      }
+     ]
+    },
+    {
+     "id": "fire",
+     "what": "coal fire in the bunker at bulkhead E was reported before the collision",
+     "conf": "A",
+     "src": [
+      "BOTQ"
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "ash",
+   "title": "Ash gear and boiler room pumps",
+   "items": [
+    {
+     "id": "ejectors",
+     "what": "10 See ash ejectors, two in each large room, and 4 ash hoists; discharge pipe rises to the ship side",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P6"
+     ]
+    },
+    {
+     "id": "pump-rooms",
+     "what": "duplex pump room beside each bunker passage; for room 2 at X 471 to 480",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P6"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       471.3,
+       480.0
+      ],
+      "y_ft": [
+       5.4,
+       15.5
+      ],
+      "x_m": [
+       143.65,
+       146.3
+      ],
+      "y_m": [
+       1.65,
+       4.72
+      ],
+      "length_ft": 8.7,
+      "breadth_ft": 10.1,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "main-engines",
+   "title": "Two reciprocating engines",
+   "items": [
+    {
+     "id": "type",
+     "what": "four-cylinder triple expansion, 15,000 IHP each at 75 rpm; order from forward LP, HP, IP, LP",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ]
+    },
+    {
+     "id": "cyl-P-LP-fwd",
+     "what": "forward low pressure cylinder, bore 97 in, stroke 75 in; box is the outside of the cylinder casting",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       520.7,
+       530.1
+      ],
+      "y_ft": [
+       -20.9,
+       -11.5
+      ],
+      "x_m": [
+       158.71,
+       161.57
+      ],
+      "y_m": [
+       -6.37,
+       -3.51
+      ],
+      "length_ft": 9.4,
+      "breadth_ft": 9.4,
+      "z_ft": [
+       33.6,
+       42.9
+      ],
+      "z_m": [
+       10.24,
+       13.08
+      ]
+     }
+    },
+    {
+     "id": "cyl-P-HP",
+     "what": "high pressure cylinder, bore 54 in, stroke 75 in; box is the outside of the cylinder casting",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       537.9,
+       544.1
+      ],
+      "y_ft": [
+       -19.5,
+       -13.3
+      ],
+      "x_m": [
+       163.95,
+       165.84
+      ],
+      "y_m": [
+       -5.94,
+       -4.05
+      ],
+      "length_ft": 6.2,
+      "breadth_ft": 6.2,
+      "z_ft": [
+       33.6,
+       42.9
+      ],
+      "z_m": [
+       10.24,
+       13.08
+      ]
+     }
+    },
+    {
+     "id": "cyl-P-IP",
+     "what": "intermediate pressure cylinder, bore 84 in, stroke 75 in; box is the outside of the cylinder casting",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       556.8,
+       565.5
+      ],
+      "y_ft": [
+       -21.0,
+       -12.3
+      ],
+      "x_m": [
+       169.7,
+       172.35
+      ],
+      "y_m": [
+       -6.42,
+       -3.76
+      ],
+      "length_ft": 8.7,
+      "breadth_ft": 8.7,
+      "z_ft": [
+       33.6,
+       42.9
+      ],
+      "z_m": [
+       10.24,
+       13.08
+      ]
+     }
+    },
+    {
+     "id": "cyl-P-LP-aft",
+     "what": "after low pressure cylinder, bore 97 in, stroke 75 in; box is the outside of the cylinder casting",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       571.8,
+       581.0
+      ],
+      "y_ft": [
+       -21.4,
+       -12.2
+      ],
+      "x_m": [
+       174.28,
+       177.09
+      ],
+      "y_m": [
+       -6.52,
+       -3.72
+      ],
+      "length_ft": 9.2,
+      "breadth_ft": 9.2,
+      "z_ft": [
+       33.6,
+       42.9
+      ],
+      "z_m": [
+       10.24,
+       13.08
+      ]
+     }
+    },
+    {
+     "id": "cyl-S-LP-fwd",
+     "what": "forward low pressure cylinder, bore 97 in, stroke 75 in; box is the outside of the cylinder casting",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       520.9,
+       530.1
+      ],
+      "y_ft": [
+       11.8,
+       21.0
+      ],
+      "x_m": [
+       158.77,
+       161.57
+      ],
+      "y_m": [
+       3.6,
+       6.4
+      ],
+      "length_ft": 9.2,
+      "breadth_ft": 9.2,
+      "z_ft": [
+       33.6,
+       42.9
+      ],
+      "z_m": [
+       10.24,
+       13.08
+      ]
+     }
+    },
+    {
+     "id": "cyl-S-HP",
+     "what": "high pressure cylinder, bore 54 in, stroke 75 in; box is the outside of the cylinder casting",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       538.0,
+       544.0
+      ],
+      "y_ft": [
+       13.4,
+       19.6
+      ],
+      "x_m": [
+       163.97,
+       165.83
+      ],
+      "y_m": [
+       4.1,
+       5.96
+      ],
+      "length_ft": 6.1,
+      "breadth_ft": 6.1,
+      "z_ft": [
+       33.6,
+       42.9
+      ],
+      "z_m": [
+       10.24,
+       13.08
+      ]
+     }
+    },
+    {
+     "id": "cyl-S-IP",
+     "what": "intermediate pressure cylinder, bore 84 in, stroke 75 in; box is the outside of the cylinder casting",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       556.9,
+       565.5
+      ],
+      "y_ft": [
+       12.4,
+       21.0
+      ],
+      "x_m": [
+       169.74,
+       172.36
+      ],
+      "y_m": [
+       3.78,
+       6.4
+      ],
+      "length_ft": 8.6,
+      "breadth_ft": 8.6,
+      "z_ft": [
+       33.6,
+       42.9
+      ],
+      "z_m": [
+       10.24,
+       13.08
+      ]
+     }
+    },
+    {
+     "id": "cyl-S-LP-aft",
+     "what": "after low pressure cylinder, bore 97 in, stroke 75 in; box is the outside of the cylinder casting",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       571.8,
+       581.0
+      ],
+      "y_ft": [
+       12.1,
+       21.3
+      ],
+      "x_m": [
+       174.28,
+       177.09
+      ],
+      "y_m": [
+       3.69,
+       6.49
+      ],
+      "length_ft": 9.2,
+      "breadth_ft": 9.2,
+      "z_ft": [
+       33.6,
+       42.9
+      ],
+      "z_m": [
+       10.24,
+       13.08
+      ]
+     }
+    },
+    {
+     "id": "valves",
+     "what": "HP one piston valve, IP two, each LP two slide valves in one chest; valves lie on the fore and aft line of the cylinders",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": {
+      "deck": "T",
+      "centre_x_ft": {
+       "LP fwd": 532.4,
+       "HP": 548,
+       "IP": 553.9,
+       "LP aft": 569.5
+      }
+     }
+    },
+    {
+     "id": "axes",
+     "what": "engine centre lines at Y -16.6 and +16.6, crankshaft axis at Z 12.5",
+     "conf": "B",
+     "src": [
+      "P8",
+      "F53",
+      "P7"
+     ]
+    },
+    {
+     "id": "bedplate-P",
+     "what": "bedplate, 195 tons, on the 78 in deep part of the inner bottom",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       519.6,
+       581.8
+      ],
+      "y_ft": [
+       -26.6,
+       -6.9
+      ],
+      "x_m": [
+       158.37,
+       177.33
+      ],
+      "y_m": [
+       -8.11,
+       -2.1
+      ],
+      "length_ft": 62.2,
+      "breadth_ft": 19.7,
+      "z_ft": [
+       6.6,
+       11.5
+      ],
+      "z_m": [
+       2.01,
+       3.51
+      ]
+     }
+    },
+    {
+     "id": "bedplate-S",
+     "what": "bedplate, 195 tons, on the 78 in deep part of the inner bottom",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       519.9,
+       581.9
+      ],
+      "y_ft": [
+       6.7,
+       26.5
+      ],
+      "x_m": [
+       158.47,
+       177.36
+      ],
+      "y_m": [
+       2.04,
+       8.08
+      ],
+      "length_ft": 62.0,
+      "breadth_ft": 19.8,
+      "z_ft": [
+       6.6,
+       11.5
+      ],
+      "z_m": [
+       2.01,
+       3.51
+      ]
+     }
+    },
+    {
+     "id": "columns",
+     "what": "columns between bedplate and cylinders, 21 tons; take the shape from the Fig 53 and Plate VII crops",
+     "conf": "B",
+     "src": [
+      "SB",
+      "F53",
+      "P7"
+     ]
+    },
+    {
+     "id": "shafts",
+     "what": "crank and thrust shafts 27 in diameter with 9 in bore, crankshaft 118 tons",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "thrust-P",
+     "what": "thrust block with 14 collars",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       585.9,
+       608.2
+      ],
+      "y_ft": [
+       -19.9,
+       -14.0
+      ],
+      "x_m": [
+       178.58,
+       185.38
+      ],
+      "y_m": [
+       -6.07,
+       -4.27
+      ],
+      "length_ft": 22.3,
+      "breadth_ft": 5.9,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "thrust-S",
+     "what": "thrust block with 14 collars",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       586.0,
+       608.1
+      ],
+      "y_ft": [
+       14.3,
+       19.7
+      ],
+      "x_m": [
+       178.61,
+       185.35
+      ],
+      "y_m": [
+       4.36,
+       6.0
+      ],
+      "length_ft": 22.1,
+      "breadth_ft": 5.4,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "platform",
+     "what": "upper platform at Z 23, floor plates at Z 12",
+     "conf": "B",
+     "src": [
+      "P7",
+      "F53"
+     ]
+    },
+    {
+     "id": "pillars",
+     "what": "three lines of round pillars at X 534.7, 549.7 and 564.7, at Y -28, 0 and +28",
+     "conf": "B",
+     "src": [
+      "P8"
+     ]
+    },
+    {
+     "id": "exhaust-pipes",
+     "what": "one exhaust pipe per engine, 61 in, inboard of the cylinders, axis Y 7.7 each side and Z 39",
+     "conf": "B",
+     "src": [
+      "SB",
+      "F53",
+      "P8"
+     ]
+    },
+    {
+     "id": "stop-valves",
+     "what": "main stop valves 21.5 in at X 519, Y -8.3 and +8.5",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ]
+    },
+    {
+     "id": "turning",
+     "what": "turning wheel at the after end of each crankshaft, about 10 ft diameter, X 583.5",
+     "conf": "B",
+     "src": [
+      "P7"
+     ]
+    },
+    {
+     "id": "colours",
+     "what": "columns light, cylinders lagged with polished bands",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "photograph of the Olympic engine room finished"
+    },
+    {
+     "id": "wreck",
+     "what": "both engines still stand in the stern wreck with the decks fallen on them; a two ton piece was raised in 1993",
+     "conf": "C",
+     "src": [
+      "WPW"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-246.jpg",
+     "ship": "engines in the Belfast works; the caption does not say which ship"
+    },
+    {
+     "file": "refs/below/figs/p-245.jpg",
+     "ship": "Olympic or shared drawing"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "turbine",
+   "title": "Low pressure turbine",
+   "items": [
+    {
+     "id": "type",
+     "what": "Parsons exhaust turbine, 420 tons, 16,000 SHP at 165 rpm, ahead only",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "casing",
+     "what": "casing about 24 ft long and 25 ft wide over the exhaust branches",
+     "conf": "B",
+     "src": [
+      "P8",
+      "F51"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       604.0,
+       627.9
+      ],
+      "y_ft": [
+       -12.7,
+       12.6
+      ],
+      "x_m": [
+       184.1,
+       191.38
+      ],
+      "y_m": [
+       -3.87,
+       3.84
+      ],
+      "length_ft": 23.9,
+      "breadth_ft": 25.3,
+      "z_ft": [
+       6.2,
+       29.5
+      ],
+      "z_m": [
+       1.89,
+       8.99
+      ]
+     }
+    },
+    {
+     "id": "rotor",
+     "what": "rotor 12 ft diameter, 13 ft 8 in over the blades, 130 tons, blades 18 to 25.5 in; axis on the centre line at Z 16",
+     "conf": "B",
+     "src": [
+      "SB",
+      "F51",
+      "P7"
+     ]
+    },
+    {
+     "id": "bearings",
+     "what": "forward bearing and thrust X 589 to 603, after bearing X 624 to 631",
+     "conf": "B",
+     "src": [
+      "P8"
+     ]
+    },
+    {
+     "id": "change-P",
+     "what": "change valve, 64 in, sends exhaust to the turbine or straight to the condenser",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       586.2,
+       596.0
+      ],
+      "y_ft": [
+       -12.9,
+       -3.2
+      ],
+      "x_m": [
+       178.69,
+       181.65
+      ],
+      "y_m": [
+       -3.95,
+       -0.99
+      ],
+      "length_ft": 9.7,
+      "breadth_ft": 9.7,
+      "z_ft": [
+       31.3,
+       40.8
+      ],
+      "z_m": [
+       9.54,
+       12.44
+      ]
+     }
+    },
+    {
+     "id": "change-S",
+     "what": "change valve, 64 in, sends exhaust to the turbine or straight to the condenser",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       586.4,
+       596.1
+      ],
+      "y_ft": [
+       3.5,
+       13.2
+      ],
+      "x_m": [
+       178.75,
+       181.71
+      ],
+      "y_m": [
+       1.05,
+       4.01
+      ],
+      "length_ft": 9.7,
+      "breadth_ft": 9.7,
+      "z_ft": [
+       31.3,
+       40.8
+      ],
+      "z_m": [
+       9.54,
+       12.44
+      ]
+     }
+    },
+    {
+     "id": "sluice",
+     "what": "sluice valves to the condensers 8 ft 6 in by 10 ft 6 in",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-250.jpg",
+     "ship": "Olympic or shared drawing"
+    },
+    {
+     "file": "refs/below/figs/p-243.jpg",
+     "ship": "Olympic or shared drawing"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "condensers",
+   "title": "Condensers and their pumps",
+   "items": [
+    {
+     "id": "condenser-P",
+     "what": "main condenser, pear-shaped in section; two together 50,550 sq ft",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F51"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       611.8,
+       629.6
+      ],
+      "y_ft": [
+       -30.3,
+       -16.0
+      ],
+      "x_m": [
+       186.48,
+       191.9
+      ],
+      "y_m": [
+       -9.24,
+       -4.88
+      ],
+      "length_ft": 17.8,
+      "breadth_ft": 14.3,
+      "z_ft": [
+       14.6,
+       35.8
+      ],
+      "z_m": [
+       4.45,
+       10.91
+      ]
+     }
+    },
+    {
+     "id": "condenser-S",
+     "what": "main condenser, pear-shaped in section; two together 50,550 sq ft",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F51"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       611.8,
+       629.4
+      ],
+      "y_ft": [
+       15.6,
+       30.1
+      ],
+      "x_m": [
+       186.48,
+       191.84
+      ],
+      "y_m": [
+       4.75,
+       9.17
+      ],
+      "length_ft": 17.6,
+      "breadth_ft": 14.5,
+      "z_ft": [
+       14.6,
+       35.8
+      ],
+      "z_m": [
+       4.45,
+       10.91
+      ]
+     }
+    },
+    {
+     "id": "circulating-P-fwd",
+     "what": "main circulating pump with compound engine 13 and 22.5 by 15 in, 29 in pipes; the port engine is Z 17.6 to 25.4 on Fig 51",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F51"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       595.9,
+       608.0
+      ],
+      "y_ft": [
+       -36.6,
+       -31.6
+      ],
+      "x_m": [
+       181.63,
+       185.32
+      ],
+      "y_m": [
+       -11.16,
+       -9.63
+      ],
+      "length_ft": 12.1,
+      "breadth_ft": 5.0,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "circulating-P-aft",
+     "what": "main circulating pump with compound engine 13 and 22.5 by 15 in, 29 in pipes; the port engine is Z 17.6 to 25.4 on Fig 51",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F51"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       609.7,
+       621.7
+      ],
+      "y_ft": [
+       -36.6,
+       -31.5
+      ],
+      "x_m": [
+       185.84,
+       189.49
+      ],
+      "y_m": [
+       -11.16,
+       -9.6
+      ],
+      "length_ft": 12.0,
+      "breadth_ft": 5.1,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "circulating-S-fwd",
+     "what": "main circulating pump with compound engine 13 and 22.5 by 15 in, 29 in pipes; the port engine is Z 17.6 to 25.4 on Fig 51",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F51"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       595.7,
+       607.9
+      ],
+      "y_ft": [
+       31.7,
+       36.4
+      ],
+      "x_m": [
+       181.57,
+       185.29
+      ],
+      "y_m": [
+       9.66,
+       11.09
+      ],
+      "length_ft": 12.2,
+      "breadth_ft": 4.7,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "circulating-S-aft",
+     "what": "main circulating pump with compound engine 13 and 22.5 by 15 in, 29 in pipes; the port engine is Z 17.6 to 25.4 on Fig 51",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F51"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       609.8,
+       621.7
+      ],
+      "y_ft": [
+       31.6,
+       36.5
+      ],
+      "x_m": [
+       185.87,
+       189.49
+      ],
+      "y_m": [
+       9.63,
+       11.13
+      ],
+      "length_ft": 11.9,
+      "breadth_ft": 4.9,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "air-P-fwd",
+     "what": "Weir dual air pump, 36 by 21 in",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": {
+      "deck": "T",
+      "centre_ft": [
+       612.4,
+       -13.8
+      ],
+      "centre_m": [
+       186.66,
+       -4.21
+      ]
+     }
+    },
+    {
+     "id": "air-P-aft",
+     "what": "Weir dual air pump, 36 by 21 in",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": {
+      "deck": "T",
+      "centre_ft": [
+       627.7,
+       -13.8
+      ],
+      "centre_m": [
+       191.32,
+       -4.21
+      ]
+     }
+    },
+    {
+     "id": "air-S-fwd",
+     "what": "Weir dual air pump, 36 by 21 in",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": {
+      "deck": "T",
+      "centre_ft": [
+       612.3,
+       13.8
+      ],
+      "centre_m": [
+       186.63,
+       4.21
+      ]
+     }
+    },
+    {
+     "id": "air-S-aft",
+     "what": "Weir dual air pump, 36 by 21 in",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": {
+      "deck": "T",
+      "centre_ft": [
+       627.5,
+       13.8
+      ],
+      "centre_m": [
+       191.26,
+       4.21
+      ]
+     }
+    },
+    {
+     "id": "aux-condenser",
+     "what": "auxiliary condenser 3,600 sq ft, starboard",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       549.2,
+       560.6
+      ],
+      "y_ft": [
+       37.6,
+       42.7
+      ],
+      "x_m": [
+       167.4,
+       170.87
+      ],
+      "y_m": [
+       11.46,
+       13.01
+      ],
+      "length_ft": 11.4,
+      "breadth_ft": 5.1,
+      "floor_z_ft_at_centre_line": 6.5,
+      "floor_z_m": 1.98
+     }
+    },
+    {
+     "id": "aux-pumps",
+     "what": "auxiliary circulating pump and twin air pump 17 by 15 in beside it",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "centre_ft": [
+        558.4,
+        36.5
+       ],
+       "centre_m": [
+        170.2,
+        11.13
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        550.9,
+        36.2
+       ],
+       "centre_m": [
+        167.91,
+        11.03
+       ]
+      }
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-253.jpg",
+     "ship": "Olympic or shared drawing"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": [
+    "The small tank top plan (Plate V) puts the condensers 2 to 3 ft further aft. Plate VIII has printed frame numbers and is used."
+   ]
+  },
+  {
+   "id": "feed",
+   "title": "Feed system",
+   "items": [
+    {
+     "id": "hotwell",
+     "what": "4 hotwell pumps 14 by 24 in and a hotwell tank each side",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        540.5,
+        544.5
+       ],
+       "y_ft": [
+        -37.5,
+        -34.6
+       ],
+       "x_m": [
+        164.74,
+        165.96
+       ],
+       "y_m": [
+        -11.43,
+        -10.55
+       ],
+       "length_ft": 4.0,
+       "breadth_ft": 2.9,
+       "floor_z_ft_at_centre_line": 6.5,
+       "floor_z_m": 1.98
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        540.8,
+        544.9
+       ],
+       "y_ft": [
+        34.5,
+        37.5
+       ],
+       "x_m": [
+        164.84,
+        166.09
+       ],
+       "y_m": [
+        10.52,
+        11.43
+       ],
+       "length_ft": 4.1,
+       "breadth_ft": 3.0,
+       "floor_z_ft_at_centre_line": 6.5,
+       "floor_z_m": 1.98
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        545.5,
+        -39.7
+       ],
+       "centre_m": [
+        166.27,
+        -12.1
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        540.1,
+        -39.8
+       ],
+       "centre_m": [
+        164.62,
+        -12.13
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        545.8,
+        39.6
+       ],
+       "centre_m": [
+        166.36,
+        12.07
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        540.4,
+        39.9
+       ],
+       "centre_m": [
+        164.71,
+        12.16
+       ]
+      }
+     ]
+    },
+    {
+     "id": "feed-pumps",
+     "what": "4 pairs of main feed pumps 14 by 28 in, 19 in steam cylinders",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "centre_ft": [
+        535.7,
+        -39.7
+       ],
+       "centre_m": [
+        163.28,
+        -12.1
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        530.4,
+        -39.7
+       ],
+       "centre_m": [
+        161.67,
+        -12.1
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        524.2,
+        -39.7
+       ],
+       "centre_m": [
+        159.78,
+        -12.1
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        518.8,
+        -39.8
+       ],
+       "centre_m": [
+        158.13,
+        -12.13
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        536.1,
+        39.5
+       ],
+       "centre_m": [
+        163.4,
+        12.04
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        530.9,
+        39.5
+       ],
+       "centre_m": [
+        161.82,
+        12.04
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        524.7,
+        39.5
+       ],
+       "centre_m": [
+        159.93,
+        12.04
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        519.5,
+        39.5
+       ],
+       "centre_m": [
+        158.34,
+        12.04
+       ]
+      }
+     ]
+    },
+    {
+     "id": "filters",
+     "what": "4 feed filters, two each side, 1,008 sq ft",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        517.2,
+        523.5
+       ],
+       "y_ft": [
+        -34.0,
+        -28.3
+       ],
+       "x_m": [
+        157.64,
+        159.56
+       ],
+       "y_m": [
+        -10.36,
+        -8.63
+       ],
+       "length_ft": 6.3,
+       "breadth_ft": 5.7,
+       "floor_z_ft_at_centre_line": 6.5,
+       "floor_z_m": 1.98
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        517.3,
+        523.7
+       ],
+       "y_ft": [
+        28.3,
+        34.0
+       ],
+       "x_m": [
+        157.67,
+        159.62
+       ],
+       "y_m": [
+        8.63,
+        10.36
+       ],
+       "length_ft": 6.4,
+       "breadth_ft": 5.7,
+       "floor_z_ft_at_centre_line": 6.5,
+       "floor_z_m": 1.98
+      }
+     ]
+    },
+    {
+     "id": "contact-heater",
+     "what": "direct contact heater high on the forward bulkhead on the centre line, about 5.7 ft diameter",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "P7",
+      "F53"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       516.8,
+       522.5
+      ],
+      "y_ft": [
+       -2.9,
+       2.9
+      ],
+      "x_m": [
+       157.51,
+       159.24
+      ],
+      "y_m": [
+       -0.87,
+       0.87
+      ],
+      "length_ft": 5.7,
+      "breadth_ft": 5.7,
+      "z_ft": [
+       54.6,
+       66.8
+      ],
+      "z_m": [
+       16.64,
+       20.36
+      ]
+     }
+    },
+    {
+     "id": "surface-heater",
+     "what": "surface heater on the forward bulkhead",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P7"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       518,
+       523.4
+      ],
+      "z_ft": [
+       20,
+       23.6
+      ],
+      "x_m": [
+       157.89,
+       159.53
+      ],
+      "z_m": [
+       6.1,
+       7.19
+      ]
+     }
+    },
+    {
+     "id": "feed-tanks",
+     "what": "feed tank each side, just abaft bulkhead L",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        587.2,
+        592.9
+       ],
+       "y_ft": [
+        -29.6,
+        -21.7
+       ],
+       "x_m": [
+        178.98,
+        180.72
+       ],
+       "y_m": [
+        -9.02,
+        -6.61
+       ],
+       "length_ft": 5.7,
+       "breadth_ft": 7.9,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        587.2,
+        592.9
+       ],
+       "y_ft": [
+        21.7,
+        29.7
+       ],
+       "x_m": [
+        178.98,
+        180.72
+       ],
+       "y_m": [
+        6.61,
+        9.05
+       ],
+       "length_ft": 5.7,
+       "breadth_ft": 8.0,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6
+      }
+     ]
+    },
+    {
+     "id": "evaporators",
+     "what": "3 evaporators starboard at the after end of the turbine room, 60 tons in 24 h each",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        633.2,
+        637.8
+       ],
+       "y_ft": [
+        19.6,
+        24.1
+       ],
+       "x_m": [
+        193.01,
+        194.39
+       ],
+       "y_m": [
+        5.96,
+        7.33
+       ],
+       "length_ft": 4.5,
+       "breadth_ft": 4.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        633.2,
+        637.8
+       ],
+       "y_ft": [
+        26.6,
+        31.1
+       ],
+       "x_m": [
+        193.01,
+        194.39
+       ],
+       "y_m": [
+        8.09,
+        9.46
+       ],
+       "length_ft": 4.5,
+       "breadth_ft": 4.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        633.2,
+        637.8
+       ],
+       "y_ft": [
+        32.6,
+        37.1
+       ],
+       "x_m": [
+        193.01,
+        194.39
+       ],
+       "y_m": [
+        9.95,
+        11.32
+       ],
+       "length_ft": 4.5,
+       "breadth_ft": 4.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6
+      }
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "auxiliaries",
+   "title": "Bilge, ballast and other pumps",
+   "items": [
+    {
+     "id": "capacity",
+     "what": "five pumps of 250 tons an hour and three of 150",
+     "conf": "A",
+     "src": [
+      "BOT"
+     ]
+    },
+    {
+     "id": "starboard",
+     "what": "six pumps and three small ones, starboard side of the engine room",
+     "conf": "B",
+     "src": [
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "centre_ft": [
+        578.8,
+        30.7
+       ],
+       "centre_m": [
+        176.42,
+        9.36
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        570.0,
+        30.7
+       ],
+       "centre_m": [
+        173.74,
+        9.36
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        562.2,
+        29.6
+       ],
+       "centre_m": [
+        171.36,
+        9.02
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        549.8,
+        30.8
+       ],
+       "centre_m": [
+        167.58,
+        9.39
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        578.9,
+        38.6
+       ],
+       "centre_m": [
+        176.45,
+        11.77
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        569.9,
+        38.7
+       ],
+       "centre_m": [
+        173.71,
+        11.8
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        537.8,
+        30.4
+       ],
+       "centre_m": [
+        163.92,
+        9.27
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        534.7,
+        30.4
+       ],
+       "centre_m": [
+        162.98,
+        9.27
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        531.7,
+        30.4
+       ],
+       "centre_m": [
+        162.06,
+        9.27
+       ]
+      }
+     ]
+    },
+    {
+     "id": "port",
+     "what": "three pumps, port side",
+     "conf": "B",
+     "src": [
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "centre_ft": [
+        545.9,
+        -29.7
+       ],
+       "centre_m": [
+        166.39,
+        -9.05
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        531.9,
+        -29.6
+       ],
+       "centre_m": [
+        162.12,
+        -9.02
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        566.1,
+        -41.2
+       ],
+       "centre_m": [
+        172.55,
+        -12.56
+       ]
+      }
+     ]
+    },
+    {
+     "id": "turbine-room",
+     "what": "four pumps in the turbine room",
+     "conf": "B",
+     "src": [
+      "P8"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "centre_ft": [
+        598.6,
+        -28.5
+       ],
+       "centre_m": [
+        182.45,
+        -8.69
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        598.5,
+        -22.5
+       ],
+       "centre_m": [
+        182.42,
+        -6.86
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        598.6,
+        22.6
+       ],
+       "centre_m": [
+        182.45,
+        6.89
+       ]
+      },
+      {
+       "deck": "T",
+       "centre_ft": [
+        598.6,
+        28.6
+       ],
+       "centre_m": [
+        182.45,
+        8.72
+       ]
+      }
+     ]
+    },
+    {
+     "id": "duty",
+     "what": "which drawn pump has which duty",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "engine room pump list by Harland and Wolff"
+    },
+    {
+     "id": "engine-fans",
+     "what": "ventilating fans for the engine rooms: SB four of 30 in, BoT six",
+     "conf": "D",
+     "src": [
+      "SB",
+      "BOT"
+     ],
+     "settle": "Titanic ventilation list; BoT is the Titanic source and six is used"
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "refrigeration",
+   "title": "Refrigerating plant",
+   "items": [
+    {
+     "id": "machine-fwd",
+     "what": "duplex CO2 machine by J and E Hall",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F53"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       550.6,
+       564.3
+      ],
+      "y_ft": [
+       -37.3,
+       -29.9
+      ],
+      "x_m": [
+       167.82,
+       172.0
+      ],
+      "y_m": [
+       -11.37,
+       -9.11
+      ],
+      "length_ft": 13.7,
+      "breadth_ft": 7.4,
+      "z_ft": [
+       12,
+       19
+      ],
+      "z_m": [
+       3.66,
+       5.79
+      ]
+     }
+    },
+    {
+     "id": "machine-aft",
+     "what": "duplex CO2 machine by J and E Hall",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F53"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       567.4,
+       580.8
+      ],
+      "y_ft": [
+       -36.9,
+       -29.5
+      ],
+      "x_m": [
+       172.94,
+       177.03
+      ],
+      "y_m": [
+       -11.25,
+       -8.99
+      ],
+      "length_ft": 13.4,
+      "breadth_ft": 7.4,
+      "z_ft": [
+       12,
+       19
+      ],
+      "z_m": [
+       3.66,
+       5.79
+      ]
+     }
+    },
+    {
+     "id": "evaporators",
+     "what": "CO2 evaporators and brine pumps on the orlop above, port",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       549.3,
+       578.4
+      ],
+      "y_ft": [
+       -45.9,
+       -29.2
+      ],
+      "x_m": [
+       167.43,
+       176.3
+      ],
+      "y_m": [
+       -13.99,
+       -8.9
+      ],
+      "length_ft": 29.1,
+      "breadth_ft": 16.7,
+      "floor_z_ft_at_centre_line": 21.53,
+      "floor_z_m": 6.56,
+      "partition_ids": [
+       "O-120",
+       "O-122"
+      ]
+     }
+    },
+    {
+     "id": "brine-tanks",
+     "what": "brine tanks on G deck port",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "G",
+      "x_ft": [
+       549.1,
+       564.2
+      ],
+      "y_ft": [
+       -44.2,
+       -38.7
+      ],
+      "x_m": [
+       167.37,
+       171.97
+      ],
+      "y_m": [
+       -13.47,
+       -11.8
+      ],
+      "length_ft": 15.1,
+      "breadth_ft": 5.5,
+      "floor_z_ft_at_centre_line": 29.47,
+      "floor_z_m": 8.98,
+      "partition_ids": [
+       "G-59"
+      ]
+     }
+    },
+    {
+     "id": "ice",
+     "what": "ice making machine on G deck",
+     "conf": "B",
+     "src": [
+      "GA"
+     ],
+     "box": {
+      "deck": "G",
+      "x_ft": [
+       642.9,
+       659.6
+      ],
+      "y_ft": [
+       -24.9,
+       -16.6
+      ],
+      "x_m": [
+       195.96,
+       201.05
+      ],
+      "y_m": [
+       -7.59,
+       -5.06
+      ],
+      "length_ft": 16.7,
+      "breadth_ft": 8.3,
+      "floor_z_ft_at_centre_line": 30.4,
+      "floor_z_m": 9.27,
+      "partition_ids": [
+       "G-92"
+      ]
+     }
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "workshop",
+   "title": "Engineers workshop and store",
+   "items": [
+    {
+     "id": "workshop",
+     "what": "workshop on a flat above the floor, starboard side of the engine room",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "stores",
+     "what": "engineers stores each side, G deck",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": {
+      "deck": "G",
+      "x_ft": [
+       515.7,
+       535.1
+      ],
+      "y_ft": [
+       -44.3,
+       46.1
+      ],
+      "x_m": [
+       157.19,
+       163.1
+      ],
+      "y_m": [
+       -13.5,
+       14.05
+      ],
+      "length_ft": 19.4,
+      "breadth_ft": 90.4,
+      "floor_z_ft_at_centre_line": 29.27,
+      "floor_z_m": 8.92,
+      "partition_ids": [
+       "G-54",
+       "G-55"
+      ]
+     }
+    },
+    {
+     "id": "tools",
+     "what": "machine tools and their places",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "workshop outfit list"
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "electric",
+   "title": "Electric engine room and emergency sets",
+   "items": [
+    {
+     "id": "room",
+     "what": "about 63 ft long and 24 ft high, bulkhead M to N",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       642,
+       705
+      ],
+      "y_ft": [
+       -20,
+       20
+      ],
+      "x_m": [
+       195.68,
+       214.88
+      ],
+      "y_m": [
+       -6.1,
+       6.1
+      ],
+      "length_ft": 63,
+      "breadth_ft": 40,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "dynamo-1",
+     "what": "400 kW main set, 100 V, engine 17, 20 and 20 by 13 in, 580 HP, 325 rpm; 4,000 A",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       676,
+       696
+      ],
+      "y_ft": [
+       5,
+       14
+      ],
+      "x_m": [
+       206.04,
+       212.14
+      ],
+      "y_m": [
+       1.52,
+       4.27
+      ],
+      "length_ft": 20,
+      "breadth_ft": 9,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "dynamo-2",
+     "what": "400 kW main set, 100 V, engine 17, 20 and 20 by 13 in, 580 HP, 325 rpm; 4,000 A",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       648,
+       667
+      ],
+      "y_ft": [
+       5,
+       14
+      ],
+      "x_m": [
+       197.51,
+       203.3
+      ],
+      "y_m": [
+       1.52,
+       4.27
+      ],
+      "length_ft": 19,
+      "breadth_ft": 9,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "dynamo-3",
+     "what": "400 kW main set, 100 V, engine 17, 20 and 20 by 13 in, 580 HP, 325 rpm; 4,000 A",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       648,
+       667
+      ],
+      "y_ft": [
+       -14,
+       -5
+      ],
+      "x_m": [
+       197.51,
+       203.3
+      ],
+      "y_m": [
+       -4.27,
+       -1.52
+      ],
+      "length_ft": 19,
+      "breadth_ft": 9,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "dynamo-4",
+     "what": "400 kW main set, 100 V, engine 17, 20 and 20 by 13 in, 580 HP, 325 rpm; 4,000 A",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "T",
+      "x_ft": [
+       676,
+       696
+      ],
+      "y_ft": [
+       -14,
+       -5
+      ],
+      "x_m": [
+       206.04,
+       212.14
+      ],
+      "y_m": [
+       -4.27,
+       -1.52
+      ],
+      "length_ft": 20,
+      "breadth_ft": 9,
+      "floor_z_ft_at_centre_line": 5.25,
+      "floor_z_m": 1.6
+     }
+    },
+    {
+     "id": "dynamo-numbers",
+     "what": "numbers 1 to 4 printed on Fig 122, side assignment not proved",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "compare Fig 122 orientation with Plate V at full scale"
+    },
+    {
+     "id": "switchboard",
+     "what": "gallery at the forward end at orlop level; feeder board 25 slate panels, 48 cables",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "O",
+      "x_ft": [
+       638.0,
+       652.2
+      ],
+      "y_ft": [
+       -20.1,
+       24.9
+      ],
+      "x_m": [
+       194.46,
+       198.79
+      ],
+      "y_m": [
+       -6.13,
+       7.59
+      ],
+      "length_ft": 14.2,
+      "breadth_ft": 45.0,
+      "floor_z_ft_at_centre_line": 22.33,
+      "floor_z_m": 6.81,
+      "partition_ids": [
+       "O-145",
+       "O-146"
+      ]
+     }
+    },
+    {
+     "id": "emergency",
+     "what": "two 30 kW sets on a flat in the turbine casing at D deck, engines 9 and 12 by 5 in, 380 rpm",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "SB",
+      "P7",
+      "F51"
+     ],
+     "box": [
+      {
+       "deck": "D",
+       "x_ft": [
+        603.5,
+        611.9
+       ],
+       "y_ft": [
+        -8,
+        -4
+       ],
+       "x_m": [
+        183.95,
+        186.51
+       ],
+       "y_m": [
+        -2.44,
+        -1.22
+       ],
+       "length_ft": 8.4,
+       "breadth_ft": 4,
+       "floor_z_ft_at_centre_line": 55.41,
+       "floor_z_m": 16.89
+      },
+      {
+       "deck": "D",
+       "x_ft": [
+        603.5,
+        611.9
+       ],
+       "y_ft": [
+        4,
+        8
+       ],
+       "x_m": [
+        183.95,
+        186.51
+       ],
+       "y_m": [
+        1.22,
+        2.44
+       ],
+       "length_ft": 8.4,
+       "breadth_ft": 4,
+       "floor_z_ft_at_centre_line": 55.41,
+       "floor_z_m": 16.89
+      }
+     ]
+    },
+    {
+     "id": "fresh-water",
+     "what": "three fresh water tanks each side of the room",
+     "conf": "B",
+     "src": [
+      "GA",
+      "SB"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        638,
+        704
+       ],
+       "y_ft": [
+        -38,
+        -20
+       ],
+       "x_m": [
+        194.46,
+        214.58
+       ],
+       "y_m": [
+        -11.58,
+        -6.1
+       ],
+       "length_ft": 66,
+       "breadth_ft": 18,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        638,
+        704
+       ],
+       "y_ft": [
+        20,
+        38
+       ],
+       "x_m": [
+        194.46,
+        214.58
+       ],
+       "y_m": [
+        6.1,
+        11.58
+       ],
+       "length_ft": 66,
+       "breadth_ft": 18,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6
+      }
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-303.jpg",
+     "ship": "Olympic or shared drawing"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "shafts",
+   "title": "Shafting, tunnels and propellers",
+   "items": [
+    {
+     "id": "wing",
+     "what": "line shaft 26.5 in, tail shaft 28.5 in with 12 in bore; axis from Y 16.6 at the engines to 17.2 in the turbine room and 19.5 (39 ft between centres) at the after brackets",
+     "conf": "B",
+     "src": [
+      "SB",
+      "P8",
+      "F51"
+     ]
+    },
+    {
+     "id": "centre",
+     "what": "turbine shaft 20.5 in, tail 22.5 in with 10 in bore, 11 plummer blocks",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "tunnels",
+     "what": "three tunnels from bulkhead N to O and beyond, doors at N",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "GA"
+     ],
+     "box": [
+      {
+       "deck": "T",
+       "x_ft": [
+        704.8,
+        820.2
+       ],
+       "y_ft": [
+        -28.2,
+        27.9
+       ],
+       "x_m": [
+        214.82,
+        250.0
+       ],
+       "y_m": [
+        -8.6,
+        8.5
+       ],
+       "length_ft": 115.4,
+       "breadth_ft": 56.1,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_ids": [
+        "T-226"
+       ]
+      },
+      {
+       "deck": "T",
+       "x_ft": [
+        704.9,
+        758.4
+       ],
+       "y_ft": [
+        -11.4,
+        12.1
+       ],
+       "x_m": [
+        214.85,
+        231.16
+       ],
+       "y_m": [
+        -3.47,
+        3.69
+       ],
+       "length_ft": 53.5,
+       "breadth_ft": 23.5,
+       "floor_z_ft_at_centre_line": 5.25,
+       "floor_z_m": 1.6,
+       "partition_ids": [
+        "T-227"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "screws",
+     "what": "wing screws at about X 823, centre at about X 841",
+     "conf": "B",
+     "src": [
+      "GA"
+     ]
+    },
+    {
+     "id": "centre-screw",
+     "what": "Titanic centre propeller: SB gives 4 blades 16 ft 6 in, the builder notebook quoted by Chirnside 3 blades 17 ft",
+     "conf": "C",
+     "src": [
+      "SB"
+     ],
+     "settle": "excavation of the buried propeller; exterior worker decides",
+     "note": "text in refs/exterior/trma/propdossier.txt, fetched by exterior"
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "steering",
+   "title": "Steering gear, C deck under the poop",
+   "items": [
+    {
+     "id": "engines",
+     "what": "two three-cylinder engines 17 by 18 in, 100 lb, one working and one spare, on sliding beds",
+     "conf": "A",
+     "src": [
+      "BOT",
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       818,
+       836
+      ],
+      "y_ft": [
+       -22,
+       22
+      ],
+      "x_m": [
+       249.33,
+       254.81
+      ],
+      "y_m": [
+       -6.71,
+       6.71
+      ],
+      "length_ft": 18,
+      "breadth_ft": 44,
+      "floor_z_ft_at_centre_line": 68.56,
+      "floor_z_m": 20.9,
+      "partition_ids": [
+       "C-X2"
+      ]
+     }
+    },
+    {
+     "id": "quadrant",
+     "what": "Wilson-Pirrie spring quadrant and spare tiller on the rudder stock",
+     "conf": "B",
+     "src": [
+      "SB",
+      "GA"
+     ],
+     "box": {
+      "deck": "C",
+      "x_ft": [
+       841.4,
+       853.9
+      ],
+      "y_ft": [
+       -10.1,
+       -0.1
+      ],
+      "x_m": [
+       256.46,
+       260.27
+      ],
+      "y_m": [
+       -3.08,
+       -0.03
+      ],
+      "length_ft": 12.5,
+      "breadth_ft": 10.0,
+      "floor_z_ft_at_centre_line": 68.94,
+      "floor_z_m": 21.01,
+      "partition_ids": [
+       "C-403"
+      ]
+     }
+    },
+    {
+     "id": "gears",
+     "what": "Citroen helical gears, spur wheels 14.5 and 69.5 in with 18 and 87 teeth, bevels 5 ft 10.5 in and 2 ft 0.5 in with 55 and 19 teeth, spur face 9.5 in",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "id": "colours",
+     "what": "engine frames dark with bright rods",
+     "conf": "D",
+     "src": [
+      "INF"
+     ],
+     "settle": "service photograph"
+    },
+    {
+     "id": "rudder",
+     "what": "78 ft 8 in by 15 ft 3 in, stock 23.5 in",
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "refs/below/figs/p-316.jpg",
+     "ship": "Olympic or shared drawing"
+    },
+    {
+     "file": "refs/below/figs/p-329.jpg",
+     "ship": "Olympic, lettered on the engine"
+    }
+   ],
+   "titanic_differences": [],
+   "gaps": []
+  },
+  {
+   "id": "wreck",
+   "title": "Machinery on the wreck",
+   "items": [
+    {
+     "id": "br1",
+     "what": "the five single-ended boilers of room 1 lie loose near the stern",
+     "conf": "C",
+     "src": [
+      "WPW"
+     ]
+    },
+    {
+     "id": "others",
+     "what": "the 24 double-ended boilers are believed to be inside the bow section",
+     "conf": "C",
+     "src": [
+      "WPW"
+     ]
+    }
+   ],
+   "photos": [],
+   "titanic_differences": [],
+   "gaps": []
+  }
+ ],
+ "sources": {
+  "BOT": "British Wreck Commissioner report 1912, description of the ship (Titanic), refs/exterior/text/accomo.txt and refs/below/inquiry/",
+  "BOTQ": "British Wreck Commissioner inquiry 1912, evidence, refs/below/inquiry/BritishInquiry.txt",
+  "F44": "The Shipbuilder June 1911, Fig 44, section through boiler rooms 1 and 2, refs/below/sections/fig44-boiler-rooms-1-2.json, fit 0.5 ft",
+  "F51": "The Shipbuilder June 1911, Fig 51, section through turbine room, refs/below/sections/fig51-turbine-room.json, fit 0.6 ft",
+  "F53": "The Shipbuilder June 1911, Fig 53, section through reciprocating engine room, refs/below/sections/fig53-reciprocating-engine-room.json, fit 0.4 ft",
+  "GA": "The Shipbuilder June 1911, Plates III to V, one general arrangement for both ships, read through refs/below/plans/PLAN-<deck>.png. X error 0.8 ft on T, O, G, F, E and 1.5 ft above, Y 0.5 ft",
+  "INF": "Inference by the below worker",
+  "P6": "The Shipbuilder June 1911, Plate VI, boiler rooms 1 and 2, refs/below/sections/plate6-boiler-rooms-1-2.json, fit 0.4 ft",
+  "P7": "The Shipbuilder June 1911, Plate VII, elevation of engine rooms, refs/below/sections/plate7-engine-elevation.json, fit 0.7 ft",
+  "P8": "The Shipbuilder June 1911, Plate VIII, plan of engine rooms, refs/below/sections/plate8-engine-plan.json, fit 0.4 ft",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic, refs/below/shipbuilder/",
+  "WPW": "Wikipedia, Wreck of the Titanic, read 2026-12-30, refs/below/web/wreck.txt (secondary, cites Ballard, Lynch and others)"
+ }
+}

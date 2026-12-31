@@ -1,0 +1,995 @@
+{
+ "room": "verandah-cafe",
+ "title": "Verandah Cafe and Palm Court, port and starboard",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "port": {
+   "deck": "A",
+   "x_ft": [
+    637.6,
+    667.9
+   ],
+   "y_ft": [
+    -35.2,
+    -9.8
+   ],
+   "x_m": [
+    194.34,
+    203.58
+   ],
+   "y_m": [
+    -10.73,
+    -2.99
+   ],
+   "length_ft": 30.3,
+   "breadth_ft": 25.4,
+   "floor_z_ft_at_centre_line": 84.14,
+   "floor_z_m": 25.65
+  },
+  "starboard": {
+   "deck": "A",
+   "x_ft": [
+    637.6,
+    667.9
+   ],
+   "y_ft": [
+    10.4,
+    35.4
+   ],
+   "x_m": [
+    194.34,
+    203.58
+   ],
+   "y_m": [
+    3.17,
+    10.79
+   ],
+   "length_ft": 30.3,
+   "breadth_ft": 25.0,
+   "floor_z_ft_at_centre_line": 84.14,
+   "floor_z_m": 25.65
+  }
+ },
+ "geometry": [
+  {
+   "id": "outline-port",
+   "what": "port room",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "points": [
+    [
+     666.9,
+     -32.1
+    ],
+    [
+     662.1,
+     -32.1
+    ],
+    [
+     658.2,
+     -36.1
+    ],
+    [
+     646.2,
+     -36.1
+    ],
+    [
+     642.0,
+     -32.2
+    ],
+    [
+     637.6,
+     -32.2
+    ],
+    [
+     637.6,
+     -10.8
+    ],
+    [
+     666.9,
+     -10.7
+    ]
+   ]
+  },
+  {
+   "id": "outline-starboard",
+   "what": "starboard room",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "points": [
+    [
+     666.9,
+     10.2
+    ],
+    [
+     666.9,
+     31.5
+    ],
+    [
+     661.7,
+     31.5
+    ],
+    [
+     657.3,
+     36.0
+    ],
+    [
+     645.7,
+     35.9
+    ],
+    [
+     641.8,
+     31.7
+    ],
+    [
+     637.6,
+     31.7
+    ],
+    [
+     637.6,
+     10.1
+    ]
+   ]
+  },
+  {
+   "id": "size",
+   "what": "30 x 25 ft each",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "aft-openings",
+   "what": "one open way aft from each room to the promenade, about 9 ft wide",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "port": [
+    [
+     666.9,
+     -25.1
+    ],
+    [
+     666.9,
+     -17.2
+    ]
+   ],
+   "starboard": [
+    [
+     666.9,
+     16.2
+    ],
+    [
+     666.9,
+     25.6
+    ]
+   ]
+  },
+  {
+   "id": "revolving-door",
+   "what": "port room only, to the smoking room",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "mirrors",
+   "what": "arched panels on the inner wall that reflect the room, so mirrors, in the same frames as the windows",
+   "conf": "B",
+   "src": [
+    "VERO"
+   ]
+  },
+  {
+   "id": "wall-globes",
+   "what": "wall brackets with clusters of round globes on the trellis piers",
+   "conf": "B",
+   "src": [
+    "VERO"
+   ]
+  },
+  {
+   "id": "ceiling-bulbs",
+   "what": "round bulbs on short metal fittings in rows along the white beamed ceiling",
+   "conf": "B",
+   "src": [
+    "VERO"
+   ]
+  },
+  {
+   "id": "floor-check",
+   "what": "square floor tiles, light and dark, laid as a chequer",
+   "conf": "B",
+   "src": [
+    "VERO"
+   ]
+  },
+  {
+   "id": "style",
+   "what": "Louis Seize treillage",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "trellis",
+   "what": "green painted trellis over the walls and window arches, ivy and climbing plants trained on it",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "windows",
+   "what": "tall arched windows with an oval and two half circles in the head, two casements below",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "checkered tiles laid square, light and dark, about 1.5 ft",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "floor-colour",
+   "what": "light brown and beige",
+   "conf": "D",
+   "src": [
+    "WFC",
+    "BRY"
+   ],
+   "conflict": "Bryant gives orange and white. The two secondary sources cannot both be right, so neither is accepted.",
+   "settle": "Wreck stills or a recovered tile"
+  },
+  {
+   "id": "ceiling",
+   "what": "white plaster with plain beams",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "furniture",
+   "what": "white or pale wicker chairs and settees, round wicker tables with pale tops",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "pendants",
+   "what": "small ceiling pendants on a wide grid, about 16 in view",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "brackets",
+   "what": "three light flower brackets between the windows",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "furniture": {
+  "port": [
+   {
+    "id": "verandah_port-001",
+    "type": "settee",
+    "x_ft": 652.4,
+    "y_ft": -34.3,
+    "x_m": 198.85,
+    "y_m": -10.44,
+    "size_fore_aft_ft": 5.6,
+    "size_athwart_ft": 1.6,
+    "seats": 0,
+    "px": [
+     335,
+     201
+    ]
+   },
+   {
+    "id": "verandah_port-002",
+    "type": "settee",
+    "x_ft": 639.6,
+    "y_ft": -24.0,
+    "x_m": 194.96,
+    "y_m": -7.31,
+    "size_fore_aft_ft": 1.8,
+    "size_athwart_ft": 5.5,
+    "seats": 0,
+    "px": [
+     461,
+     301
+    ]
+   },
+   {
+    "id": "verandah_port-003",
+    "type": "rectangular table",
+    "x_ft": 652.3,
+    "y_ft": -32.0,
+    "x_m": 198.83,
+    "y_m": -9.76,
+    "size_fore_aft_ft": 3.2,
+    "size_athwart_ft": 1.6,
+    "seats": 1,
+    "px": [
+     336,
+     222
+    ]
+   },
+   {
+    "id": "verandah_port-004",
+    "type": "rectangular table",
+    "x_ft": 641.7,
+    "y_ft": -23.9,
+    "x_m": 195.6,
+    "y_m": -7.28,
+    "size_fore_aft_ft": 1.2,
+    "size_athwart_ft": 2.5,
+    "seats": 2,
+    "px": [
+     441,
+     302
+    ]
+   },
+   {
+    "id": "verandah_port-005",
+    "type": "round table",
+    "x_ft": 657.0,
+    "y_ft": -25.1,
+    "x_m": 200.24,
+    "y_m": -7.64,
+    "size_fore_aft_ft": 2.8,
+    "size_athwart_ft": 2.9,
+    "seats": 4,
+    "px": [
+     290,
+     290
+    ]
+   },
+   {
+    "id": "verandah_port-006",
+    "type": "round table",
+    "x_ft": 649.4,
+    "y_ft": -25.1,
+    "x_m": 197.95,
+    "y_m": -7.65,
+    "size_fore_aft_ft": 2.8,
+    "size_athwart_ft": 2.9,
+    "seats": 4,
+    "px": [
+     364,
+     290
+    ]
+   },
+   {
+    "id": "verandah_port-007",
+    "type": "square table",
+    "x_ft": 658.0,
+    "y_ft": -12.3,
+    "x_m": 200.56,
+    "y_m": -3.74,
+    "size_fore_aft_ft": 1.9,
+    "size_athwart_ft": 1.8,
+    "seats": 3,
+    "px": [
+     279,
+     415
+    ]
+   },
+   {
+    "id": "verandah_port-008",
+    "type": "square table",
+    "x_ft": 649.4,
+    "y_ft": -12.3,
+    "x_m": 197.95,
+    "y_m": -3.74,
+    "size_fore_aft_ft": 1.9,
+    "size_athwart_ft": 1.8,
+    "seats": 3,
+    "px": [
+     364,
+     415
+    ]
+   },
+   {
+    "id": "verandah_port-009",
+    "type": "side table",
+    "x_ft": 640.4,
+    "y_ft": -11.7,
+    "x_m": 195.2,
+    "y_m": -3.56,
+    "size_fore_aft_ft": 1.8,
+    "size_athwart_ft": 1.3,
+    "seats": 0,
+    "px": [
+     454,
+     421
+    ]
+   },
+   {
+    "id": "verandah_port-010",
+    "type": "armchair",
+    "x_ft": 665.3,
+    "y_ft": -30.2,
+    "x_m": 202.77,
+    "y_m": -9.21,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     207,
+     240
+    ]
+   },
+   {
+    "id": "verandah_port-011",
+    "type": "armchair",
+    "x_ft": 660.6,
+    "y_ft": -31.4,
+    "x_m": 201.36,
+    "y_m": -9.57,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     253,
+     228
+    ]
+   },
+   {
+    "id": "verandah_port-012",
+    "type": "armchair",
+    "x_ft": 657.0,
+    "y_ft": -34.0,
+    "x_m": 200.27,
+    "y_m": -10.36,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     289,
+     203
+    ]
+   },
+   {
+    "id": "verandah_port-013",
+    "type": "armchair",
+    "x_ft": 647.3,
+    "y_ft": -33.8,
+    "x_m": 197.31,
+    "y_m": -10.31,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     385,
+     205
+    ]
+   },
+   {
+    "id": "verandah_port-014",
+    "type": "armchair",
+    "x_ft": 644.2,
+    "y_ft": -31.7,
+    "x_m": 196.35,
+    "y_m": -9.66,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     416,
+     226
+    ]
+   },
+   {
+    "id": "verandah_port-015",
+    "type": "armchair",
+    "x_ft": 639.6,
+    "y_ft": -30.4,
+    "x_m": 194.96,
+    "y_m": -9.26,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     461,
+     239
+    ]
+   },
+   {
+    "id": "verandah_port-016",
+    "type": "armchair",
+    "x_ft": 665.3,
+    "y_ft": -26.6,
+    "x_m": 202.77,
+    "y_m": -8.1,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     207,
+     275
+    ]
+   },
+   {
+    "id": "verandah_port-017",
+    "type": "armchair",
+    "x_ft": 665.3,
+    "y_ft": -15.4,
+    "x_m": 202.77,
+    "y_m": -4.71,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     207,
+     383
+    ]
+   },
+   {
+    "id": "verandah_port-018",
+    "type": "armchair",
+    "x_ft": 665.3,
+    "y_ft": -12.1,
+    "x_m": 202.77,
+    "y_m": -3.68,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     207,
+     416
+    ]
+   }
+  ],
+  "starboard": [
+   {
+    "id": "verandah_starboard-001",
+    "type": "settee",
+    "x_ft": 651.8,
+    "y_ft": 34.1,
+    "x_m": 198.67,
+    "y_m": 10.39,
+    "size_fore_aft_ft": 5.6,
+    "size_athwart_ft": 1.6,
+    "seats": 0,
+    "px": [
+     341,
+     866
+    ]
+   },
+   {
+    "id": "verandah_starboard-002",
+    "type": "rectangular table",
+    "x_ft": 652.0,
+    "y_ft": 31.9,
+    "x_m": 198.72,
+    "y_m": 9.71,
+    "size_fore_aft_ft": 3.0,
+    "size_athwart_ft": 1.4,
+    "seats": 1,
+    "px": [
+     339,
+     844
+    ]
+   },
+   {
+    "id": "verandah_starboard-003",
+    "type": "round table",
+    "x_ft": 652.1,
+    "y_ft": 17.3,
+    "x_m": 198.75,
+    "y_m": 5.26,
+    "size_fore_aft_ft": 2.8,
+    "size_athwart_ft": 2.9,
+    "seats": 4,
+    "px": [
+     338,
+     702
+    ]
+   },
+   {
+    "id": "verandah_starboard-004",
+    "type": "round table",
+    "x_ft": 657.0,
+    "y_ft": 25.6,
+    "x_m": 200.24,
+    "y_m": 7.79,
+    "size_fore_aft_ft": 2.8,
+    "size_athwart_ft": 2.9,
+    "seats": 4,
+    "px": [
+     290,
+     783
+    ]
+   },
+   {
+    "id": "verandah_starboard-005",
+    "type": "round table",
+    "x_ft": 647.7,
+    "y_ft": 25.4,
+    "x_m": 197.41,
+    "y_m": 7.73,
+    "size_fore_aft_ft": 2.8,
+    "size_athwart_ft": 2.9,
+    "seats": 4,
+    "px": [
+     382,
+     781
+    ]
+   },
+   {
+    "id": "verandah_starboard-006",
+    "type": "square table",
+    "x_ft": 658.1,
+    "y_ft": 12.1,
+    "x_m": 200.59,
+    "y_m": 3.69,
+    "size_fore_aft_ft": 2.1,
+    "size_athwart_ft": 2.1,
+    "seats": 3,
+    "px": [
+     279,
+     652
+    ]
+   },
+   {
+    "id": "verandah_starboard-007",
+    "type": "square table",
+    "x_ft": 646.7,
+    "y_ft": 12.1,
+    "x_m": 197.12,
+    "y_m": 3.69,
+    "size_fore_aft_ft": 2.1,
+    "size_athwart_ft": 2.1,
+    "seats": 3,
+    "px": [
+     391,
+     652
+    ]
+   },
+   {
+    "id": "verandah_starboard-008",
+    "type": "square table",
+    "x_ft": 639.8,
+    "y_ft": 18.3,
+    "x_m": 195.01,
+    "y_m": 5.58,
+    "size_fore_aft_ft": 2.1,
+    "size_athwart_ft": 2.1,
+    "seats": 3,
+    "px": [
+     460,
+     713
+    ]
+   },
+   {
+    "id": "verandah_starboard-009",
+    "type": "square table",
+    "x_ft": 639.8,
+    "y_ft": 27.7,
+    "x_m": 195.01,
+    "y_m": 8.45,
+    "size_fore_aft_ft": 2.1,
+    "size_athwart_ft": 2.1,
+    "seats": 3,
+    "px": [
+     460,
+     805
+    ]
+   },
+   {
+    "id": "verandah_starboard-010",
+    "type": "armchair",
+    "x_ft": 665.0,
+    "y_ft": 11.8,
+    "x_m": 202.69,
+    "y_m": 3.59,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     210,
+     649
+    ]
+   },
+   {
+    "id": "verandah_starboard-011",
+    "type": "armchair",
+    "x_ft": 665.0,
+    "y_ft": 15.4,
+    "x_m": 202.69,
+    "y_m": 4.7,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     210,
+     684
+    ]
+   },
+   {
+    "id": "verandah_starboard-012",
+    "type": "armchair",
+    "x_ft": 665.1,
+    "y_ft": 26.2,
+    "x_m": 202.72,
+    "y_m": 7.99,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     209,
+     789
+    ]
+   },
+   {
+    "id": "verandah_starboard-013",
+    "type": "armchair",
+    "x_ft": 665.1,
+    "y_ft": 29.6,
+    "x_m": 202.72,
+    "y_m": 9.02,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     209,
+     822
+    ]
+   },
+   {
+    "id": "verandah_starboard-014",
+    "type": "armchair",
+    "x_ft": 660.0,
+    "y_ft": 31.0,
+    "x_m": 201.17,
+    "y_m": 9.45,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     259,
+     836
+    ]
+   },
+   {
+    "id": "verandah_starboard-015",
+    "type": "armchair",
+    "x_ft": 656.3,
+    "y_ft": 33.8,
+    "x_m": 200.03,
+    "y_m": 10.31,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     297,
+     864
+    ]
+   },
+   {
+    "id": "verandah_starboard-016",
+    "type": "armchair",
+    "x_ft": 647.2,
+    "y_ft": 33.6,
+    "x_m": 197.25,
+    "y_m": 10.25,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     387,
+     862
+    ]
+   },
+   {
+    "id": "verandah_starboard-017",
+    "type": "armchair",
+    "x_ft": 643.0,
+    "y_ft": 30.7,
+    "x_m": 195.97,
+    "y_m": 9.35,
+    "size_fore_aft_ft": 1.4,
+    "size_athwart_ft": 1.4,
+    "seats": 0,
+    "px": [
+     428,
+     833
+    ]
+   }
+  ]
+ },
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-275.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-274.jpg",
+   "ship": "class plan"
+  }
+ ],
+ "grids": {
+  "plan": {
+   "cal": "refs/rooms/cal/verandah-plan.json",
+   "image": "refs/rooms/grids/verandah-plan.png",
+   "error": {
+    "rms_fit_ft": 0.065,
+    "max_fit_ft": 0.065,
+    "rms_check_ft": 1.349,
+    "max_check_ft": 1.619,
+    "n_fit": 4,
+    "n_check": 4
+   },
+   "cells": {
+    "ROOM-verandah/PLAN/A2": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/A3": [
+     "settee",
+     "rectangular table (2 seats)"
+    ],
+    "ROOM-verandah/PLAN/A6": [
+     "side table"
+    ],
+    "ROOM-verandah/PLAN/A12": [
+     "square table (3 seats)"
+    ],
+    "ROOM-verandah/PLAN/A14": [
+     "square table (3 seats)"
+    ],
+    "ROOM-verandah/PLAN/B2": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/B10": [
+     "square table (3 seats)"
+    ],
+    "ROOM-verandah/PLAN/B14": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/C1": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/C3": [
+     "round table (4 seats)"
+    ],
+    "ROOM-verandah/PLAN/C6": [
+     "square table (3 seats)"
+    ],
+    "ROOM-verandah/PLAN/C13": [
+     "round table (4 seats)"
+    ],
+    "ROOM-verandah/PLAN/C15": [
+     "settee",
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/D1": [
+     "settee"
+    ],
+    "ROOM-verandah/PLAN/D2": [
+     "rectangular table (1 seats)"
+    ],
+    "ROOM-verandah/PLAN/D11": [
+     "round table (4 seats)"
+    ],
+    "ROOM-verandah/PLAN/D14": [
+     "rectangular table (1 seats)"
+    ],
+    "ROOM-verandah/PLAN/D15": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/E1": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/E2": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/E3": [
+     "round table (4 seats)"
+    ],
+    "ROOM-verandah/PLAN/E6": [
+     "square table (3 seats)"
+    ],
+    "ROOM-verandah/PLAN/E10": [
+     "square table (3 seats)"
+    ],
+    "ROOM-verandah/PLAN/E13": [
+     "round table (4 seats)"
+    ],
+    "ROOM-verandah/PLAN/E14": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/F2": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/F3": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/F5": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/F6": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/F10": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/F11": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/F13": [
+     "armchair"
+    ],
+    "ROOM-verandah/PLAN/F14": [
+     "armchair"
+    ]
+   }
+  },
+  "photo": {
+   "cal": "refs/rooms/cal/verandah-elev.json",
+   "image": "refs/rooms/grids/verandah-elev.png",
+   "error": {
+    "rms_fit_ft": 0.0,
+    "max_fit_ft": 0.0,
+    "rms_check_ft": 2.35,
+    "max_check_ft": 3.084,
+    "n_fit": 3,
+    "n_check": 2
+   },
+   "note": "Approximate wall grid. The caption only says \"one of the verandahs\". The port side is assumed because a dark doorway stands beyond the bay. Floor line hidden, set from the scale. Image is sb-275.jpg cropped to [70, 185, 1330, 940] and enlarged 1.25x.",
+   "cells": {
+    "ROOM-verandah/ELEV-port/A4": [
+     "angled bay window"
+    ],
+    "ROOM-verandah/ELEV-port/B5": [
+     "arched window on the flat of the bay, forward"
+    ],
+    "ROOM-verandah/ELEV-port/C4": [
+     "trellis and ivy pier"
+    ],
+    "ROOM-verandah/ELEV-port/D5": [
+     "arched window on the flat of the bay, aft"
+    ],
+    "ROOM-verandah/ELEV-port/F5": [
+     "angled bay window"
+    ]
+   }
+  }
+ },
+ "titanic_differences": [
+  "One Titanic photograph is said to exist (WFC). It was not obtained.",
+  "The starboard room was the non-smoking one and was sometimes used by mothers and children (WFC)."
+ ],
+ "gaps": [
+  "Which of the two rooms Figs 85 and 86 show."
+ ],
+ "sources": {
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "VERO": "Harland & Wolff photograph, Olympic, verandah, May 1911 (Wikimedia Commons)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

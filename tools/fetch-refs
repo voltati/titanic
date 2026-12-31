@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Gets the reference files that are not in this repository.
+
+  tools/fetch-refs                 fetch every file that has a direct link
+  tools/fetch-refs FILE...         fetch only these paths, as written in refs/missing.csv
+  tools/fetch-refs --list          show what is here, what is missing and how to get it
+  tools/fetch-refs --check [FILE...]  only compare files on disk with the list
+  tools/fetch-refs --go-on         do not stop at a problem, list all problems at the end
+
+One request at a time with a pause between requests. It never replaces a file.
+A file with another checksum is kept beside the wanted path as NAME.changed.
+Exit codes: 0 all good, 1 problem, 2 wrong use.
+"""
+import argparse,csv,hashlib,os,sys,time,urllib.error,urllib.request
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AGENT='curl/8'; MAX=200<<20
+class Problem(Exception): pass
+def sha(p):
+    h=hashlib.sha256()
+    with open(p,'rb') as f:
+        for b in iter(lambda:f.read(1<<20),b''): h.update(b)
+    return h.hexdigest()
+def target(root,name):
+    p=os.path.realpath(os.path.join(root,name)); r=os.path.realpath(os.path.join(root,'refs'))
+    if not p.startswith(r+os.sep): raise Problem(f'{name}: path is outside refs/')
+    return p
+def state(p,row):
+    if not os.path.exists(p): return 'missing'
+    return 'ok' if sha(p)==row['sha256'] else 'differs'
+def get(row,p):
+    part=p+'.part'; os.makedirs(os.path.dirname(p),exist_ok=True)
+    if not row['url'].startswith(('https://','http://')): raise Problem(f"{row['file']}: not a web link: {row['url']}")
+    try:
+        q=urllib.request.Request(row['url'],headers={'User-Agent':AGENT})
+        with urllib.request.urlopen(q,timeout=60) as r, open(part,'wb') as f:
+            kind=r.headers.get('Content-Type','unknown'); n=0
+            while b:=r.read(1<<16):
+                n+=len(b)
+                if n>MAX: raise Problem(f"{row['file']}: more than {MAX>>20} MB, given up")
+                f.write(b)
+            want=r.headers.get('Content-Length')
+            if want and int(want)!=n: raise Problem(f"{row['file']}: download broke off at {n} of {want} bytes, run again")
+        got=sha(part)
+        if got==row['sha256']: os.rename(part,p); return n
+        c=p+'.changed'
+        if os.path.exists(c) and sha(c)!=got: c+='-'+got[:8]
+        os.replace(part,c)
+        raise Problem(f"{row['file']}: CHECKSUM DIFFERS\n  link      {row['url']}\n  expected  {row['sha256']} {row['bytes']} bytes\n  received  {got} {n} bytes, {kind}\n  kept as   {row['file']}{c[len(p):]}\n  The file on the site has changed, or the site sent another page. Nothing was put at the wanted path.")
+    except urllib.error.HTTPError as e:
+        if e.code in (404,410): m='PAGE HAS GONE'
+        elif e.code in (429,503): m='SITE ASKS US TO WAIT, try again later'
+        elif e.code in (401,403): m='SITE REFUSES THE DOWNLOAD, get it by hand'
+        else: m='SITE ANSWERS WITH AN ERROR'
+        raise Problem(f"{row['file']}: {m} (HTTP {e.code})\n  link  {row['url']}\n  page  {row['page']}")
+    except (urllib.error.URLError,TimeoutError,ConnectionError) as e:
+        raise Problem(f"{row['file']}: SITE NOT REACHED ({getattr(e,'reason',e)})\n  link  {row['url']}")
+    finally:
+        if os.path.exists(part): os.remove(part)
+def byhand(row):
+    w={'manual':'get it by hand','link unknown':'direct link not known, look on the page','derived':'made from another file'}[row['mode']]
+    return f"{row['file']}: {w}\n  page {row['page'] or 'not recorded'}"+(f"\n  how  {row['how']}" if row['how'] else '')
+def main():
+    a=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
+    a.add_argument('files',nargs='*'); a.add_argument('--list',action='store_true'); a.add_argument('--check',action='store_true')
+    a.add_argument('--go-on',action='store_true'); a.add_argument('--pause',type=float,default=10,help='seconds between requests, at least 3')
+    a.add_argument('--root',default=ROOT,help=argparse.SUPPRESS); a.add_argument('--csv',help=argparse.SUPPRESS)
+    o=a.parse_args(); rows=list(csv.DictReader(open(o.csv or os.path.join(ROOT,'refs/missing.csv'))))
+    if o.files:
+        want={f[2:] if f.startswith('./') else f for f in o.files}; no=want-{r['file'] for r in rows}
+        if no: print('not in refs/missing.csv: '+', '.join(sorted(no)),file=sys.stderr); return 2
+        rows=[r for r in rows if r['file'] in want]
+    bad=[]; hand=[]; good=0; asked=False
+    for r in rows:
+        try:
+            p=target(o.root,r['file']); s=state(p,r)
+            if o.list: print(f"{s:8} {r['mode']:13} {r['file']}"); continue
+            if s=='ok': good+=1; print('ok       '+r['file']); continue
+            if s=='differs': raise Problem(f"{r['file']}: CHECKSUM DIFFERS, the file on disk is not the copy we used\n  expected  {r['sha256']}\n  on disk   {sha(p)}\n  The file is left as it is.")
+            if o.check:
+                if o.files: raise Problem(f"{r['file']}: NOT HERE")
+                hand.append(r); continue
+            if r['mode']!='auto': hand.append(r); continue
+            if asked: time.sleep(max(3,o.pause))
+            asked=True; n=get(r,p); good+=1; print(f"fetched  {r['file']} {n} bytes, checksum right",flush=True)
+        except Problem as e:
+            bad.append(str(e))
+            if not o.go_on and not o.check: print(f'STOP {e}\nUse --go-on to skip problems and list them at the end.',file=sys.stderr); return 1
+    if o.list: return 0
+    if o.check: print(f'{good} right, {len(hand)} not here, {len(bad)} with a problem')
+    else:
+        for r in hand: print('BY HAND  '+byhand(r))
+        print(f'{good} here with the right checksum, {len(hand)} to get by hand, {len(bad)} with a problem')
+        if hand: print('Put a file you got by hand at its path, then run tools/fetch-refs --check PATH.')
+    for b in bad: print('PROBLEM '+b,file=sys.stderr)
+    return 1 if bad else 0
+sys.exit(main())

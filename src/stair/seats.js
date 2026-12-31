@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Seats and heater cases of the entrance halls. Feet, origin on the floor, front towards +x. Plain forms: the photographs show outlines only.
+import {cr,leafy} from './parts.js';
+const PI=Math.PI,sin=Math.sin,cos=Math.cos,lp=(a,b,t)=>a+(b-a)*t;
+const bx=(q,...a)=>{const f0=q.fs.length;q.box(...a);q.orient(f0);};
+// upholstered body: section [(x,h)] drawn out along y with rounded ends
+const bolster=(q,S,w,li)=>{const f0=q.fs.length,E=li?[[-1,1],[1,1]]:[[-1,.9],[-.985,.97],[-.95,1],[.95,1],[.985,.97],[1,.9]],c=S.reduce((a,p)=>[a[0]+p[0]/S.length,a[1]+p[1]/S.length],[0,0]),R=E.map(([t,k])=>S.map(p=>[c[0]+(p[0]-c[0])*k,t*w,c[1]+(p[1]-c[1])*k]));q.grid(R,{closeJ:true});q.poly(R[0]);q.poly(R[R.length-1],{flip:true});q.orient(f0);};
+const round=(x0,x1,h0,h1,r,n=3)=>{const R=[];for(const [cx,cy,a] of[[x1-r,h0+r,-PI/2],[x1-r,h1-r,0],[x0+r,h1-r,PI/2],[x0+r,h0+r,PI]])for(let i=0;i<=n;i++){const b=a+i/n*PI/2;R.push([cx+r*cos(b),cy+r*sin(b)]);}return R;};
+const legs=(q,L,h)=>{for(const [x,y] of L)q.lathe([[.06,0],[.09,.06],[.07,.12],[.11,h]],[x,y,0],8);};
+export const sofa=o=>{const w=o.L/2;return {box:[-1.25,1.25,w,1.6],parts:[['cloth',(q,li)=>{const n=li?1:3;bolster(q,round(-1.0,1.2,.55,1.05,.08,n),w-.12,li);bolster(q,round(-.75,1.22,1.02,1.5,.16,n),w-.42,li);
+    const B=[[-.7,1.0],[-.62,1.9],[-.72,2.9],[-.85,3.08],[-1.05,3.08],[-1.18,2.9],[-1.12,1.8],[-1.05,.95]];bolster(q,B,w-.1,li);
+    for(const e of[-1,1]){const f0=q.fs.length,h=o.scroll?2.35:2.15,A=[[.0,.55],[.0,h-.3],[.1*(o.scroll?2.2:1),h-.1],[.1*(o.scroll?2.6:1),h+.05],[-.05,h+.14],[-.3,h+.02],[-.38,h-.25],[-.38,.55]].map(([a,b])=>[e*(w+a),b]);const R=[-1.05,1.12,1.18].map((x,i)=>A.map(([y,b])=>[x,i===2?lp(y,e*(w-.17),.08):y,b]));q.grid(R,{closeJ:true});q.poly(R[0]);q.poly(R[2]);q.orient(f0);}}],
+   ['velvet',(q,li)=>{for(const y of o.cushions||[]){const f0=q.fs.length,m=li?2:8,R=Array.from({length:m+1},(_,i)=>Array.from({length:m+1},(_,j)=>{const a=-1+2*i/m,b=-1+2*j/m,t=.28*Math.pow(Math.max(0,(1-a*a)*(1-b*b)),.42),h=2.45+b*.72,x=-.52-.16*b;return [[x+t,y+a*.78,h],[x-t*.6,y+a*.78,h]];}));q.grid(R.map(l=>l.map(p=>p[0])));q.grid(R.map(l=>l.map(p=>p[1])),{flip:true});q.orient(f0);}}],
+   ['oak',(q,li)=>{legs(q,[[-.9,-w+.2],[-.9,w-.2],[1.0,-w+.2],[1.0,w-.2],[1.0,0]],.56);}]]};};
+// round-backed upholstered chair
+const shell=(q,r0,r1,a,h0,H,n)=>{const f0=q.fs.length,R=Array.from({length:n+1},(_,i)=>{const t=-1+2*i/n,w=PI+t*a,c=cos(w),s=sin(w),h=H(Math.abs(t));return [[r1,h0],[r1,h-.08],[(r0+r1)/2,h],[r0,h-.08],[r0,h0]].map(([r,z])=>[r*c,r*s,z]);});q.grid(R,{closeJ:true});q.poly(R[0]);q.poly(R[n]);q.orient(f0);};
+export const tub=()=>({box:[-1.15,1.1,1.1,1.6],parts:[['cloth',(q,li)=>{shell(q,.92,1.14,1.95,.5,t=>lp(3.05,2.2,t*t),li?6:20);const n=li?8:20;q.lathe([[0,.6],[.95,.6],[1.0,.7],[1.0,1.35],[.92,1.48],[.6,1.54],[0,1.55]],[.08,0,0],n);}],['oak',q=>legs(q,[[-.7,-.6],[-.7,.6],[.75,-.55],[.75,.55]],.62)]]});
+// armchair of woven cane with crossed bands on the back
+export const cane=()=>({box:[-1.1,1.0,1.05,1.6],parts:[['cane',(q,li)=>{const H=t=>lp(2.85,2.15,t*t),A=1.9;shell(q,.98,1.03,A,.3,H,li?6:18);q.lathe([[0,1.2],[.95,1.2],[.98,1.27],[.95,1.33],[0,1.36]],[.02,0,0],li?8:18);if(li)return;
+    const at=(t,z,r)=>{const w=PI+t*A;return [r*cos(w),r*sin(w),z];};q.tube(Array.from({length:21},(_,i)=>at(-1+i/10,H(Math.abs(-1+i/10)),1.0)),.055,6,{normal:[0,0,1]});for(const r of[.965,1.045])for(const s of[-1,1])for(let k=-7;k<8;k++){const P=[];for(let j=0;j<=5;j++){const v=j/5,t=k/7+s*(v-.5)*.36;if(Math.abs(t)>1)continue;P.push(at(t,lp(1.45,H(Math.abs(t))-.12,v),r));}if(P.length>1)q.tube(P,.014,3,{normal:[0,0,1]});}
+    for(const z of[.42,1.42])q.tube(Array.from({length:17},(_,i)=>at(-1+i/8,z,1.045)),.03,4,{normal:[0,0,1]});for(const e of[-1,1])q.tube([at(e,.0,1.0),at(e,2.13,1.0)],.05,6,{normal:[1,0,0]});}],['cloth',(q,li)=>q.lathe([[0,1.36],[.8,1.36],[.86,1.44],[.8,1.54],[0,1.58]],[.02,0,0],li?8:18)]]});
+// upright chair with a stuffed seat and back
+export const high=()=>({box:[-.9,.85,.85,1.6],parts:[['cloth',(q,li)=>{const n=li?1:3;bolster(q,round(-.62,.82,1.3,1.62,.12,n),.76,li);bolster(q,[[-.6,1.85],[-.68,3.1],[-.74,3.2],[-.82,3.18],[-.84,3.05],[-.76,1.85]],.66,li);}],
+  ['oak',(q,li)=>{for(const e of[-1,1]){q.tube([[-.7,e*.72,0],[-.7,e*.72,1.6],[-.78,e*.72,2.6],[-.86,e*.72,3.35]],.055,li?4:6,{normal:[0,1,0]});q.tube([[.72,e*.72,0],[.72,e*.72,1.35]],.06,li?4:6,{normal:[0,1,0]});bx(q,-.7,.74,e*.72-.04,e*.72+.04,1.15,1.32);}bx(q,-.8,-.7,-.72,.72,1.15,1.32);bx(q,.68,.77,-.72,.72,1.15,1.32);q.tube([[-.86,-.72,3.3],[-.87,0,3.42],[-.86,.72,3.3]],.07,li?4:6,{normal:[0,0,1]});}]]});
+// heater case below a window: moulded top, plinth, front of upright bars
+export const heater=o=>{const w=o.L/2;return {box:[-.55,.55,w,2.62],parts:[['oak',(q,li)=>{bx(q,-.55,.42,-w,w,0,.4);bx(q,-.55,.5,-w-.04,w+.04,2.46,2.62);for(const y of[-w+.14,w-.14])bx(q,-.55,.4,y-.14,y+.14,.4,2.46);bx(q,-.55,.36,-w+.28,w-.28,2.24,2.46);}],['brass',(q,li)=>{const n=li?8:22;for(let i=1;i<n;i++){const y=lp(-w+.28,w-.28,i/n);bx(q,.24,.29,y-.028,y+.028,.4,2.24);}}],['black',q=>{const f0=q.fs.length;q.poly([[.1,-w+.28,.4],[.1,w-.28,.4],[.1,w-.28,2.24],[.1,-w+.28,2.24]]);q.face_to(f0,[1,0,0]);}]]};};

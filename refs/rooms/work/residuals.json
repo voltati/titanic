@@ -1,0 +1,186 @@
+{
+ "stair-plan": {
+  "rms_fit_ft": 0.003,
+  "max_fit_ft": 0.003,
+  "rms_check_ft": 0.006,
+  "max_check_ft": 0.006,
+  "n_fit": 4,
+  "n_check": 1
+ },
+ "lounge-plan": {
+  "rms_fit_ft": 0.226,
+  "max_fit_ft": 0.276,
+  "rms_check_ft": 1.026,
+  "max_check_ft": 1.49,
+  "n_fit": 4,
+  "n_check": 3
+ },
+ "reading-plan": {
+  "rms_fit_ft": 0.227,
+  "max_fit_ft": 0.277,
+  "rms_check_ft": 1.026,
+  "max_check_ft": 1.489,
+  "n_fit": 4,
+  "n_check": 3
+ },
+ "smoking-plan": {
+  "rms_fit_ft": 0.065,
+  "max_fit_ft": 0.065,
+  "rms_check_ft": 1.349,
+  "max_check_ft": 1.619,
+  "n_fit": 4,
+  "n_check": 4
+ },
+ "verandah-plan": {
+  "rms_fit_ft": 0.065,
+  "max_fit_ft": 0.065,
+  "rms_check_ft": 1.349,
+  "max_check_ft": 1.619,
+  "n_fit": 4,
+  "n_check": 4
+ },
+ "reception-plan": {
+  "rms_fit_ft": 0.501,
+  "max_fit_ft": 0.715,
+  "rms_check_ft": 0.942,
+  "max_check_ft": 1.261,
+  "n_fit": 8,
+  "n_check": 2
+ },
+ "saloon-plan": {
+  "rms_fit_ft": 0.501,
+  "max_fit_ft": 0.715,
+  "rms_check_ft": 0.94,
+  "max_check_ft": 1.258,
+  "n_fit": 8,
+  "n_check": 2
+ },
+ "turkish-plan": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": 0.007,
+  "max_check_ft": 0.007,
+  "n_fit": 4,
+  "n_check": 1
+ },
+ "gym-plan": {
+  "rms_fit_ft": 0.003,
+  "max_fit_ft": 0.003,
+  "rms_check_ft": 0.028,
+  "max_check_ft": 0.028,
+  "n_fit": 4,
+  "n_check": 1
+ },
+ "restaurant-plan": {
+  "rms_fit_ft": 0.003,
+  "max_fit_ft": 0.003,
+  "rms_check_ft": 0.008,
+  "max_check_ft": 0.008,
+  "n_fit": 4,
+  "n_check": 1
+ },
+ "stair-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": null,
+  "max_check_ft": null,
+  "n_fit": 3,
+  "n_check": 0
+ },
+ "lounge-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": 1.363,
+  "max_check_ft": 1.363,
+  "n_fit": 4,
+  "n_check": 1
+ },
+ "reading-elev": {
+  "rms_fit_ft": 0.565,
+  "max_fit_ft": 0.946,
+  "rms_check_ft": 1.41,
+  "max_check_ft": 1.41,
+  "n_fit": 5,
+  "n_check": 1
+ },
+ "smoking-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": 1.385,
+  "max_check_ft": 1.385,
+  "n_fit": 4,
+  "n_check": 1
+ },
+ "verandah-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": 2.35,
+  "max_check_ft": 3.084,
+  "n_fit": 3,
+  "n_check": 2
+ },
+ "cafe-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": null,
+  "max_check_ft": null,
+  "n_fit": 3,
+  "n_check": 0
+ },
+ "reception-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": null,
+  "max_check_ft": null,
+  "n_fit": 3,
+  "n_check": 0
+ },
+ "saloon-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": null,
+  "max_check_ft": null,
+  "n_fit": 3,
+  "n_check": 0
+ },
+ "turkish-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": null,
+  "max_check_ft": null,
+  "n_fit": 3,
+  "n_check": 0
+ },
+ "gym-elev": {
+  "rms_fit_ft": 0.0,
+  "max_fit_ft": 0.0,
+  "rms_check_ft": null,
+  "max_check_ft": null,
+  "n_fit": 4,
+  "n_check": 0
+ },
+ "plan-saloon-reception": {
+  "rms_fit_ft": 0.501,
+  "max_fit_ft": 0.714,
+  "rms_check_ft": 0.939,
+  "max_check_ft": 1.258,
+  "n_fit": 8,
+  "n_check": 2
+ },
+ "plan-lounge-reading": {
+  "rms_fit_ft": 0.227,
+  "max_fit_ft": 0.277,
+  "rms_check_ft": 1.026,
+  "max_check_ft": 1.489,
+  "n_fit": 4,
+  "n_check": 3
+ },
+ "plan-smoking-verandah": {
+  "rms_fit_ft": 0.065,
+  "max_fit_ft": 0.065,
+  "rms_check_ft": 1.348,
+  "max_check_ft": 1.618,
+  "n_fit": 4,
+  "n_check": 4
+ }
+}

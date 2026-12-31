@@ -1,0 +1,369 @@
+{
+ "room": "staterooms",
+ "title": "Period staterooms on B and C decks, and standard first class cabins",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "items": [
+  {
+   "id": "B58",
+   "what": "Titanic B 58, Louis Seize: white panels with arched and square fields of figured silk, carved swags over the doors, moulded ceiling with a central cut glass bowl, white metal bed, dark mahogany chairs with patterned seats, oval table with a glass lamp, sofa, small pattern carpet",
+   "conf": "A",
+   "src": [
+    "H1728"
+   ]
+  },
+  {
+   "id": "B58-light",
+   "what": "twin arm bracket with frosted shades, table lamp with a pleated white shade",
+   "conf": "A",
+   "src": [
+    "H1728"
+   ]
+  },
+  {
+   "id": "B58-colour",
+   "what": "colours of the silk and covers in B 58",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A colour sample or maker record"
+  },
+  {
+   "id": "styles",
+   "what": "styles used: Louis Seize, Empire, Adams, Italian Renaissance, Louis Quinze, Louis Quatorze, Georgian, Regence, Queen Anne, Modern Dutch, Old Dutch",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "olympic-b38",
+   "what": "Olympic B 38: sitting room, Louis Seize",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-282.jpg"
+  },
+  {
+   "id": "olympic-c56",
+   "what": "Olympic C 56: sitting room, Louis Quatorze",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-282.jpg"
+  },
+  {
+   "id": "olympic-b40",
+   "what": "Olympic B 40: bedroom, Empire",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-283.jpg"
+  },
+  {
+   "id": "olympic-b59",
+   "what": "Olympic B 59: suite bedroom, Georgian",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-283.jpg"
+  },
+  {
+   "id": "olympic-c63",
+   "what": "Olympic C 63: suite bedroom, style not given",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-284.jpg"
+  },
+  {
+   "id": "olympic-b63",
+   "what": "Olympic B 63: special stateroom, style not given",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-285.jpg"
+  },
+  {
+   "id": "olympic-c76",
+   "what": "Olympic C 76: suite bedroom, Italian Renaissance",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-286.jpg"
+  },
+  {
+   "id": "olympic-c84",
+   "what": "Olympic C 84: special stateroom, Adams",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-286.jpg"
+  },
+  {
+   "id": "olympic-c80",
+   "what": "Olympic C 80: special stateroom, Georgian",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-287.jpg"
+  },
+  {
+   "id": "olympic-b64",
+   "what": "Olympic B 64: special stateroom, Louis Quinze",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-287.jpg"
+  },
+  {
+   "id": "numbering",
+   "what": "which Titanic cabin had which style",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "The Harland & Wolff decorative list for ship 401"
+  },
+  {
+   "id": "B59",
+   "what": "Titanic B 59: oak panelling to shoulder height with raised square panels and carved pilasters, dark figured cloth above, beamed white ceiling, four post oak bed with velvet curtains, carved oak door, patterned carpet",
+   "conf": "A",
+   "src": [
+    "H1732"
+   ],
+   "conflict": "Olympic B 59 in Fig 98 is a white Georgian room. The same number had another style on each ship."
+  },
+  {
+   "id": "B59-colour",
+   "what": "colours of the cloth and curtains in B 59",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A decorator's sample or a colour plate"
+  },
+  {
+   "id": "special-size",
+   "what": "suite and special rooms about 11 ft fore and aft by 18 ft wide, for two people",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "bed-width",
+   "what": "some bedsteads 4 ft wide",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "B-windows",
+   "what": "B deck rooms: two large sliding windows each",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "C-sidelights",
+   "what": "C deck rooms: two oblong sidelights, 22 x 17 in",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "suites",
+   "what": "six suites of three rooms on each of B and C, plus sixteen special rooms with bath and nine without, plus four parlour suites",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "note": "1911 class count. Titanic B deck differs"
+  },
+  {
+   "id": "B-single",
+   "what": "B deck forward single cabins, laid out in interlocking pairs so that both reach the ship side: bed, sofa, wash basin, dressing table, wardrobe",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-288.jpg"
+  },
+  {
+   "id": "C-three",
+   "what": "C deck forward three berth cabins: two bedsteads, one with a Pullman berth over it, wash basin, dressing table, two wardrobes",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-288.jpg"
+  },
+  {
+   "id": "A-single",
+   "what": "A deck single cabins, lit from above",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "photo": "refs/rooms/shipbuilder1911/sb-289.jpg"
+  },
+  {
+   "id": "singles",
+   "what": "96 or more single cabins, most on A and B forward",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "finish",
+   "what": "standard cabins: white painted panels with narrow pilaster strips, dark patterned carpet, brass or white bed rails",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "oak-type",
+   "what": "Harland & Wolff types \"Bedroom A\" (varnished oak, Louis Quinze manner) and \"Bedroom B\" (white panels on a 3 ft carved oak dado), 43 rooms in all",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "mutters",
+   "what": "H.P. Mutters and Zoon of The Hague fitted twelve special staterooms",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "special",
+   "what": "gilt ceiling bowl and candle brackets in the special rooms",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "B59-lights",
+   "what": "plain white glass bowl on the ceiling, a brass twin bracket with shades, a brass table lamp",
+   "conf": "A",
+   "src": [
+    "H1732"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "B59-furniture",
+   "what": "turned leg oak table, tub armchair with slatted sides, sofa, four post bed",
+   "conf": "A",
+   "src": [
+    "H1732"
+   ]
+  }
+ ],
+ "counts": {
+  "id": "counts",
+  "what": "first class staterooms by deck: A 34, B 97 with 198 berths, C 148, D 50 round the forward funnel",
+  "conf": "A",
+  "src": [
+   "BI"
+  ]
+ },
+ "photos": [
+  {
+   "file": "refs/rooms/commons/Titanic's_B_59_stateroom.jpg",
+   "ship": "Titanic, H1732"
+  },
+  {
+   "file": "refs/rooms/commons/B-58.jpg",
+   "ship": "Titanic, H1728"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-281.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-282.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-283.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-284.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-285.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-286.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-287.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-289.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-290.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-291.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-279.jpg",
+   "ship": "class plan"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-280.jpg",
+   "ship": "class plan"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-288.jpg",
+   "ship": "class plan"
+  }
+ ],
+ "titanic_differences": [
+  "B deck cabins were rearranged on Titanic."
+ ],
+ "gaps": [
+  "Cabin walls: read them from the plates. Not digitised here."
+ ],
+ "sources": {
+  "BI": "British Wreck Commissioner report, 1912, description of the ship (refs/exterior/text/accomo.txt) and evidence (refs/below/inquiry/BritishInquiry.txt)",
+  "H1728": "Harland & Wolff photograph H1728, Titanic, stateroom B 58, March 1912 (Wikimedia Commons)",
+  "H1732": "Harland & Wolff photograph H1732, Titanic, stateroom B 59 (Wikimedia Commons)",
+  "INF": "Inference by the rooms worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

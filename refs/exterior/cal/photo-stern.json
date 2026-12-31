@@ -1,0 +1,94 @@
+{
+ "image": "../photos/rms-titanic-2.jpg",
+ "view": "PROFILE",
+ "model": "homography",
+ "plane": "Y=0, the centre plane of the ship. Things on the hull side or the boat deck edge read offset by parallax.",
+ "extent": [
+  90,
+  30,
+  890,
+  245
+ ],
+ "note": "Stern from the starboard quarter, leaving Belfast, 2 April 1912, Welch H1721.",
+ "points": [
+  {
+   "name": "fore truck",
+   "px": [
+    3610,
+    1820
+   ],
+   "ship": [
+    142,
+    239.5
+   ]
+  },
+  {
+   "name": "main truck",
+   "px": [
+    2382,
+    520
+   ],
+   "ship": [
+    740.5,
+    239.5
+   ]
+  },
+  {
+   "name": "funnel 1 rim",
+   "px": [
+    3484,
+    2190
+   ],
+   "ship": [
+    257.3,
+    165
+   ]
+  },
+  {
+   "name": "funnel 2 rim",
+   "px": [
+    3320,
+    2076
+   ],
+   "ship": [
+    375.0,
+    165
+   ],
+   "check": true
+  },
+  {
+   "name": "funnel 3 rim",
+   "px": [
+    3106,
+    1936
+   ],
+   "ship": [
+    493.5,
+    165
+   ],
+   "check": true
+  },
+  {
+   "name": "funnel 4 rim",
+   "px": [
+    2832,
+    1762
+   ],
+   "ship": [
+    609.9,
+    165
+   ]
+  },
+  {
+   "name": "ensign staff foot",
+   "px": [
+    1540,
+    2344
+   ],
+   "ship": [
+    880,
+    79
+   ]
+  }
+ ]
+}

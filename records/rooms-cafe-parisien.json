@@ -1,0 +1,282 @@
+{
+ "room": "cafe-parisien",
+ "title": "Cafe Parisien",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "box": {
+   "deck": "B",
+   "x_ft": [
+    564.1,
+    648.0
+   ],
+   "y_ft": [
+    27.9,
+    45.3
+   ],
+   "x_m": [
+    171.94,
+    197.51
+   ],
+   "y_m": [
+    8.5,
+    13.81
+   ],
+   "length_ft": 83.9,
+   "breadth_ft": 17.4,
+   "floor_z_ft_at_centre_line": 74.72,
+   "floor_z_m": 22.77,
+   "height_ft": 8.4,
+   "height_src": "INF",
+   "error_ft": 1.5
+  },
+  "status": {
+   "id": "box",
+   "what": "long narrow room on the starboard side of B deck, 84 ft long and 17.4 ft wide, outboard of the restaurant and running forward past its pantry and reception",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "note": "The first pass had it 46 ft long. A separate published figure gives about 84 by 17 ft. The photograph fits: bay on the left, then the double door, with the tiered stand far off at the forward end."
+  }
+ },
+ "geometry": [
+  {
+   "id": "side",
+   "what": "starboard, windows along the whole outer side",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "inner-wall",
+   "what": "the restaurant wall with its windows, one shallow bay visible, then a double door with round lights",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "end",
+   "what": "trellis end wall with a wide panel in the middle. Wikipedia places a sideboard at each end",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "long-beam",
+   "what": "deep beam running fore and aft near the inner third of the ceiling, with a row of block ornaments on its side and trellis under it",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "knees",
+   "what": "curved knee brackets where the ceiling beams meet the outer wall",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "inner-windows",
+   "what": "inner windows with small panes in rounded white frames, in groups, with slotted vents in the panel below",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "outer-sill",
+   "what": "rounded ledge under the outer windows, slatted blinds or louvres at the window sides",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "style",
+   "what": "\"the appearance of a charming sun-lit verandah, tastefully decorated in French trellis-work with ivy and other creeping plants\"",
+   "conf": "C",
+   "src": [
+    "SB12"
+   ]
+  },
+  {
+   "id": "walls",
+   "what": "white or pale trellis: diagonal lattice panels, arched false doors of radiating laths, a frieze of linked ovals",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "ivy",
+   "what": "climbing plant on the trellis beside the first window bay",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "what": "painted beams with trellis between, round wheel ornaments in the outer bays",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "windows",
+   "what": "large outer windows that wind down, trellis on the piers",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "narrow planks running fore and aft, with a perforated heating grille along each side",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "trellis-colour",
+   "what": "pale paint. White or light green",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "A paint sample or a period colour plate"
+  },
+  {
+   "id": "floor-wood",
+   "what": "pine",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "bulbs",
+   "what": "bare round bulbs in small fittings, one at each beam bay in two rows",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "chairs",
+   "what": "wicker side chairs and armchairs, high curved backs with a diamond weave",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "tables",
+   "what": "square and round tables with dark or pale inset tops and fluted legs",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "stand",
+   "what": "round tiered stand on the centre line towards the far end",
+   "conf": "A",
+   "src": [
+    "H1733"
+   ]
+  },
+  {
+   "id": "seats",
+   "what": "68 seats",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "places",
+   "what": "two rows of tables, square and round by turns: 12 along the windows and 9 along the inner wall, one of them in the bow",
+   "conf": "C",
+   "src": [
+    "BEV",
+    "H1733"
+   ],
+   "row_y_ft": [
+    31.8,
+    42.3
+   ],
+   "count": 21,
+   "stand_xy_ft": [
+    573.2,
+    36.5
+   ],
+   "note": "The photograph confirms the two rows and the change of shape"
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/commons/Titanic_cafe_parisien.jpg",
+   "ship": "Titanic, H1733"
+  }
+ ],
+ "grids": {
+  "photo": {
+   "cal": "refs/rooms/cal/cafe-elev.json",
+   "image": "refs/rooms/grids/cafe-elev.png",
+   "error": {
+    "rms_fit_ft": 0.0,
+    "max_fit_ft": 0.0,
+    "rms_check_ft": null,
+    "max_check_ft": null,
+    "n_fit": 3,
+    "n_check": 0
+   },
+   "note": "Approximate wall grid. Camera looks forward (windows at right, and the cafe is on the starboard side). The 18 ft width is inferred. With it the end wall comes out 8.4 ft high, which suits the 9 ft deck height. Three points only.",
+   "cells": {
+    "ROOM-cafe-parisien/ELEV-fore/A3": [
+     "square trellis panel"
+    ],
+    "ROOM-cafe-parisien/ELEV-fore/B2": [
+     "tiered stand in front of the wall"
+    ],
+    "ROOM-cafe-parisien/ELEV-fore/B3": [
+     "wide panel of horizontal boards"
+    ],
+    "ROOM-cafe-parisien/ELEV-fore/C4": [
+     "arched trellis frieze"
+    ],
+    "ROOM-cafe-parisien/ELEV-fore/D3": [
+     "trellis panel",
+     "arched trellis panel"
+    ]
+   }
+  }
+ },
+ "titanic_differences": [
+  "Titanic only in April 1912. Olympic got one later."
+ ],
+ "gaps": [
+  "Each table was not digitised. The source plan is copyright."
+ ],
+ "sources": {
+  "BEV": "Plan \"Titanic's B-deck as she was completed in 1912\", Bruce Beveridge collection, printed in M. Chirnside, Titanic's A-deck promenade enclosure, page 3 (markchirnside.co.uk). Modern reconstruction, copyright. Measured for positions only, not stored",
+  "H1733": "Harland & Wolff photograph H1733, Titanic, Cafe Parisien (Wikimedia Commons)",
+  "INF": "Inference by the rooms worker",
+  "SB12": "The Shipbuilder 1912, quoted at second hand on the web, original not seen",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

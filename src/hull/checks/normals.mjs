@@ -1,0 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Faces whose stored normals point against their winding. node src/hull/checks/normals.mjs [full|light]
+import { exterior } from '../ext.mjs'; const lod = process.argv[2] || 'full', h = {}; let bad = 0, tot = 0;
+for (const ns of exterior(lod).zones.values()) for (const n of ns) for (const m in n.mesh.parts) { const p = n.mesh.parts[m], g = i => p.pos.slice(3 * i, 3 * i + 3); for (let i = 0; i < p.idx.length; i += 3) { const [A, B, C] = [0, 1, 2].map(k => g(p.idx[i + k])), a = B.map((v, k) => v - A[k]), b = C.map((v, k) => v - A[k]), c = [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], l = Math.hypot(...c); tot++; if (l < 1e-6) continue; const q = [0, 1, 2].map(k => p.nor.slice(3 * p.idx[i + k], 3 * p.idx[i + k] + 3)), d = q.reduce((s, v) => s + (v[0] * c[0] + v[1] * c[1] + v[2] * c[2]) / l / 3, 0); if (d < 0) { bad++; const k = n.name.replace(/hull-S\d+-/, '') + ' ' + m; h[k] = (h[k] || 0) + 1; } } }
+console.log(lod, 'faces', tot, 'against winding', bad); console.log(Object.entries(h).sort((a, b) => b[1] - a[1]).slice(0, 25).map(e => e.join(' ')).join('\n'));

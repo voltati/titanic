@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Runs heavy jobs a few at a time, so that they fit into memory. Needs flock.
+#   tools/bk <ba args>          Blender through Baku, one call at a time
+#   tools/bk --run <cmd ...>    browser and other heavy commands, one at a time, BK_RUN=3 allows three
+#   tools/bk --light <cmd ...>  small scripts, three at a time
+#   tools/bk --alone <cmd ...>  speed measurements, waits until nothing else runs
+# BK_TIMEOUT is the limit in seconds for --run and --light, 1800 if not set. BK_BA is the path of Baku.
+set -euo pipefail
+D="${BK_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/titanic-bk}"; mkdir -p "$D"
+slot() { # lane, number of slots, file descriptor
+  local i; while :; do for ((i = 1; i <= $2; i++)); do eval "exec $3>\"$D/$1$i.lock\""; flock -n "$3" && return; done; sleep 0.3; done
+}
+mode=${1:-}
+case "$mode" in
+  --alone) shift; for f in heavy1:5 run1:6 run2:7 run3:8 light1:9 light2:10 light3:11; do eval "exec ${f#*:}>\"$D/${f%:*}.lock\""; flock "${f#*:}"; done; exec "$@" ;;
+  --run) shift; slot run "${BK_RUN:-1}" 9; exec timeout "${BK_TIMEOUT:-1800}" "$@" ;;
+  --light) shift; slot light 3 9; exec timeout "${BK_TIMEOUT:-1800}" "$@" ;;
+  '') sed -n '3,8p' "$0"; exit 2 ;;
+  *) slot heavy 1 9; exec "${BK_BA:-ba}" "$@" ;;
+esac

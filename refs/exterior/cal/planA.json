@@ -1,0 +1,70 @@
+{
+ "image": "../../below/plates/p317.png",
+ "view": "PLAN-A",
+ "model": "affine",
+ "extent": [
+  150,
+  -50,
+  760,
+  50
+ ],
+ "note": "Plate III. Registered to B deck by the casing lines near the centre line. This plan sits about 7 ft off the elevation printed above it, so do not project straight down. The British report says the boat deck starts 190 ft from the bow; this calibration gives 185.",
+ "points": [
+  {
+   "name": "registered 100/-40",
+   "px": [
+    9485.2,
+    4407.2
+   ],
+   "ship": [
+    100,
+    -40
+   ]
+  },
+  {
+   "name": "registered 100/40",
+   "px": [
+    9486.2,
+    5336.8
+   ],
+   "ship": [
+    100,
+    40
+   ]
+  },
+  {
+   "name": "registered 800/-40",
+   "px": [
+    1328.8,
+    4415.2
+   ],
+   "ship": [
+    800,
+    -40
+   ]
+  },
+  {
+   "name": "registered 800/40",
+   "px": [
+    1329.8,
+    5344.8
+   ],
+   "ship": [
+    800,
+    40
+   ]
+  },
+  {
+   "name": "house front, B front 177 ft less the 9.2 ft step on the elevation",
+   "px": [
+    8491,
+    4872
+   ],
+   "ship": [
+    186.2,
+    0
+   ],
+   "check": true
+  }
+ ]
+}

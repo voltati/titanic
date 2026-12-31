@@ -1,0 +1,78 @@
+{
+ "image": "../work/plan-gym.png",
+ "view": "ROOM-gymnasium/PLAN",
+ "model": "affine",
+ "origin": [
+  336,
+  8
+ ],
+ "extent": [
+  334,
+  8,
+  390,
+  29
+ ],
+ "points": [
+  {
+   "name": "plate point 0",
+   "px": [
+    0,
+    0
+   ],
+   "ship": [
+    393.62,
+    4.74
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 1",
+   "px": [
+    1480,
+    0
+   ],
+   "ship": [
+    329.89,
+    4.9
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 2",
+   "px": [
+    0,
+    640
+   ],
+   "ship": [
+    393.62,
+    32.27
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 3",
+   "px": [
+    1480,
+    640
+   ],
+   "ship": [
+    329.89,
+    32.44
+   ],
+   "check": false
+  },
+  {
+   "name": "plate centre",
+   "px": [
+    740,
+    320
+   ],
+   "ship": [
+    361.75,
+    18.56
+   ],
+   "check": true
+  }
+ ],
+ "note": "Crop at 2x of the 1911 general arrangement plate (both ships). The fit restates the plate calibration in rooms_plan.py, so its residual is not an independent error. Use +-1 ft in X."
+}

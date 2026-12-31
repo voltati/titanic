@@ -1,0 +1,2451 @@
+{
+ "title": "Exterior specification of Titanic, 10 to 15 April 1912",
+ "datum": "0.6",
+ "sources": {
+  "SB": {
+   "file": "refs/below/shipbuilder/the_shipbuilder_special_numbers_djvu.txt",
+   "what": "The Shipbuilder special number, June 1911, text. Olympic and Titanic"
+  },
+  "P3": {
+   "file": "refs/below/plates/p317.png",
+   "what": "Shipbuilder 1911 Plate III, elevation with boat and A decks. One drawing for both ships"
+  },
+  "P4": {
+   "file": "refs/below/plates/p319.png",
+   "what": "Shipbuilder 1911 Plate IV, B to E decks. One drawing for both ships"
+  },
+  "F14": {
+   "file": "refs/exterior/shipbuilder/sb-212.jpg",
+   "what": "Shipbuilder 1911 Fig. 14, midship section"
+  },
+  "F33": {
+   "file": "refs/exterior/shipbuilder/sb-227.jpg",
+   "what": "Shipbuilder 1911 Fig. 33, forecastle of Olympic"
+  },
+  "F143": {
+   "file": "refs/exterior/shipbuilder/sb-331.jpg",
+   "what": "Shipbuilder 1911 page 125 with Fig. 143, Welin davits"
+  },
+  "F71": {
+   "file": "refs/exterior/shipbuilder/sb-258.jpg",
+   "what": "Shipbuilder 1911 Fig. 71, whistles"
+  },
+  "F47": {
+   "file": "refs/exterior/shipbuilder/sb-240.jpg",
+   "what": "Shipbuilder 1911, funnel page"
+  },
+  "CUTS": {
+   "file": "parts/exterior-ends/cuts.json",
+   "what": "Bow apertures projected on the shell. See hawse-centre for the stem ellipse."
+  },
+  "S217": {
+   "file": "refs/exterior/shipbuilder/sb-217.jpg",
+   "what": "The Shipbuilder, June 1911, after brackets and rudder, right column"
+  },
+  "CAST": {
+   "file": "refs/exterior/shipbuilder/sb-214.jpg",
+   "what": "Shipbuilder 1911, stern castings"
+  },
+  "BOT": {
+   "file": "refs/exterior/text/titanicdesc.html",
+   "what": "British inquiry report, description of the ship"
+  },
+  "WIL": {
+   "file": "refs/exterior/text/w1.txt",
+   "what": "British inquiry, day 18, Edward Wilding"
+  },
+  "DAT": {
+   "file": "records/datum.json",
+   "what": "datum v0.6, sources inside"
+  },
+  "OFF": {
+   "file": "records/exterior-hull-offsets.json",
+   "what": "half-breadths read from the builder body plan reproduced by S. Halpern"
+  },
+  "PORT": {
+   "file": "records/exterior-ports.json",
+   "what": "sidelights and windows, from Bob Read and TRMA sheets"
+  },
+  "READ": {
+   "file": "refs/exterior/cad/Titanic9.pdf",
+   "what": "Bob Read, Titanic shell plating, revision 9"
+  },
+  "STR": {
+   "file": "refs/exterior/trma/straps.txt",
+   "what": "Mark Chirnside on hull stresses and straps, TRMA"
+  },
+  "VHL": {
+   "file": "refs/exterior/trma/vhl.txt",
+   "what": "Mark Chirnside, Olympic windows and fittings, TRMA"
+  },
+  "PNT": {
+   "file": "refs/exterior/trma/paint.txt",
+   "what": "TRMA paint guide"
+  },
+  "FIX": {
+   "file": "refs/exterior/trma/fix.txt",
+   "what": "Bruce Beveridge and others, corrections to models, TRMA"
+  },
+  "RVT": {
+   "file": "refs/exterior/trma/read.txt",
+   "what": "Bob Read on ventilator 37, TRMA"
+  },
+  "RIG": {
+   "file": "refs/exterior/trma/rigging.txt",
+   "what": "TRMA rigging article"
+  },
+  "RSZ": {
+   "file": "refs/exterior/trma/rigsizes.txt",
+   "what": "TRMA rigging sizes per builder plans"
+  },
+  "MAR": {
+   "file": "refs/exterior/trma/marconi2.txt",
+   "what": "TRMA Marconi article"
+  },
+  "ANC": {
+   "file": "refs/exterior/trma/anchors.pdf",
+   "what": "J. Smith, Hingley anchors, TRMA"
+  },
+  "BTS": {
+   "file": "refs/exterior/trma/boats.txt",
+   "what": "TRMA lifeboat article"
+  },
+  "COL": {
+   "file": "refs/exterior/trma/collapsible.txt",
+   "what": "TRMA Engelhardt boat article"
+  },
+  "DAV": {
+   "file": "refs/exterior/trma/davit.txt",
+   "what": "TRMA Welin davit article"
+  },
+  "WD": {
+   "file": "refs/exterior/trma/wooddecks.txt",
+   "what": "TRMA wood deck article"
+  },
+  "MEN": {
+   "file": "refs/exterior/mengot/TRMA_Titanic_27s_20Blueprints_20_5BRoy_20Mengot_5D_20db-09.txt",
+   "what": "Roy Mengot on builder plans"
+  },
+  "FSB": {
+   "file": "refs/exterior/photos/rms-titanic-3.jpg",
+   "what": "Titanic, starboard bow, 10 April 1912, F. G. O. Stuart"
+  },
+  "FPB": {
+   "file": "refs/exterior/photos/rms-titanic-4.jpg",
+   "what": "Titanic, port bow, April 1912"
+  },
+  "FST": {
+   "file": "refs/exterior/photos/rms-titanic-2.jpg",
+   "what": "Titanic, stern, 2 April 1912, Welch H1721"
+  },
+  "FCH": {
+   "file": "refs/exterior/photos/titanic-in-her-way-to-cherbourg.jpg",
+   "what": "Titanic, Cherbourg, 10 April 1912"
+  },
+  "EST": {
+   "file": "parts/exterior-ends/row42/staff.log",
+   "what": "Ensign staff heel and tip projected in Welch and Cherbourg"
+  },
+  "FCO": {
+   "file": "refs/exterior/photos/titanic-at-cobh.jpg",
+   "what": "Titanic, starboard, Queenstown, 11 April 1912"
+  },
+  "FPO": {
+   "file": "refs/exterior/photos/poop-deck-from-boat-deck.jpg",
+   "what": "Titanic, poop from the boat deck, 11 April 1912, Cork Examiner"
+  },
+  "OPR": {
+   "file": "refs/exterior/photos/rms-olympic-s-propellers.jpg",
+   "what": "Olympic, propellers, 29 January 1924. Not Titanic"
+  },
+  "OST": {
+   "file": "refs/exterior/photos/olympic-stern-and-rudder.jpg",
+   "what": "Olympic, stern, April 1911, Welch. Not Titanic"
+  },
+  "FBG": {
+   "file": "refs/exterior/photos/titanic-bridge-and-crows-nest.jpg",
+   "what": "Titanic, navigating bridge and crow\u2019s nest, date unverified"
+  },
+  "OWH": {
+   "file": "refs/exterior/photos/rms-olympic-wheelhouse-roundfront.png",
+   "what": "Olympic, round wheelhouse front. Not Titanic"
+  },
+  "FBD": {
+   "file": "refs/exterior/photos/titanic-portside-second-class-boat-deck.jpg",
+   "what": "Titanic, port boat deck looking forward, 11 April 1912, Thomas Barker"
+  },
+  "FGY": {
+   "file": "refs/exterior/photos/titanic-outdoor-gym.jpg",
+   "what": "Titanic, outside the gymnasium, 11 April 1912, Francis Browne"
+  },
+  "FBR": {
+   "file": "refs/exterior/photos/titanic-starboard-bow-by-father-browne.jpg",
+   "what": "Titanic, forward well deck and forecastle, 10 April 1912, Francis Browne"
+  },
+  "ACC": {
+   "file": "refs/exterior/text/accomo.txt",
+   "what": "British inquiry report, accommodation"
+  },
+  "PRO": {
+   "file": "refs/exterior/trma/propdossier.txt",
+   "what": "Mark Chirnside, dossier on the centre propeller"
+  },
+  "EF": {
+   "file": "refs/earlier-film/research.md",
+   "what": "earlier film research. Its own source letters are inside"
+  }
+ },
+ "parts": [
+  {
+   "part": "Hull form",
+   "items": [
+    {
+     "item": "Length overall",
+     "value": "882 ft 9 in",
+     "ft": {
+      "length": 882.75
+     },
+     "m": {
+      "length": 269.062
+     },
+     "conf": "A",
+     "src": [
+      "DAT",
+      "BOT"
+     ]
+    },
+    {
+     "item": "Length between perpendiculars",
+     "value": "850 ft",
+     "ft": {
+      "length": 850
+     },
+     "m": {
+      "length": 259.08
+     },
+     "conf": "A",
+     "src": [
+      "DAT"
+     ]
+    },
+    {
+     "item": "Breadth",
+     "value": "92 ft moulded, 92 ft 6 in extreme",
+     "ft": {
+      "moulded": 92,
+      "extreme": 92.5
+     },
+     "m": {
+      "moulded": 28.042,
+      "extreme": 28.194
+     },
+     "conf": "A",
+     "src": [
+      "DAT",
+      "BOT"
+     ]
+    },
+    {
+     "item": "Body sections",
+     "value": "Use the offset table: 25 heights at stations 1 to 25, with half stations at the ends",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "OFF"
+     ],
+     "note": "Waterplane, midship coefficient and volume agree with the published figures within 0.6 percent. Reading error 0.2 ft."
+    },
+    {
+     "item": "Stem, counter and stern outline",
+     "value": "Trace from the profile drawing, refs/exterior/cal/profile1911.json and elevation.json",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "P3"
+     ],
+     "note": "The body plan does not cover the ends beyond the perpendiculars. The profile is good to about 1.5 ft.",
+     "settled_by": "A builder stem and stern frame drawing"
+    },
+    {
+     "item": "Tumblehome",
+     "value": "Half breadth 46.25 ft at G deck and about 45.8 ft at B deck amidships",
+     "ft": {
+      "half_breadth_G": 46.25,
+      "half_breadth_B": 45.8
+     },
+     "m": {
+      "half_breadth_G": 14.097,
+      "half_breadth_B": 13.96
+     },
+     "conf": "B",
+     "src": [
+      "F14"
+     ]
+    },
+    {
+     "item": "Boat and A deck width",
+     "value": "94 ft over the edge, so they overhang the hull",
+     "ft": {
+      "width": 94
+     },
+     "m": {
+      "width": 28.651
+     },
+     "conf": "B",
+     "src": [
+      "F14"
+     ]
+    },
+    {
+     "item": "Sheer and camber",
+     "value": "Parabolas in datum.json. Camber 3 in over the full breadth",
+     "ft": {
+      "camber": 0.25
+     },
+     "m": {
+      "camber": 0.076
+     },
+     "conf": "A",
+     "src": [
+      "DAT",
+      "WIL"
+     ]
+    },
+    {
+     "item": "Bilge keels",
+     "value": "25 in deep, about 300 ft long",
+     "ft": {
+      "depth": 2.0833
+     },
+     "m": {
+      "depth": 0.635
+     },
+     "conf": "B",
+     "src": [
+      "SB",
+      "P3",
+      "READ"
+     ],
+     "note": "Depth and approximate length are printed. The run of the local ship is read on a modern shell expansion and is only in the local file landings.json."
+    }
+   ]
+  },
+  {
+   "part": "Shell plating",
+   "items": [
+    {
+     "item": "Plate size",
+     "value": "Most plates 30 ft long and 6 ft wide. Largest 36 ft long, 4.25 tons",
+     "ft": {
+      "length": 30,
+      "width": 6,
+      "largest_length": 36
+     },
+     "m": {
+      "length": 9.144,
+      "width": 1.829,
+      "largest_length": 10.973
+     },
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "item": "Strakes and butts",
+     "value": "Use the vector lines in refs/exterior/cad/titanic9-segments-ship-ft.json",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "READ"
+     ],
+     "note": "Licence CC BY-NC-ND 4.0. It allows private measuring. Do not republish a changed copy, and credit Bob Read."
+    },
+    {
+     "item": "Seams",
+     "value": "Bottom strakes clincher laid with double riveted laps. Topside laps treble or quadruple riveted. Butts overlapped and quadruple riveted, with double straps at the topside shell and doublings",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "item": "Rivets",
+     "value": "Up to 1.25 in diameter. About 3 million in the ship",
+     "ft": {
+      "max_diameter": 0.1042
+     },
+     "m": {
+      "max_diameter": 0.032
+     },
+     "conf": "B",
+     "src": [
+      "SB"
+     ],
+     "note": "The hull shows laps as steps. Rivet heads show only at close range."
+    },
+    {
+     "item": "Hydraulic riveting",
+     "value": "Topsides from B deck to just below C deck, and the bottom up to the turn of the bilge",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "item": "Extra straps, Titanic only",
+     "value": "1 in thick straps on the landing of strakes J and K, frames 63F to 81F, and strakes K and L, frames 50A to 73A",
+     "ft": {
+      "thickness": 0.0833,
+      "fwd_x_start": 183,
+      "fwd_x_end": 237,
+      "aft_x_start": 576,
+      "aft_x_end": 645
+     },
+     "m": {
+      "thickness": 0.025,
+      "fwd_x_start": 55.778,
+      "fwd_x_end": 72.238,
+      "aft_x_start": 175.565,
+      "aft_x_end": 196.596
+     },
+     "conf": "C",
+     "src": [
+      "STR"
+     ],
+     "note": "Chirnside quotes Carruthers, 13 February 1912. The forward strap was placed by frame number, so it has an uncertainty of 3 ft towards aft: x 186 to 240 if the forward frame names are off by one. The after strap is not affected.",
+     "settled_by": "A builder frame plan that shows the numbers on both sides of amidships"
+    },
+    {
+     "item": "Names of the forward frames",
+     "value": "The datum has a midship frame between 1F and 1A",
+     "ft": {},
+     "m": {},
+     "conf": "D",
+     "src": [
+      "DAT"
+     ],
+     "note": "Two published Titanic plans show none. Then every forward name is one too low, and the name 40F belongs at x 309, not 306. Positions of bulkheads stay.",
+     "settled_by": "A builder frame plan that shows the numbers on both sides of amidships"
+    },
+    {
+     "item": "Offset of the frame table against the British report",
+     "value": "The datum stands 1.0 ft further aft from bulkhead B to O",
+     "ft": {
+      "offset": 1
+     },
+     "m": {
+      "offset": 0.305
+     },
+     "conf": "D",
+     "src": [
+      "DAT",
+      "BOT"
+     ],
+     "note": "Probably real, not proven. Nothing was moved. The reasons are in datum.json.",
+     "settled_by": "A dimensioned builder plan that gives a bulkhead distance from a perpendicular"
+    },
+    {
+     "item": "Side lights and hull windows",
+     "value": "Every opening with x, size and deck, both sides",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PORT"
+     ],
+     "note": "Starboard error 0.1 ft against its drawing. Port error 0.41 ft rms, 3.1 ft at worst. The B deck sequence on the starboard bow photograph matches.",
+     "settled_by": "A sharp square-on photograph of the port side aft of x 480"
+    },
+    {
+     "item": "Forecastle side lights",
+     "value": "16 to port and 15 to starboard",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PORT"
+     ],
+     "note": "Do not copy port-side photographs of Olympic as delivered."
+    }
+   ]
+  },
+  {
+   "part": "Decks at the side, windows and openings",
+   "items": [
+    {
+     "item": "A deck screen",
+     "value": "42 windows a side in groups of 13 and 29. Open promenade aft.",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FSB",
+      "FCO"
+     ],
+     "note": "See the individual centres and camera errors in parts/hull/windows-check.csv."
+    },
+    {
+     "item": "A deck screen extent",
+     "value": "Plate X221.4 to 415.5 ft. Glass X223.035 to 413.031 ft.",
+     "ft": {
+      "x_start": 221.4,
+      "x_end": 415.5,
+      "glass_start": 223.035,
+      "glass_end": 413.031
+     },
+     "m": {
+      "x_start": 67.483,
+      "x_end": 126.644,
+      "glass_start": 67.981,
+      "glass_end": 125.892
+     },
+     "conf": "C",
+     "src": [
+      "FSB",
+      "FCO"
+     ],
+     "note": "These are fitted model limits. See parts/exterior-top/research/glass.log."
+    },
+    {
+     "item": "A deck screen window pitch",
+     "value": "Centres X224.15 to 278.63 ft at 4.54 ft, then X286 to 411.916 ft at 4.497 ft.",
+     "ft": {
+      "forward_pitch": 4.54,
+      "after_pitch": 4.497
+     },
+     "m": {
+      "forward_pitch": 1.384,
+      "after_pitch": 1.371
+     },
+     "conf": "C",
+     "src": [
+      "FSB",
+      "FCO"
+     ],
+     "note": "The interval between centres 13 and 14 is 7.37 ft. The camera errors exceed the precision of the model coordinates."
+    },
+    {
+     "item": "Open A deck pillars",
+     "value": "About 9 ft apart, from x 505 to 630 as measured",
+     "ft": {
+      "pitch": 9
+     },
+     "m": {
+      "pitch": 2.743
+     },
+     "conf": "A",
+     "src": [
+      "FSB"
+     ],
+     "note": "Same pitch as the web frames."
+    },
+    {
+     "item": "B deck forward corner",
+     "value": "Open recess. Front post at x 188, after end at x 212 with a rounded corner",
+     "ft": {
+      "x_front": 188,
+      "x_after": 212
+     },
+     "m": {
+      "x_front": 57.302,
+      "x_after": 64.618
+     },
+     "conf": "A",
+     "src": [
+      "FSB"
+     ]
+    },
+    {
+     "item": "B deck private promenades",
+     "value": "Wide windows x 312 to 386, both sides",
+     "ft": {
+      "x_start": 312,
+      "x_end": 386
+     },
+     "m": {
+      "x_start": 95.098,
+      "x_end": 117.653
+     },
+     "conf": "C",
+     "src": [
+      "PORT"
+     ]
+    },
+    {
+     "item": "Cafe Parisien",
+     "value": "17 wide windows on the starboard side",
+     "ft": {
+      "x_start": 572.7,
+      "x_end": 644.7,
+      "pitch": 4.5
+     },
+     "m": {
+      "x_start": 174.559,
+      "x_end": 196.505,
+      "pitch": 1.372
+     },
+     "conf": "A",
+     "src": [
+      "PORT",
+      "FSB",
+      "FCO"
+     ],
+     "note": "B58 through B74. The first and last centres lie at X572.7 and X644.7 ft. Stuart, Cobh and the sidelight diagram agree on the count."
+    },
+    {
+     "item": "C deck second class promenade",
+     "value": "12 wide windows and two doors per side, X 655 to 719",
+     "ft": {
+      "x_start": 655,
+      "x_end": 719
+     },
+     "m": {
+      "x_start": 199.644,
+      "x_end": 219.151
+     },
+     "conf": "C",
+     "src": [
+      "PORT",
+      "FCO"
+     ],
+     "note": "Starboard X in feet 655.7, 660.3, 664.5, 668.8, 673.4 door, 682.0 door, 686.5, 691.0, 695.6, 700.2, 704.8, 709.1, 713.6, 717.9. Port X in feet 655.4, 660.0, 664.5, 669.1, 673.7 door, 682.3 door, 686.8, 691.4, 695.9, 700.5, 705.0, 709.4, 713.9, 718.2. TRMA locates the bays. The Cobh crop at 860,975, width 455 and height 115 pixels, shows the starboard groups of four and eight. The port count rests on TRMA alone."
+    },
+    {
+     "item": "B deck window construction",
+     "value": "Forward rooms: vertical sliding, 32 by 19 in. Others: teak sliding frames, clear glass 25 by 18 in",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "VHL"
+     ],
+     "note": "Written for Olympic."
+    },
+    {
+     "item": "Boat deck entrance and gymnasium windows",
+     "value": "Teak, 2 ft 4 in wide. Rectangular part 3 ft 11 in high, arched top 15 in",
+     "ft": {
+      "width": 2.3333,
+      "rect_height": 3.9167,
+      "arch_height": 1.25
+     },
+     "m": {
+      "width": 0.711,
+      "rect_height": 1.194,
+      "arch_height": 0.381
+     },
+     "conf": "B",
+     "src": [
+      "VHL"
+     ],
+     "note": "The stated dimensions and timber refer to Olympic."
+    },
+    {
+     "item": "Gymnasium window form",
+     "value": "Arched heads, dark frames and small panes",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FGY"
+     ],
+     "note": "Browne photographed Titanic on 11 April. The view gives no independent scale."
+    },
+    {
+     "item": "Gymnasium window lower corners",
+     "value": "Model radius 0.19 ft",
+     "ft": {
+      "radius": 0.19
+     },
+     "m": {
+      "radius": 0.058
+     },
+     "conf": "D",
+     "src": [
+      "FGY",
+      "FCO"
+     ],
+     "note": "The sills are obscured in the Cobh view.",
+     "settled_by": "A dimensioned drawing of the lower frame or a measured square view of the sill."
+    },
+    {
+     "item": "Dining saloon side lights",
+     "value": "A 17 inch opening light above a fixed light with 19 inches clear",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "VHL",
+      "PORT"
+     ],
+     "note": "TRMA gives 19.75 inches for the lower insert. The 19 inch clear sightline allows for the retaining ring."
+    }
+   ]
+  },
+  {
+   "part": "Paint lines and lettering",
+   "items": [
+    {
+     "item": "Black to white boundary",
+     "value": "White starts 3.8 ft above C at side aft of X 125. Forward of X 105 it starts 4.3 ft above C",
+     "ft": {
+      "above_C_side": 3.8
+     },
+     "m": {
+      "above_C_side": 1.158
+     },
+     "conf": "C",
+     "src": [
+      "FSB",
+      "FPB"
+     ],
+     "note": "The two bow photographs constrain the change. The reconstruction eases between the offsets over X 105 to 125. Weighted residual 0.163 ft in parts/hull/forecastle.csv. The edge close to the stem remains uncertain."
+    },
+    {
+     "item": "Yellow line",
+     "value": "10.5 in wide, along the boundary",
+     "ft": {
+      "width": 0.875
+     },
+     "m": {
+      "width": 0.267
+     },
+     "conf": "C",
+     "src": [
+      "PNT"
+     ],
+     "note": "Conflict: the earlier film measured 5 to 6 in forward and 8 to 9 in amidships on a photograph. Plates of 1912 record yellow dark, so they may show it too thin.",
+     "settled_by": "A sharp close photograph of the sheer line, or the paint specification"
+    },
+    {
+     "item": "TITANIC on the bow",
+     "value": "Yellow letters 18 inches high with the outline cut into the plate. X 41 to 56.3. Centre Z about 74.47",
+     "ft": {
+      "height": 1.5,
+      "x_start": 41,
+      "x_end": 56.3,
+      "z": 74.47
+     },
+     "m": {
+      "height": 0.457,
+      "x_start": 12.497,
+      "x_end": 17.16,
+      "z": 22.698
+     },
+     "conf": "C",
+     "src": [
+      "EF",
+      "FSB"
+     ],
+     "note": "Stuart, 10 April. The fit in src/hull/checks/bowfit.mjs uses 15 forecastle lights on the curved side and ship landmarks. Root mean square fit error 1.02 ft. The ends of the name have no independent survey."
+    },
+    {
+     "item": "Stern lettering",
+     "value": "TITANIC above LIVERPOOL, both 12 in high, yellow",
+     "ft": {
+      "height": 1
+     },
+     "m": {
+      "height": 0.305
+     },
+     "conf": "D",
+     "src": [
+      "EF"
+     ],
+     "note": "The earlier film has a quotation of the builder list, not the document. The spacing is not known.",
+     "settled_by": "A sharp photograph of the stern of Titanic"
+    }
+   ]
+  },
+  {
+   "part": "Paint colours",
+   "items": [
+    {
+     "item": "Bottom",
+     "value": "Red antifouling, a red lead brown red",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Hull",
+     "value": "Black",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Superstructure, cowls and most vents",
+     "value": "White. Cowls are white inside too",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Funnels",
+     "value": "White Star buff below, black above",
+     "ft": {},
+     "m": {},
+     "conf": "D",
+     "src": [
+      "PNT"
+     ],
+     "note": "No sample or colour photograph fixes the shade. The guide describes a brownish tawny.",
+     "settled_by": "A paint sample from a White Star funnel of 1912"
+    },
+    {
+     "item": "Masts, lower halves of the well deck sides, crane bases and hatch bases",
+     "value": "Rust brown",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ],
+     "note": "The terra cotta red of the 1997 film is wrong according to the guide."
+    },
+    {
+     "item": "Cranes",
+     "value": "White. Tops of the round bases light grey",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Roofs",
+     "value": "Steel casing roofs dark grey, canvas roofs light grey",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Deck machinery",
+     "value": "Bollards, fairleads, steam winches and drums black. Some electric winch parts green",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Railings",
+     "value": "White with teak caps on most passenger decks",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Benches and deck chairs",
+     "value": "Teak slats. Bronze supports and arms that read close to the wood colour",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Lifeboats",
+     "value": "White outside, dark brown gunwale, stone colour inside",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Skylights",
+     "value": "White. Those of the Marconi room and the officers' lavatory teak",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Stays and shrouds",
+     "value": "Galvanised steel, silver grey",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Ladders",
+     "value": "Black, except most of those on the boat deck",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Stern gear",
+   "items": [
+    {
+     "item": "Stern frame",
+     "value": "68 ft 3 in high, 37 ft 4 in long",
+     "ft": {
+      "height": 68.25,
+      "length": 37.3333
+     },
+     "m": {
+      "height": 20.803,
+      "length": 11.379
+     },
+     "conf": "B",
+     "src": [
+      "SB",
+      "CAST"
+     ]
+    },
+    {
+     "item": "Wing shafts",
+     "value": "39 ft between centres. Boss castings 4 ft 10 in across",
+     "ft": {
+      "distance": 39,
+      "boss_diameter": 4.8333
+     },
+     "m": {
+      "distance": 11.887,
+      "boss_diameter": 1.473
+     },
+     "conf": "B",
+     "src": [
+      "SB",
+      "S217"
+     ]
+    },
+    {
+     "item": "Wing propellers",
+     "value": "Three blades, 23 ft 6 in",
+     "ft": {
+      "diameter": 23.5
+     },
+     "m": {
+      "diameter": 7.163
+     },
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "item": "Centre propeller",
+     "value": "Three blades, 17 ft",
+     "ft": {
+      "diameter": 17
+     },
+     "m": {
+      "diameter": 5.182
+     },
+     "conf": "C",
+     "src": [
+      "PRO",
+      "EF"
+     ],
+     "note": "Mark Chirnside reports that the Harland & Wolff engineering notebooks record three blades for Titanic, slightly larger than the four-bladed one on Olympic. Older books assumed four. I read his account, not the notebook page. The 17 ft comes from the earlier film. No photograph of the Titanic propellers fitted is known.",
+     "settled_by": "The notebook page, or the wreck, where this propeller is buried"
+    },
+    {
+     "item": "Rudder",
+     "value": "78 ft 8 in overall, 15 ft 3 in wide, five cast steel sections. Bolts 2 to 3.5 inches. Forged stock 23.5 inches, pintles 11 inches",
+     "ft": {
+      "height": 78.6667,
+      "width": 15.25,
+      "stock": 1.9583,
+      "pintle": 0.9167
+     },
+     "m": {
+      "height": 23.978,
+      "width": 4.648,
+      "stock": 0.597,
+      "pintle": 0.279
+     },
+     "conf": "B",
+     "src": [
+      "S217",
+      "CAST",
+      "OST"
+     ],
+     "note": "Fig. 17 shows five projecting rows. The text gives five cast sections. It does not identify which row joins the stock."
+    }
+   ]
+  },
+  {
+   "part": "Anchors and forecastle",
+   "items": [
+    {
+     "item": "Centre anchor",
+     "value": "18 ft 6 in long, head 10 ft 9 in wide. Black. Stowed in the well abaft the stem",
+     "ft": {
+      "length": 18.5,
+      "head": 10.75
+     },
+     "m": {
+      "length": 5.639,
+      "head": 3.277
+     },
+     "conf": "A",
+     "src": [
+      "ANC",
+      "F143"
+     ],
+     "note": "Smith, Hingley anchors p. 1 reports 15 tons 16 cwt, or 15.8 long tons. The Shipbuilder, June 1911, p. 125 left column gives 15.5 tons. The weights disagree."
+    },
+    {
+     "item": "Side anchors",
+     "value": "7.75 tons each, Hall type, matt black, housed in the hawse pipes at sea",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "F143",
+      "ANC",
+      "FSB"
+     ],
+     "note": "Stuart shows the starboard cable paid out on 10 April."
+    },
+    {
+     "item": "Hawse pipes",
+     "value": "Each casting lies on the hull tangent at X 17.50, Y \u00b15.880, Z 67.30 ft. The foot spans X 14.546 to 20.437 and Z 62.747 to 71.847",
+     "ft": {
+      "x_low": 14.546,
+      "x_high": 20.437,
+      "z_high": 71.847,
+      "z_low": 62.747,
+      "stem_y": 0,
+      "stem_z": 75.4,
+      "stem_width": 1.56,
+      "stem_height": 3.32
+     },
+     "m": {
+      "x_low": 4.434,
+      "x_high": 6.229,
+      "z_high": 21.899,
+      "z_low": 19.125,
+      "stem_y": 0.0,
+      "stem_z": 22.982,
+      "stem_width": 0.475,
+      "stem_height": 1.012
+     },
+     "conf": "D",
+     "src": [
+      "FSB",
+      "FPB",
+      "S217",
+      "CUTS"
+     ],
+     "note": "The modelled lip crest spans X 14.906 to 19.702 and Z 63.520 to 70.929. The mouth spans X 15.555 to 19.255 and Z 64.405 to 70.122. A single stem hawse at Y 0 and Z 75.40 has a projected opening 1.56 ft wide by 3.32 ft high. The opening spans Z 73.74 to 77.06. Stuart pixels 4640 to 4680 by 2040 to 2120 constrain the estimate. These estimates depend on the bow flare.",
+     "settled_by": "A dimensioned drawing of the casting and bore on Titanic"
+    },
+    {
+     "item": "Side cables",
+     "value": "3.375 in diameter, links up to 36 in long",
+     "ft": {
+      "diameter": 0.2812,
+      "link": 3
+     },
+     "m": {
+      "diameter": 0.086,
+      "link": 0.914
+     },
+     "conf": "B",
+     "src": [
+      "F143",
+      "ANC"
+     ]
+    },
+    {
+     "item": "Centre anchor hawser",
+     "value": "9.5 in circumference",
+     "ft": {
+      "circumference": 0.7917
+     },
+     "m": {
+      "circumference": 0.241
+     },
+     "conf": "A",
+     "src": [
+      "F143"
+     ]
+    },
+    {
+     "item": "Anchor crane",
+     "value": "Centre line, axis near X 22",
+     "ft": {
+      "x": 22
+     },
+     "m": {
+      "x": 6.706
+     },
+     "conf": "D",
+     "src": [
+      "P3",
+      "F143"
+     ],
+     "note": "The plate suggests X 23. The model uses an estimated axis.",
+     "settled_by": "A dimensioned axis on the forecastle plan"
+    },
+    {
+     "item": "Capstans and windlass",
+     "value": "Four exposed capstans forward and one below. Two Napier cable holders driven from below",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "F143",
+      "F33",
+      "P4"
+     ],
+     "note": "The Shipbuilder p. 125. Steam cargo winches aft of No. 1 and abreast of the mast are separate."
+    },
+    {
+     "item": "Mooring pipes",
+     "value": "X 35.5 and 62.6. Oval mouths about 2 ft wide and 1.4 ft high at C plus 0.35 ft",
+     "ft": {
+      "x1": 35.5,
+      "x2": 62.6,
+      "rim": 1.4
+     },
+     "m": {
+      "x1": 10.82,
+      "x2": 19.08,
+      "rim": 0.427
+     },
+     "conf": "D",
+     "src": [
+      "FSB",
+      "FPB"
+     ],
+     "note": "The rim field gives the short axis. Side depth and port registration remain uncertain.",
+     "settled_by": "A measured shell section at the mooring leads"
+    },
+    {
+     "item": "Slots in the well deck side",
+     "value": "x 137 to 138 and 144 to 147, z about 66",
+     "ft": {
+      "x1": 137,
+      "x2": 147,
+      "z": 66
+     },
+     "m": {
+      "x1": 41.758,
+      "x2": 44.806,
+      "z": 20.117
+     },
+     "conf": "D",
+     "src": [
+      "EF"
+     ],
+     "note": "Seen white on the photograph. Taken as freeing ports.",
+     "settled_by": "A close photograph of the forward well deck bulwark"
+    },
+    {
+     "item": "Jackstaff",
+     "value": "None standing",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "EF"
+     ],
+     "note": "The earlier film saw none in its photographs of 10 April. A jackstaff is a harbour fitting."
+    }
+   ]
+  },
+  {
+   "part": "Bridge and houses",
+   "items": [
+    {
+     "item": "Bridge and A deck front",
+     "value": "x 185.5",
+     "ft": {
+      "x": 185.5
+     },
+     "m": {
+      "x": 56.54
+     },
+     "conf": "B",
+     "src": [
+      "P3"
+     ],
+     "note": "The British report text says 190 ft."
+    },
+    {
+     "item": "Navigating bridge shelter",
+     "value": "Nine windows across the forward face",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FBG",
+      "FSB",
+      "FPB"
+     ],
+     "note": "The bridge print shows nine between pixels 621 and 904. The model glass lies at X185.57 ft."
+    },
+    {
+     "item": "Wheelhouse, Titanic",
+     "value": "Flat front. Narrower and longer than on Olympic",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "MEN",
+      "OWH",
+      "P3"
+     ],
+     "note": "The wheelhouse stands about 19 ft aft of the forward shelter on Plate III."
+    },
+    {
+     "item": "Wheelhouse front glazing",
+     "value": "Five model panes at X205.59 ft",
+     "ft": {},
+     "m": {},
+     "conf": "D",
+     "src": [
+      "P3",
+      "FBG"
+     ],
+     "note": "The shelter obscures the wheelhouse in the forward views.",
+     "settled_by": "A Titanic front elevation or a photograph that separates the two rows."
+    },
+    {
+     "item": "Wheelhouse size",
+     "value": "Not measured. Scale from planboat.json, then narrow it",
+     "ft": {},
+     "m": {},
+     "conf": "D",
+     "src": [
+      "MEN"
+     ],
+     "note": "The plan is the Olympic form.",
+     "settled_by": "The builder plan with the Titanic change in light lines"
+    },
+    {
+     "item": "Bridge bulwark",
+     "value": "Front wood, sides steel, steel abaft the cabs",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "MEN"
+     ],
+     "note": "Olympic had wood abaft the cabs."
+    },
+    {
+     "item": "Skid lights in the officers' house",
+     "value": "Round",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "MEN"
+     ],
+     "note": "Oval on Olympic."
+    },
+    {
+     "item": "Compass platform",
+     "value": "Amidships on the centre line. 12 ft above the ironwork, 78 ft above the water, so z about 112.6",
+     "ft": {
+      "height": 12,
+      "z": 112.6
+     },
+     "m": {
+      "height": 3.658,
+      "z": 34.32
+     },
+     "conf": "B",
+     "src": [
+      "SB",
+      "P3"
+     ]
+    },
+    {
+     "item": "Expansion joints",
+     "value": "x 283 and 513",
+     "ft": {
+      "x1": 283,
+      "x2": 513
+     },
+     "m": {
+      "x1": 86.258,
+      "x2": 156.362
+     },
+     "conf": "B",
+     "src": [
+      "P3"
+     ]
+    },
+    {
+     "item": "Boat deck after end",
+     "value": "x 688",
+     "ft": {
+      "x": 688
+     },
+     "m": {
+      "x": 209.702
+     },
+     "conf": "B",
+     "src": [
+      "P3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Funnels",
+   "items": [
+    {
+     "item": "Centres at the boat deck",
+     "value": "x 245.6, 363.0, 481.4, 597.9",
+     "ft": {
+      "f1": 245.6,
+      "f2": 363,
+      "f3": 481.4,
+      "f4": 597.9
+     },
+     "m": {
+      "f1": 74.859,
+      "f2": 110.642,
+      "f3": 146.731,
+      "f4": 182.24
+     },
+     "conf": "B",
+     "src": [
+      "P3"
+     ]
+    },
+    {
+     "item": "Section",
+     "value": "Ellipse 24 ft 6 in fore and aft by 19 ft",
+     "ft": {
+      "length": 24.5,
+      "width": 19
+     },
+     "m": {
+      "length": 7.468,
+      "width": 5.791
+     },
+     "conf": "B",
+     "src": [
+      "SB",
+      "F47"
+     ],
+     "note": "The Shipbuilder gives the shared section. Figure 47 shows Olympic. The photograph has no scale for either axis."
+    },
+    {
+     "item": "Rake",
+     "value": "2 in per ft. Rim and colour line are cut square to the rake",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "SB",
+      "EF"
+     ]
+    },
+    {
+     "item": "Height of the rim, mean",
+     "value": "z 165",
+     "ft": {
+      "z": 165,
+      "low": 163,
+      "high": 171
+     },
+     "m": {
+      "z": 50.292,
+      "low": 49.682,
+      "high": 52.121
+     },
+     "conf": "B",
+     "src": [
+      "DAT",
+      "FSB",
+      "FPB",
+      "FST",
+      "FCO"
+     ],
+     "note": "Conflict: the 1911 elevation gives 173, popular books 175 above the keel. Four Titanic photographs give 164 to 168 once the masts are set to their printed height.",
+     "settled_by": "The builder funnel drawing"
+    },
+    {
+     "item": "Colour line, mean",
+     "value": "z 147",
+     "ft": {
+      "z": 147
+     },
+     "m": {
+      "z": 44.806
+     },
+     "conf": "A",
+     "src": [
+      "FSB"
+     ],
+     "note": "Readings 146.8, 147.3, 147.8 and 145.9 on the centre plane."
+    },
+    {
+     "item": "Whistles",
+     "value": "Three bells of 9, 15 and 12 in. Set 4 ft 2.5 in high and 3 ft 6 in wide. Working sets on funnels 1 and 2",
+     "ft": {
+      "height": 4.2083,
+      "width": 3.5
+     },
+     "m": {
+      "height": 1.283,
+      "width": 1.067
+     },
+     "conf": "B",
+     "src": [
+      "F71",
+      "SB"
+     ],
+     "note": "Photographs show bells on all four."
+    },
+    {
+     "item": "Stays",
+     "value": "Six a side on each funnel, 4 in circumference",
+     "ft": {
+      "circumference": 0.3333
+     },
+     "m": {
+      "circumference": 0.102
+     },
+     "conf": "C",
+     "src": [
+      "RSZ",
+      "RIG"
+     ]
+    },
+    {
+     "item": "Pipes",
+     "value": "Fore and aft on the funnels. Tank room pipes differ from Olympic, see fix.txt",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "FIX"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Masts and rigging",
+   "items": [
+    {
+     "item": "Foremast",
+     "value": "Foot x 116.5 on the forecastle. Truck x 142.0, z 239.5",
+     "ft": {
+      "x_foot": 116.5,
+      "x_truck": 142,
+      "z_truck": 239.5
+     },
+     "m": {
+      "x_foot": 35.509,
+      "x_truck": 43.282,
+      "z_truck": 73.0
+     },
+     "conf": "B",
+     "src": [
+      "DAT"
+     ]
+    },
+    {
+     "item": "Mainmast",
+     "value": "Foot x 713.9 at the A deck house. Truck x 740.5, z 239.5",
+     "ft": {
+      "x_foot": 713.9,
+      "x_truck": 740.5,
+      "z_truck": 239.5
+     },
+     "m": {
+      "x_foot": 217.597,
+      "x_truck": 225.704,
+      "z_truck": 73.0
+     },
+     "conf": "B",
+     "src": [
+      "DAT"
+     ]
+    },
+    {
+     "item": "Rake",
+     "value": "2 in per ft",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "SB"
+     ]
+    },
+    {
+     "item": "Lower mast heads",
+     "value": "Hounds z about 162.7 on both. Topmast step z about 194",
+     "ft": {
+      "hounds": 162.7,
+      "step": 194
+     },
+     "m": {
+      "hounds": 49.591,
+      "step": 59.131
+     },
+     "conf": "B",
+     "src": [
+      "P3"
+     ]
+    },
+    {
+     "item": "Crow's nest",
+     "value": "z 118.8 to 125.1, x about 122",
+     "ft": {
+      "z_floor": 118.8,
+      "z_rim": 125.1,
+      "x": 122
+     },
+     "m": {
+      "z_floor": 36.21,
+      "z_rim": 38.13,
+      "x": 37.186
+     },
+     "conf": "D",
+     "src": [
+      "P3"
+     ],
+     "note": "Conflict: the often quoted 95 ft above the water gives z 129.5.",
+     "settled_by": "A Titanic photograph square to the foremast"
+    },
+    {
+     "item": "Aerial",
+     "value": "Four silicon bronze wires, about 450 ft long",
+     "ft": {
+      "length": 450
+     },
+     "m": {
+      "length": 137.16
+     },
+     "conf": "C",
+     "src": [
+      "RIG",
+      "MAR"
+     ]
+    },
+    {
+     "item": "Aerial spacing",
+     "value": "Outer pairs 6 ft, inner 8 ft",
+     "ft": {
+      "outer": 6,
+      "inner": 8
+     },
+     "m": {
+      "outer": 1.829,
+      "inner": 2.438
+     },
+     "conf": "D",
+     "src": [
+      "RIG",
+      "MAR"
+     ],
+     "note": "Conflict: the Marconi article gives 30 ft spreaders with 9 ft between wires.",
+     "settled_by": "The Marconi installation drawing"
+    },
+    {
+     "item": "Mast stays",
+     "value": "3 to 5.5 in circumference, each named in rigsizes.txt",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "RSZ"
+     ]
+    },
+    {
+     "item": "Cargo spans",
+     "value": "Taken down at sea",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "RIG"
+     ]
+    },
+    {
+     "item": "Motor car derrick",
+     "value": "On the foremast, stowed against its after side",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "RIG",
+      "EF"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Boats and davits",
+   "items": [
+    {
+     "item": "Boats",
+     "value": "14 lifeboats 30 by 9 by 4 ft, 2 cutters 25 ft, 4 Engelhardt boats. 20 in all",
+     "ft": {
+      "length": 30,
+      "breadth": 9,
+      "depth": 4,
+      "cutter_length": 25
+     },
+     "m": {
+      "length": 9.144,
+      "breadth": 2.743,
+      "depth": 1.219,
+      "cutter_length": 7.62
+     },
+     "conf": "A",
+     "src": [
+      "ACC",
+      "BTS",
+      "COL"
+     ]
+    },
+    {
+     "item": "Centres of the lifeboats",
+     "value": "x 263.3, 296.6, 329.8, 550.5, 584.3, 617.1, 650.0, both sides",
+     "ft": {
+      "b3": 263.3,
+      "b5": 296.6,
+      "b7": 329.8,
+      "b9": 550.5,
+      "b11": 584.3,
+      "b13": 617.1,
+      "b15": 650
+     },
+     "m": {
+      "b3": 80.254,
+      "b5": 90.404,
+      "b7": 100.523,
+      "b9": 167.792,
+      "b11": 178.095,
+      "b13": 188.092,
+      "b15": 198.12
+     },
+     "conf": "B",
+     "src": [
+      "P3",
+      "FSB"
+     ],
+     "note": "The after four read 550, 583, 616 and 649 on the photograph."
+    },
+    {
+     "item": "Centres of the cutters, boats 1 and 2",
+     "value": "x 226",
+     "ft": {
+      "x": 226
+     },
+     "m": {
+      "x": 68.885
+     },
+     "conf": "A",
+     "src": [
+      "FSB",
+      "EF"
+     ],
+     "note": "Reading 224 on the side plane and 226.5 in the earlier film. The drawing puts the boat at 230.5 and is not followed."
+    },
+    {
+     "item": "Engelhardt boats",
+     "value": "A and B on the officers' house roof. C and D on deck by the cutters",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "ACC"
+     ]
+    },
+    {
+     "item": "Cutters at sea",
+     "value": "Swung out",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "EF"
+     ]
+    },
+    {
+     "item": "Davits",
+     "value": "16 sets, Welin double acting. One twin frame carries the two arms between neighbouring boats",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "F143",
+      "DAV"
+     ]
+    },
+    {
+     "item": "Davit colour",
+     "value": "Arms and frames white, blocks and gear dark",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FBD"
+     ],
+     "note": "Fig. 143 shows dark arms. That is Olympic, so do not copy it."
+    },
+    {
+     "item": "Boat covers",
+     "value": "Light canvas on the lifeboats",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FBD"
+     ]
+    },
+    {
+     "item": "Chocks",
+     "value": "Inboard chock only",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "DAV",
+      "BTS"
+     ]
+    },
+    {
+     "item": "Boat winches",
+     "value": "Four electric, 15 cwt",
+     "ft": {},
+     "m": {},
+     "conf": "B",
+     "src": [
+      "F143",
+      "P3"
+     ]
+    },
+    {
+     "item": "Boat deck rail",
+     "value": "About 4 ft high",
+     "ft": {
+      "height": 4
+     },
+     "m": {
+      "height": 1.219
+     },
+     "conf": "D",
+     "src": [
+      "FSB"
+     ],
+     "note": "Reads 4 to 5 ft on the side plane, error about 1 ft.",
+     "settled_by": "A builder rail detail"
+    }
+   ]
+  },
+  {
+   "part": "Cranes, vents and deck fittings",
+   "items": [
+    {
+     "item": "Forward well cranes",
+     "value": "Two of 2.5 tons, x about 172, Y about 24 each side",
+     "ft": {
+      "x": 172,
+      "y": 24
+     },
+     "m": {
+      "x": 52.426,
+      "y": 7.315
+     },
+     "conf": "B",
+     "src": [
+      "P3",
+      "EF"
+     ]
+    },
+    {
+     "item": "Cranes at hatch 4",
+     "value": "Two of 1.5 tons, x about 726.5, Y about 25 each side",
+     "ft": {
+      "x": 726.5,
+      "y": 25
+     },
+     "m": {
+      "x": 221.437,
+      "y": 7.62
+     },
+     "conf": "B",
+     "src": [
+      "P3"
+     ]
+    },
+    {
+     "item": "Poop cranes",
+     "value": "Two of 2.5 tons, x 787.6, Y 24.4 each side. Base 12.4 ft across",
+     "ft": {
+      "x": 787.6,
+      "y": 24.4,
+      "base": 12.4
+     },
+     "m": {
+      "x": 240.06,
+      "y": 7.437,
+      "base": 3.78
+     },
+     "conf": "A",
+     "src": [
+      "FPO",
+      "P3"
+     ],
+     "note": "The base size is a photograph reading, error about 2 ft."
+    },
+    {
+     "item": "Crane jibs",
+     "value": "About 30 ft long. Lowered at Queenstown",
+     "ft": {
+      "length": 30
+     },
+     "m": {
+      "length": 9.144
+     },
+     "conf": "D",
+     "src": [
+      "EF"
+     ],
+     "settled_by": "A crane drawing by the maker"
+    },
+    {
+     "item": "Fans",
+     "value": "64 Sirocco fans on the ship. Vent 37, starboard aft corner of the house under funnel 3, is a standard 35 in unit",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "VHL",
+      "RVT"
+     ]
+    },
+    {
+     "item": "Vents forward of funnel 4",
+     "value": "Two 20 in cowl and motor units, with a curled vent at the centre",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "FIX"
+     ],
+     "note": "Olympic differed."
+    },
+    {
+     "item": "Hooded vents near funnel 1",
+     "value": "x about 224 to starboard and 266 to port",
+     "ft": {
+      "x_starboard": 224,
+      "x_port": 266
+     },
+     "m": {
+      "x_starboard": 68.275,
+      "x_port": 81.077
+     },
+     "conf": "D",
+     "src": [
+      "EF"
+     ],
+     "note": "Shape and height are not certain.",
+     "settled_by": "A photograph from the boat deck"
+    },
+    {
+     "item": "Benches",
+     "value": "Slatted seat and back with scrolled metal ends and arms",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FBD"
+     ]
+    },
+    {
+     "item": "Deck chairs",
+     "value": "Folding, slatted, stacked by the raised roof of the after deckhouse in the photograph",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FBD"
+     ]
+    },
+    {
+     "item": "Rails round the raised roofs",
+     "value": "White. A top rail and two lower bars above a solid coaming",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FBD"
+     ]
+    },
+    {
+     "item": "Breakwater",
+     "value": "White, with hawsers coiled against it in harbour",
+     "ft": {},
+     "m": {},
+     "conf": "A",
+     "src": [
+      "FBR"
+     ]
+    },
+    {
+     "item": "Small vents, skylights and benches",
+     "value": "Take the places from planboat.json and the A deck plan",
+     "ft": {},
+     "m": {},
+     "conf": "D",
+     "src": [
+      "P3"
+     ],
+     "note": "No Titanic source for each bench or small vent was found.",
+     "settled_by": "The builder boat deck plan for Titanic"
+    }
+   ]
+  },
+  {
+   "part": "Decking",
+   "items": [
+    {
+     "item": "Wood",
+     "value": "Yellow pine on passenger decks. Pitch pine on the forecastle, well decks and poop. Teak margins",
+     "ft": {},
+     "m": {},
+     "conf": "C",
+     "src": [
+      "PNT"
+     ]
+    },
+    {
+     "item": "Plank width",
+     "value": "Not found. Model 5 in",
+     "ft": {
+      "width": 0.4167
+     },
+     "m": {
+      "width": 0.127
+     },
+     "conf": "D",
+     "src": [
+      "WD"
+     ],
+     "note": "The 5 in is my assumption.",
+     "settled_by": "The builder specification, or a scaled close photograph"
+    },
+    {
+     "item": "Waterways",
+     "value": "7 in on the boat deck and A, 13 in on B, 15.5 in on C",
+     "ft": {
+      "boat_A": 0.5833,
+      "B": 1.0833,
+      "C": 1.2917
+     },
+     "m": {
+      "boat_A": 0.178,
+      "B": 0.33,
+      "C": 0.394
+     },
+     "conf": "C",
+     "src": [
+      "MEN"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Poop",
+   "items": [
+    {
+     "item": "Front",
+     "value": "x 775.5",
+     "ft": {
+      "x": 775.5
+     },
+     "m": {
+      "x": 236.372
+     },
+     "conf": "B",
+     "src": [
+      "P4"
+     ]
+    },
+    {
+     "item": "Docking bridge",
+     "value": "x about 842 to 846",
+     "ft": {
+      "x_start": 842,
+      "x_end": 846
+     },
+     "m": {
+      "x_start": 256.642,
+      "x_end": 257.861
+     },
+     "conf": "B",
+     "src": [
+      "P3"
+     ]
+    },
+    {
+     "item": "Capstans",
+     "value": "Five drums. Read at x 860, Y 14 each side, and x 832.5, Y 22 each side",
+     "ft": {
+      "x1": 860,
+      "y1": 14,
+      "x2": 832.5,
+      "y2": 22
+     },
+     "m": {
+      "x1": 262.128,
+      "y1": 4.267,
+      "x2": 253.746,
+      "y2": 6.706
+     },
+     "conf": "D",
+     "src": [
+      "F143",
+      "FPO"
+     ],
+     "note": "The photograph grid is weak aft of x 800.",
+     "settled_by": "planB.json, read again against a second photograph"
+    },
+    {
+     "item": "Ensign staff",
+     "value": "Heel x 879.1 on the centreline. Tip x 888.5, y 0, z 101",
+     "ft": {
+      "x": 879.1,
+      "y": 0,
+      "tip_x": 888.5,
+      "tip_y": 0,
+      "tip_z": 101
+     },
+     "m": {
+      "x": 267.95,
+      "y": 0.0,
+      "tip_x": 270.815,
+      "tip_y": 0.0,
+      "tip_z": 30.785
+     },
+     "conf": "D",
+     "src": [
+      "FST",
+      "FCH",
+      "EST"
+     ],
+     "note": "The two projections give heel x 879.14 and 879.06 by extrapolation. Tip x ranges between 887.32 and 890.40. Plate IV does not confirm the earlier x 871.",
+     "settled_by": "A dimensioned poop plan or an unobstructed view of the heel"
+    }
+   ]
+  },
+  {
+   "part": "Draught",
+   "items": [
+    {
+     "item": "Load draught",
+     "value": "34 ft 7 in",
+     "ft": {
+      "z": 34.5833
+     },
+     "m": {
+      "z": 10.541
+     },
+     "conf": "A",
+     "src": [
+      "WIL"
+     ]
+    },
+    {
+     "item": "Leaving Southampton",
+     "value": "33 ft 8 in forward, 34 ft 4 in aft",
+     "ft": {
+      "fwd": 33.6667,
+      "aft": 34.3333
+     },
+     "m": {
+      "fwd": 10.262,
+      "aft": 10.465
+     },
+     "conf": "D",
+     "src": [
+      "DAT"
+     ],
+     "note": "Commonly quoted. I did not find it in the inquiry texts on disk, and I opened no primary source.",
+     "settled_by": "The surveyor or officer record of 10 April 1912"
+    }
+   ]
+  }
+ ],
+ "titanic_vs_olympic": [
+  {
+   "feature": "A deck promenade",
+   "titanic": "forward half glazed",
+   "olympic": "open for its whole length",
+   "conf": "A",
+   "src": "FSB"
+  },
+  {
+   "feature": "B deck side",
+   "titanic": "private suites, two private promenades, uneven windows",
+   "olympic": "promenade, even windows",
+   "conf": "B",
+   "src": "PORT P4"
+  },
+  {
+   "feature": "B deck aft",
+   "titanic": "Cafe Parisien to starboard, restaurant extended to port",
+   "olympic": "not fitted",
+   "conf": "B",
+   "src": "PORT"
+  },
+  {
+   "feature": "Wheelhouse",
+   "titanic": "flat front, narrower and longer",
+   "olympic": "curved front",
+   "conf": "A",
+   "src": "MEN OWH"
+  },
+  {
+   "feature": "Officers' house",
+   "titanic": "front altered for the wheelhouse",
+   "olympic": "as on the 1911 plan",
+   "conf": "C",
+   "src": "MEN"
+  },
+  {
+   "feature": "Skid lights",
+   "titanic": "round",
+   "olympic": "oval",
+   "conf": "C",
+   "src": "MEN"
+  },
+  {
+   "feature": "Cabins A36 and A37",
+   "titanic": "present, aft first class entrance",
+   "olympic": "not fitted",
+   "conf": "C",
+   "src": "MEN"
+  },
+  {
+   "feature": "Bulwark abaft the bridge cabs",
+   "titanic": "steel",
+   "olympic": "wood",
+   "conf": "C",
+   "src": "MEN"
+  },
+  {
+   "feature": "Vents forward of funnel 4",
+   "titanic": "two cowl and motor units",
+   "olympic": "rectangular duct and one tall vent when new",
+   "conf": "C",
+   "src": "FIX"
+  },
+  {
+   "feature": "Tank room pipes",
+   "titanic": "moved aft to clear the engineers' smoke room",
+   "olympic": "as first built",
+   "conf": "C",
+   "src": "FIX"
+  },
+  {
+   "feature": "Hull straps",
+   "titanic": "fitted before the maiden voyage, see shell plating",
+   "olympic": "added in service",
+   "conf": "C",
+   "src": "STR"
+  },
+  {
+   "feature": "Centre propeller",
+   "titanic": "three blades",
+   "olympic": "four blades",
+   "conf": "C",
+   "src": "PRO OPR"
+  }
+ ],
+ "calibrations": [
+  {
+   "name": "profile1911",
+   "calibration": "refs/exterior/cal/profile1911.json",
+   "image": "refs/earlier-film/refship/plan.png",
+   "grid": "refs/exterior/grids/profile1911-grid.png",
+   "rms_fit_ft": 0.122,
+   "max_fit_ft": 0.184,
+   "rms_check_ft": 1.568,
+   "max_check_ft": 2.906,
+   "n_fit": 5,
+   "n_check": 8,
+   "note": "1911 side plan, starboard side, stem to the right. z set from the drawn 34 ft 7 in waterline and the keel line. The drawing shows about 2 ft less sheer at the bow than the builder lines and the British report, so deck rows sit up to 2 ft above the drawn decks near the stem."
+  },
+  {
+   "name": "elevation",
+   "calibration": "refs/exterior/cal/elevation.json",
+   "image": "refs/below/plates/p317.png",
+   "grid": "refs/exterior/grids/elevation-grid.png",
+   "rms_fit_ft": 0.119,
+   "max_fit_ft": 0.177,
+   "rms_check_ft": 1.198,
+   "max_check_ft": 1.328,
+   "n_fit": 6,
+   "n_check": 3,
+   "note": "Shipbuilder 1911 Plate III. X from the 15 bulkheads after a constant 1.4 ft shift was removed; residual after the shift 0.4 ft rms, max 1.6 (bulkhead P). Deck lines read 0.7 to 1.0 ft higher than the datum."
+  },
+  {
+   "name": "midship",
+   "calibration": "refs/exterior/cal/midship.json",
+   "image": "refs/exterior/shipbuilder/sb-212.jpg",
+   "grid": "refs/exterior/grids/midship-grid.png",
+   "rms_fit_ft": 0.001,
+   "max_fit_ft": 0.002,
+   "rms_check_ft": 0.603,
+   "max_check_ft": 0.863,
+   "n_fit": 6,
+   "n_check": 4,
+   "note": "Shipbuilder 1911 Fig 14, half midship section"
+  },
+  {
+   "name": "planboat",
+   "calibration": "refs/exterior/cal/planboat.json",
+   "image": "refs/below/plates/p317.png",
+   "grid": "refs/exterior/grids/planboat-grid.png",
+   "rms_fit_ft": 0.0,
+   "max_fit_ft": 0.0,
+   "rms_check_ft": 1.073,
+   "max_check_ft": 1.073,
+   "n_fit": 4,
+   "n_check": 1,
+   "note": "Plate III. Registered to B deck by the casing lines near the centre line. This plan sits about 7 ft off the elevation printed above it, so do not project straight down. The British report says the boat deck starts 190 ft from the bow; this calibration gives 185."
+  },
+  {
+   "name": "planA",
+   "calibration": "refs/exterior/cal/planA.json",
+   "image": "refs/below/plates/p317.png",
+   "grid": "refs/exterior/grids/planA-grid.png",
+   "rms_fit_ft": 0.0,
+   "max_fit_ft": 0.0,
+   "rms_check_ft": 0.837,
+   "max_check_ft": 0.837,
+   "n_fit": 4,
+   "n_check": 1,
+   "note": "Plate III. Registered to B deck by the casing lines near the centre line. This plan sits about 7 ft off the elevation printed above it, so do not project straight down. The British report says the boat deck starts 190 ft from the bow; this calibration gives 185."
+  },
+  {
+   "name": "planB",
+   "calibration": "refs/exterior/cal/planB.json",
+   "image": "refs/below/plates/p319.png",
+   "grid": "refs/exterior/grids/planB-grid.png",
+   "rms_fit_ft": 0.0,
+   "max_fit_ft": 0.0,
+   "rms_check_ft": 0.309,
+   "max_check_ft": 0.574,
+   "n_fit": 4,
+   "n_check": 5,
+   "note": "Plate IV: B deck, with the forecastle and poop on the same line. X residuals ft: stem at forecastle rail -0.0, B front, frame 83F -0.3, casings, registered to C +0.6, poop front, frame 117A -0.3, poop end +0.0. Scale 11.671 px/ft."
+  },
+  {
+   "name": "planC",
+   "calibration": "refs/exterior/cal/planC.json",
+   "image": "refs/below/plates/p319.png",
+   "grid": "refs/exterior/grids/planC-grid.png",
+   "rms_fit_ft": 0.0,
+   "max_fit_ft": 0.0,
+   "rms_check_ft": 0.321,
+   "max_check_ft": 0.405,
+   "n_fit": 4,
+   "n_check": 5,
+   "note": "Plate IV. X residuals ft: stem +0.4, front, 83F -0.4, casings, registered to D -0.1, poop front -0.2, stern +0.4. Scale 11.635 px/ft."
+  },
+  {
+   "name": "planD",
+   "calibration": "refs/exterior/cal/planD.json",
+   "image": "refs/below/plates/p319.png",
+   "grid": "refs/exterior/grids/planD-grid.png",
+   "rms_fit_ft": 0.0,
+   "max_fit_ft": 0.0,
+   "rms_check_ft": 0.35,
+   "max_check_ft": 0.496,
+   "n_fit": 4,
+   "n_check": 3,
+   "note": "Plate IV. X residuals ft: stem +0.2, casings, registered to E -0.5, stern, from C deck outline and counter +0.3. Scale 11.596 px/ft."
+  },
+  {
+   "name": "planE",
+   "calibration": "refs/exterior/cal/planE.json",
+   "image": "refs/below/plates/p319.png",
+   "grid": "refs/exterior/grids/planE-grid.png",
+   "rms_fit_ft": 0.0,
+   "max_fit_ft": 0.0,
+   "rms_check_ft": 0.934,
+   "max_check_ft": 1.536,
+   "n_fit": 4,
+   "n_check": 14,
+   "note": "X from 14 of 24 bulkhead hits, rms 0.93 ft, max 1.53 ft. Y from the deck side amidships, rms 0.26 ft. Scale 11.596 px/ft along, 11.414 px/ft across."
+  },
+  {
+   "name": "planF",
+   "calibration": "refs/exterior/cal/planF.json",
+   "image": "refs/below/plates/p321.png",
+   "grid": "refs/exterior/grids/planF-grid.png",
+   "rms_fit_ft": 0.002,
+   "max_fit_ft": 0.002,
+   "rms_check_ft": 0.778,
+   "max_check_ft": 1.439,
+   "n_fit": 4,
+   "n_check": 16,
+   "note": "X from 16 of 26 bulkhead hits, rms 0.78 ft, max 1.44 ft. Y from the deck side amidships, rms 0.15 ft. Scale 11.666 px/ft along, 11.615 px/ft across."
+  },
+  {
+   "name": "planG",
+   "calibration": "refs/exterior/cal/planG.json",
+   "image": "refs/below/plates/p321.png",
+   "grid": "refs/exterior/grids/planG-grid.png",
+   "rms_fit_ft": 0.003,
+   "max_fit_ft": 0.003,
+   "rms_check_ft": 0.701,
+   "max_check_ft": 1.59,
+   "n_fit": 4,
+   "n_check": 21,
+   "note": "X from 21 of 26 bulkhead hits, rms 0.70 ft, max 1.59 ft. Y from the deck side amidships, rms 0.06 ft. Scale 11.607 px/ft along, 11.605 px/ft across."
+  },
+  {
+   "name": "planO",
+   "calibration": "refs/exterior/cal/planO.json",
+   "image": "refs/below/plates/p321.png",
+   "grid": "refs/exterior/grids/planO-grid.png",
+   "rms_fit_ft": 0.002,
+   "max_fit_ft": 0.002,
+   "rms_check_ft": 0.626,
+   "max_check_ft": 1.482,
+   "n_fit": 4,
+   "n_check": 24,
+   "note": "X from 24 of 26 bulkhead hits, rms 0.63 ft, max 1.49 ft. Y from the deck side amidships, rms 0.21 ft. Scale 11.642 px/ft along, 11.336 px/ft across."
+  },
+  {
+   "name": "planT",
+   "calibration": "refs/exterior/cal/planT.json",
+   "image": "refs/below/plates/p321.png",
+   "grid": "refs/exterior/grids/planT-grid.png",
+   "rms_fit_ft": 0.002,
+   "max_fit_ft": 0.002,
+   "rms_check_ft": 0.469,
+   "max_check_ft": 0.874,
+   "n_fit": 4,
+   "n_check": 24,
+   "note": "X from 24 of 28 bulkhead hits, rms 0.47 ft, max 0.88 ft. Y from the deck side amidships, rms 0.22 ft. Scale 11.620 px/ft along, 11.707 px/ft across."
+  },
+  {
+   "name": "photo-starboard-bow",
+   "calibration": "refs/exterior/cal/photo-starboard-bow.json",
+   "image": "refs/exterior/photos/rms-titanic-3.jpg",
+   "grid": "refs/exterior/grids/photo-starboard-bow-grid.png",
+   "rms_fit_ft": 1.484,
+   "max_fit_ft": 2.237,
+   "rms_check_ft": 1.977,
+   "max_check_ft": 3.245,
+   "n_fit": 6,
+   "n_check": 3,
+   "note": "Starboard bow leaving Southampton, 10 April 1912, F G O Stuart."
+  },
+  {
+   "name": "photo-superstructure",
+   "calibration": "refs/exterior/cal/photo-superstructure.json",
+   "image": "refs/exterior/photos/rms-titanic-3.jpg",
+   "grid": "refs/exterior/grids/photo-superstructure-grid.png",
+   "rms_fit_ft": 0.9,
+   "max_fit_ft": 1.278,
+   "rms_check_ft": 0.679,
+   "max_check_ft": 1.167,
+   "n_fit": 7,
+   "n_check": 5,
+   "note": "Starboard side plane, Y about +46 ft, not the centre plane. Good for x 185 to 720 only, where the side is nearly flat. B window heights are assumed 5.45 ft over the deck."
+  },
+  {
+   "name": "photo-port-bow",
+   "calibration": "refs/exterior/cal/photo-port-bow.json",
+   "image": "refs/exterior/photos/rms-titanic-4.jpg",
+   "grid": "refs/exterior/grids/photo-port-bow-grid.png",
+   "rms_fit_ft": 1.814,
+   "max_fit_ft": 2.715,
+   "rms_check_ft": 3.023,
+   "max_check_ft": 3.539,
+   "n_fit": 6,
+   "n_check": 2,
+   "note": "Port bow, April 1912."
+  },
+  {
+   "name": "photo-cobh",
+   "calibration": "refs/exterior/cal/photo-cobh.json",
+   "image": "refs/exterior/photos/titanic-at-cobh.jpg",
+   "grid": "refs/exterior/grids/photo-cobh-grid.png",
+   "rms_fit_ft": 1.093,
+   "max_fit_ft": 2.035,
+   "rms_check_ft": 3.263,
+   "max_check_ft": 5.427,
+   "n_fit": 6,
+   "n_check": 3,
+   "note": "Starboard side, Queenstown, 11 April 1912. Horizon view, close to a side elevation."
+  },
+  {
+   "name": "photo-stern",
+   "calibration": "refs/exterior/cal/photo-stern.json",
+   "image": "refs/exterior/photos/rms-titanic-2.jpg",
+   "grid": "refs/exterior/grids/photo-stern-grid.png",
+   "rms_fit_ft": 1.16,
+   "max_fit_ft": 1.671,
+   "rms_check_ft": 0.871,
+   "max_check_ft": 1.142,
+   "n_fit": 5,
+   "n_check": 2,
+   "note": "Stern from the starboard quarter, leaving Belfast, 2 April 1912, Welch H1721."
+  },
+  {
+   "name": "photo-poop-deck",
+   "calibration": "refs/exterior/cal/photo-poop-deck.json",
+   "image": "refs/exterior/photos/poop-deck-from-boat-deck.jpg",
+   "grid": "refs/exterior/grids/photo-poop-deck-grid.png",
+   "rms_fit_ft": 0.818,
+   "max_fit_ft": 1.105,
+   "rms_check_ft": 2.32,
+   "max_check_ft": 3.039,
+   "n_fit": 6,
+   "n_check": 2,
+   "note": "Poop deck plane, looking aft, so starboard is on the left. Queenstown, 11 April 1912, Cork Examiner. Weak aft of x 800, where nothing pins it."
+  }
+ ]
+}

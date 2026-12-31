@@ -1,0 +1,10917 @@
+{
+ "title": "Sidelights and hull windows of Titanic, both sides",
+ "version": "1",
+ "units": "x_ft aft of stem. Starboard size_in arrays and rim_in are width then height in inches. Port strings give height then width where unequal. Named glass dimensions are in inches.",
+ "starboard": {
+  "conf": "C",
+  "src": "Bob Read, Titanic shell plating drawing rev 9 (refs/exterior/cad/Titanic9.pdf), measured from the vector lines",
+  "error_ft": 0.1,
+  "rows": {
+   "C": [
+    {
+     "x_ft": 187.5,
+     "girth_ft": 101.1,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 193.5,
+     "girth_ft": 101.88,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 199.5,
+     "girth_ft": 102.72,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 205.5,
+     "girth_ft": 103.48,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 211.5,
+     "girth_ft": 104.32,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 217.5,
+     "girth_ft": 105.03,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 223.5,
+     "girth_ft": 105.72,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 229.5,
+     "girth_ft": 106.39,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 235.5,
+     "girth_ft": 107.04,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 241.5,
+     "girth_ft": 107.64,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 247.5,
+     "girth_ft": 108.19,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 253.5,
+     "girth_ft": 108.69,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 259.5,
+     "girth_ft": 109.08,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 265.5,
+     "girth_ft": 109.51,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 271.5,
+     "girth_ft": 109.83,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 277.5,
+     "girth_ft": 110.13,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 283.5,
+     "girth_ft": 110.35,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 289.5,
+     "girth_ft": 110.6,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 295.5,
+     "girth_ft": 110.8,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 301.4,
+     "girth_ft": 110.97,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 307.5,
+     "girth_ft": 111.15,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 313.4,
+     "girth_ft": 111.27,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 316.4,
+     "girth_ft": 111.35,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 322.5,
+     "girth_ft": 111.5,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 328.6,
+     "girth_ft": 111.57,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 334.5,
+     "girth_ft": 111.63,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 343.4,
+     "girth_ft": 111.73,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 352.5,
+     "girth_ft": 111.86,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 355.5,
+     "girth_ft": 111.88,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 361.5,
+     "girth_ft": 111.91,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 367.5,
+     "girth_ft": 111.88,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 370.5,
+     "girth_ft": 111.89,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "size_source": "Stuart rms-titanic-3, small beside a 10 in light, A. TRMA port list opposite, 12 in, B. The Read rim_in is the drawing symbol. Outer flange unconfirmed. See parts/exterior-shell/C-overlay.csv.",
+     "glass_width_in": 12,
+     "glass_height_in": 12
+    },
+    {
+     "x_ft": 376.5,
+     "girth_ft": 111.87,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 382.5,
+     "girth_ft": 111.84,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 388.5,
+     "girth_ft": 111.79,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 394.5,
+     "girth_ft": 111.74,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 397.5,
+     "girth_ft": 111.73,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 400.5,
+     "girth_ft": 111.75,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "size_source": "Stuart rms-titanic-3, small beside a 10 in light, A. TRMA port list opposite, 12 in, B. The Read rim_in is the drawing symbol. Outer flange unconfirmed. See parts/exterior-shell/C-overlay.csv.",
+     "glass_width_in": 12,
+     "glass_height_in": 12
+    },
+    {
+     "x_ft": 406.5,
+     "girth_ft": 111.68,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 412.5,
+     "girth_ft": 111.63,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 418.5,
+     "girth_ft": 111.55,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 424.5,
+     "girth_ft": 111.54,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 430.5,
+     "girth_ft": 111.52,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 436.4,
+     "girth_ft": 111.47,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 442.5,
+     "girth_ft": 111.39,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "size_source": "Stuart rms-titanic-3, small beside a 10 in light, A. TRMA port list opposite, 12 in, B. The Read rim_in is the drawing symbol. Outer flange unconfirmed. See parts/exterior-shell/C-overlay.csv.",
+     "glass_width_in": 12,
+     "glass_height_in": 12
+    },
+    {
+     "x_ft": 445.4,
+     "girth_ft": 111.32,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 448.5,
+     "girth_ft": 111.24,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 454.5,
+     "girth_ft": 111.17,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 460.4,
+     "girth_ft": 111.04,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 466.4,
+     "girth_ft": 110.85,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 472.5,
+     "girth_ft": 110.65,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 478.5,
+     "girth_ft": 110.51,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 481.4,
+     "girth_ft": 110.31,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 484.4,
+     "girth_ft": 110.24,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "size_source": "Stuart rms-titanic-3, small beside a 10 in light, A. TRMA port list opposite, 12 in, B. The Read rim_in is the drawing symbol. Outer flange unconfirmed. See parts/exterior-shell/C-overlay.csv.",
+     "glass_width_in": 12,
+     "glass_height_in": 12
+    },
+    {
+     "x_ft": 490.5,
+     "girth_ft": 109.99,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 496.4,
+     "girth_ft": 109.77,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 502.5,
+     "girth_ft": 109.5,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 508.5,
+     "girth_ft": 109.21,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 514.4,
+     "girth_ft": 108.89,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 520.5,
+     "girth_ft": 108.57,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 523.5,
+     "girth_ft": 108.35,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "size_source": "Stuart rms-titanic-3, small beside a 10 in light, A. TRMA port list opposite, 12 in, B. The Read rim_in is the drawing symbol. Outer flange unconfirmed. See parts/exterior-shell/C-overlay.csv.",
+     "glass_width_in": 12,
+     "glass_height_in": 12
+    },
+    {
+     "x_ft": 529.5,
+     "girth_ft": 108.08,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 532.5,
+     "girth_ft": 107.93,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 538.5,
+     "girth_ft": 107.65,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 544.4,
+     "girth_ft": 107.2,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 550.4,
+     "girth_ft": 106.84,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 553.5,
+     "girth_ft": 106.64,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 559.5,
+     "girth_ft": 106.25,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "size_source": "Stuart rms-titanic-3, small beside a 10 in light, A. TRMA port list opposite, 12 in, B. The Read rim_in is the drawing symbol. Outer flange unconfirmed. See parts/exterior-shell/C-overlay.csv.",
+     "glass_width_in": 12,
+     "glass_height_in": 12
+    },
+    {
+     "x_ft": 562.5,
+     "girth_ft": 106.08,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 568.5,
+     "girth_ft": 105.71,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 574.4,
+     "girth_ft": 105.32,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 580.5,
+     "girth_ft": 104.91,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 586.5,
+     "girth_ft": 104.48,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 592.5,
+     "girth_ft": 104.06,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 595.5,
+     "girth_ft": 103.9,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "size_source": "Stuart rms-titanic-3, small beside a 10 in light, A. TRMA port list opposite, 12 in, B. The Read rim_in is the drawing symbol. Outer flange unconfirmed. See parts/exterior-shell/C-overlay.csv.",
+     "glass_width_in": 12,
+     "glass_height_in": 12
+    },
+    {
+     "x_ft": 601.5,
+     "girth_ft": 103.46,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 604.5,
+     "girth_ft": 103.23,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 610.5,
+     "girth_ft": 102.73,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 616.5,
+     "girth_ft": 102.24,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 622.5,
+     "girth_ft": 101.78,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 625.5,
+     "girth_ft": 101.52,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 631.5,
+     "girth_ft": 101.02,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 637.4,
+     "girth_ft": 100.52,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 640.5,
+     "girth_ft": 100.22,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 646.5,
+     "girth_ft": 99.66,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 779.7,
+     "girth_ft": 84.89,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 787.8,
+     "girth_ft": 84.69,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 795.2,
+     "girth_ft": 84.71,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 802.8,
+     "girth_ft": 84.91,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 807.8,
+     "girth_ft": 85.23,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 812.7,
+     "girth_ft": 85.85,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 817.6,
+     "girth_ft": 86.89,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 822.1,
+     "girth_ft": 88.31,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 826.6,
+     "girth_ft": 90.13,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 833.3,
+     "girth_ft": 93.49,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 840.1,
+     "girth_ft": 96.93,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 852.2,
+     "girth_ft": 98.95,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 864.1,
+     "girth_ft": 96.73,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 874.2,
+     "girth_ft": 90.75,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 882.1,
+     "girth_ft": 81.73,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    }
+   ],
+   "D": [
+    {
+     "x_ft": 38.2,
+     "girth_ft": 72.09,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 44.3,
+     "girth_ft": 72.41,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 50.6,
+     "girth_ft": 72.77,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 57.4,
+     "girth_ft": 73.11,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 64.1,
+     "girth_ft": 73.49,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 70.9,
+     "girth_ft": 73.93,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 77.6,
+     "girth_ft": 74.49,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 84.8,
+     "girth_ft": 75.27,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 89.8,
+     "girth_ft": 75.93,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 94.8,
+     "girth_ft": 76.57,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 102.3,
+     "girth_ft": 77.69,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 109.8,
+     "girth_ft": 78.75,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 115.1,
+     "girth_ft": 79.53,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 123.4,
+     "girth_ft": 80.73,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 128.9,
+     "girth_ft": 81.51,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 134.4,
+     "girth_ft": 82.27,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 145.5,
+     "girth_ft": 83.85,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 151.5,
+     "girth_ft": 84.73,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 157.5,
+     "girth_ft": 85.57,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 163.5,
+     "girth_ft": 86.47,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 169.5,
+     "girth_ft": 87.29,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 175.5,
+     "girth_ft": 88.17,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 184.5,
+     "girth_ft": 89.83,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 190.5,
+     "girth_ft": 90.69,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 196.5,
+     "girth_ft": 91.5,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 202.4,
+     "girth_ft": 92.33,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 205.5,
+     "girth_ft": 92.69,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 211.5,
+     "girth_ft": 93.5,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 217.5,
+     "girth_ft": 94.2,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 223.5,
+     "girth_ft": 94.95,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 229.5,
+     "girth_ft": 95.63,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 232.5,
+     "girth_ft": 96.0,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 238.5,
+     "girth_ft": 96.57,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 244.5,
+     "girth_ft": 97.19,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 250.5,
+     "girth_ft": 97.72,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 256.5,
+     "girth_ft": 98.22,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 259.5,
+     "girth_ft": 98.4,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 265.5,
+     "girth_ft": 98.8,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 271.5,
+     "girth_ft": 99.13,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 277.5,
+     "girth_ft": 99.43,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 283.5,
+     "girth_ft": 99.66,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 319.5,
+     "girth_ft": 100.41,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      19,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 319.5,
+     "girth_ft": 102.56,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 325.5,
+     "girth_ft": 100.55,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 325.5,
+     "girth_ft": 102.68,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 331.5,
+     "girth_ft": 100.63,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 331.5,
+     "girth_ft": 102.77,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 337.5,
+     "girth_ft": 100.71,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      19,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 337.5,
+     "girth_ft": 102.86,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 346.5,
+     "girth_ft": 100.81,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 346.5,
+     "girth_ft": 102.93,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 352.5,
+     "girth_ft": 100.87,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      19,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 352.5,
+     "girth_ft": 103.02,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 358.5,
+     "girth_ft": 100.93,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 358.5,
+     "girth_ft": 103.07,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 364.5,
+     "girth_ft": 100.93,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 364.5,
+     "girth_ft": 103.08,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 373.5,
+     "girth_ft": 100.91,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 373.5,
+     "girth_ft": 103.04,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 376.5,
+     "girth_ft": 100.87,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      19,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 376.5,
+     "girth_ft": 103.0,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 385.5,
+     "girth_ft": 100.83,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 385.5,
+     "girth_ft": 102.97,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 388.5,
+     "girth_ft": 100.81,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 388.5,
+     "girth_ft": 102.98,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 391.5,
+     "girth_ft": 100.77,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 391.5,
+     "girth_ft": 102.92,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 400.5,
+     "girth_ft": 100.69,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 400.5,
+     "girth_ft": 102.85,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 403.5,
+     "girth_ft": 100.69,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 403.5,
+     "girth_ft": 102.84,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 412.5,
+     "girth_ft": 100.65,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 412.5,
+     "girth_ft": 102.79,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 415.5,
+     "girth_ft": 100.59,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 415.5,
+     "girth_ft": 102.73,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 418.5,
+     "girth_ft": 100.58,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 418.5,
+     "girth_ft": 102.72,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 424.5,
+     "girth_ft": 100.57,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 424.5,
+     "girth_ft": 102.7,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 427.5,
+     "girth_ft": 100.51,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 427.5,
+     "girth_ft": 102.65,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 433.5,
+     "girth_ft": 100.45,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 433.5,
+     "girth_ft": 102.65,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 436.5,
+     "girth_ft": 100.43,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      19,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 436.5,
+     "girth_ft": 102.64,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 439.5,
+     "girth_ft": 100.41,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 439.5,
+     "girth_ft": 102.56,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 448.5,
+     "girth_ft": 100.33,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 448.5,
+     "girth_ft": 102.46,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 451.5,
+     "girth_ft": 100.31,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 451.5,
+     "girth_ft": 102.44,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 460.5,
+     "girth_ft": 100.13,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 460.5,
+     "girth_ft": 102.27,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 463.5,
+     "girth_ft": 100.09,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 463.5,
+     "girth_ft": 102.22,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 466.5,
+     "girth_ft": 99.99,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 466.5,
+     "girth_ft": 102.13,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 475.5,
+     "girth_ft": 99.71,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 475.5,
+     "girth_ft": 101.85,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 478.5,
+     "girth_ft": 99.61,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 478.5,
+     "girth_ft": 101.74,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 487.5,
+     "girth_ft": 99.27,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 487.5,
+     "girth_ft": 101.41,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 493.5,
+     "girth_ft": 99.03,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 493.5,
+     "girth_ft": 101.17,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 505.5,
+     "girth_ft": 98.49,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 505.5,
+     "girth_ft": 100.62,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 511.5,
+     "girth_ft": 98.19,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 511.5,
+     "girth_ft": 100.34,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 517.5,
+     "girth_ft": 97.89,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 517.5,
+     "girth_ft": 100.03,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 523.5,
+     "girth_ft": 97.57,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 523.5,
+     "girth_ft": 99.71,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 529.5,
+     "girth_ft": 97.23,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 529.5,
+     "girth_ft": 99.37,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 535.5,
+     "girth_ft": 96.91,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 535.5,
+     "girth_ft": 99.04,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 562.5,
+     "girth_ft": 95.25,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 562.5,
+     "girth_ft": 97.38,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 565.5,
+     "girth_ft": 95.07,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 565.5,
+     "girth_ft": 97.21,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 571.5,
+     "girth_ft": 94.65,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 571.5,
+     "girth_ft": 96.8,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 574.5,
+     "girth_ft": 94.47,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 574.5,
+     "girth_ft": 96.6,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 580.5,
+     "girth_ft": 94.09,
+     "size_in": [
+      19.75,
+      19.75
+     ],
+     "rim_in": [
+      20,
+      20
+     ],
+     "clear_in": 19,
+     "size_source": "TRMA blue 19.75 in nominal insert, VHL 19 in clear. Read contour width 19 or 20 in. Round like port.",
+     "glass_width_in": 19.75,
+     "glass_height_in": 19.75
+    },
+    {
+     "x_ft": 580.5,
+     "girth_ft": 96.23,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 586.5,
+     "girth_ft": 93.66,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 592.5,
+     "girth_ft": 93.24,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 598.5,
+     "girth_ft": 92.84,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 604.5,
+     "girth_ft": 92.46,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 607.5,
+     "girth_ft": 92.25,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 613.5,
+     "girth_ft": 91.88,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 619.5,
+     "girth_ft": 91.46,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 625.5,
+     "girth_ft": 90.98,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 625.5,
+     "girth_ft": 93.34,
+     "size_in": [
+      16,
+      16
+     ],
+     "rim_in": [
+      16,
+      16
+     ]
+    },
+    {
+     "x_ft": 631.5,
+     "girth_ft": 90.55,
+     "size_in": [
+      17,
+      17
+     ],
+     "rim_in": [
+      17,
+      17
+     ]
+    },
+    {
+     "x_ft": 631.5,
+     "girth_ft": 92.91,
+     "size_in": [
+      16,
+      16
+     ],
+     "rim_in": [
+      16,
+      16
+     ]
+    },
+    {
+     "x_ft": 643.5,
+     "girth_ft": 89.68,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 649.5,
+     "girth_ft": 89.08,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 652.5,
+     "girth_ft": 88.78,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 658.5,
+     "girth_ft": 88.13,
+     "size_in": [
+      20,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 20,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 661.5,
+     "girth_ft": 87.81,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 667.5,
+     "girth_ft": 87.11,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 676.5,
+     "girth_ft": 86.07,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 682.4,
+     "girth_ft": 85.33,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 685.4,
+     "girth_ft": 84.94,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 691.5,
+     "girth_ft": 84.19,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 694.5,
+     "girth_ft": 83.8,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      27,
+      27
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 700.4,
+     "girth_ft": 82.97,
+     "size_in": [
+      19,
+      24
+     ],
+     "rim_in": [
+      26,
+      26
+     ],
+     "glass_width_in": 19,
+     "glass_height_in": 24
+    },
+    {
+     "x_ft": 709.5,
+     "girth_ft": 81.79,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 715.5,
+     "girth_ft": 80.95,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 721.5,
+     "girth_ft": 80.15,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 727.5,
+     "girth_ft": 79.29,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 730.5,
+     "girth_ft": 78.91,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 736.4,
+     "girth_ft": 78.06,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 742.5,
+     "girth_ft": 77.35,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 748.5,
+     "girth_ft": 76.68,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 754.5,
+     "girth_ft": 76.09,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 757.5,
+     "girth_ft": 75.83,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 763.2,
+     "girth_ft": 75.37,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 768.6,
+     "girth_ft": 75.02,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 774.1,
+     "girth_ft": 74.75,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 779.7,
+     "girth_ft": 74.56,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 785.1,
+     "girth_ft": 74.51,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 790.3,
+     "girth_ft": 74.44,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 795.2,
+     "girth_ft": 74.53,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 802.8,
+     "girth_ft": 74.83,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 805.3,
+     "girth_ft": 75.03,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 810.2,
+     "girth_ft": 75.53,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 817.6,
+     "girth_ft": 76.79,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 822.1,
+     "girth_ft": 78.13,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 826.6,
+     "girth_ft": 79.97,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 833.3,
+     "girth_ft": 83.09,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 838.0,
+     "girth_ft": 85.19,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 844.7,
+     "girth_ft": 87.61,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 870.2,
+     "girth_ft": 83.33,
+     "size_in": [
+      12,
+      11
+     ],
+     "rim_in": [
+      12,
+      11
+     ],
+     "glass_width_in": 11,
+     "glass_height_in": 12
+    }
+   ],
+   "G": [
+    {
+     "x_ft": 50.6,
+     "girth_ft": 47.31,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 57.4,
+     "girth_ft": 47.53,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 64.1,
+     "girth_ft": 47.81,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 70.9,
+     "girth_ft": 48.22,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 77.6,
+     "girth_ft": 48.78,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 84.8,
+     "girth_ft": 49.53,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 89.8,
+     "girth_ft": 50.13,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 92.3,
+     "girth_ft": 50.46,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 97.3,
+     "girth_ft": 51.13,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 104.8,
+     "girth_ft": 52.19,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 109.8,
+     "girth_ft": 52.91,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 115.1,
+     "girth_ft": 53.7,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 120.6,
+     "girth_ft": 54.51,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 126.1,
+     "girth_ft": 55.35,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 131.6,
+     "girth_ft": 56.13,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 137.1,
+     "girth_ft": 56.92,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 145.5,
+     "girth_ft": 58.14,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 160.5,
+     "girth_ft": 60.29,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 175.5,
+     "girth_ft": 62.38,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 193.5,
+     "girth_ft": 64.85,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 709.5,
+     "girth_ft": 56.38,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 715.5,
+     "girth_ft": 55.35,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 721.5,
+     "girth_ft": 54.32,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 727.5,
+     "girth_ft": 53.28,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 733.5,
+     "girth_ft": 52.25,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 739.5,
+     "girth_ft": 51.22,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 745.5,
+     "girth_ft": 50.18,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 748.5,
+     "girth_ft": 49.67,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 754.5,
+     "girth_ft": 48.63,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 763.2,
+     "girth_ft": 47.2,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 768.6,
+     "girth_ft": 46.3,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 774.1,
+     "girth_ft": 45.48,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 779.7,
+     "girth_ft": 44.68,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 785.1,
+     "girth_ft": 43.95,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 790.3,
+     "girth_ft": 43.31,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 797.7,
+     "girth_ft": 42.48,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 802.8,
+     "girth_ft": 41.99,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 810.2,
+     "girth_ft": 41.26,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 822.2,
+     "girth_ft": 40.38,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 826.7,
+     "girth_ft": 40.11,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    }
+   ],
+   "F": [
+    {
+     "x_ft": 50.6,
+     "girth_ft": 55.29,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 57.4,
+     "girth_ft": 55.64,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 64.1,
+     "girth_ft": 55.95,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 70.9,
+     "girth_ft": 56.39,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 77.6,
+     "girth_ft": 57.01,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 79.9,
+     "girth_ft": 57.2,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 84.8,
+     "girth_ft": 57.8,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 89.8,
+     "girth_ft": 58.46,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 92.3,
+     "girth_ft": 58.79,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 97.3,
+     "girth_ft": 59.51,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 104.8,
+     "girth_ft": 60.58,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 109.8,
+     "girth_ft": 61.3,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 115.1,
+     "girth_ft": 62.16,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 126.1,
+     "girth_ft": 63.83,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 131.6,
+     "girth_ft": 64.66,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 139.9,
+     "girth_ft": 65.89,
+     "size_in": [
+      9,
+      9
+     ],
+     "rim_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "x_ft": 145.5,
+     "girth_ft": 66.74,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 151.5,
+     "girth_ft": 67.56,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 160.5,
+     "girth_ft": 68.9,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 163.5,
+     "girth_ft": 69.37,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 169.5,
+     "girth_ft": 70.24,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 172.5,
+     "girth_ft": 70.66,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 175.5,
+     "girth_ft": 71.03,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 187.5,
+     "girth_ft": 72.85,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 190.5,
+     "girth_ft": 73.23,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 196.5,
+     "girth_ft": 74.1,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 202.5,
+     "girth_ft": 74.91,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 208.5,
+     "girth_ft": 75.69,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 217.5,
+     "girth_ft": 76.89,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 220.5,
+     "girth_ft": 77.23,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 226.5,
+     "girth_ft": 77.93,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 232.5,
+     "girth_ft": 78.61,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 238.5,
+     "girth_ft": 79.21,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 241.5,
+     "girth_ft": 79.47,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 247.5,
+     "girth_ft": 80.01,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 253.5,
+     "girth_ft": 80.53,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 259.5,
+     "girth_ft": 80.92,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 265.5,
+     "girth_ft": 81.31,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 271.5,
+     "girth_ft": 81.6,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 277.5,
+     "girth_ft": 81.89,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 283.5,
+     "girth_ft": 82.14,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 289.5,
+     "girth_ft": 82.42,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 295.5,
+     "girth_ft": 82.65,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 301.5,
+     "girth_ft": 82.83,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 304.5,
+     "girth_ft": 82.9,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 310.5,
+     "girth_ft": 83.1,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 316.5,
+     "girth_ft": 83.23,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 319.5,
+     "girth_ft": 83.33,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 325.5,
+     "girth_ft": 83.48,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 331.5,
+     "girth_ft": 83.59,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 337.5,
+     "girth_ft": 83.69,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 370.5,
+     "girth_ft": 83.94,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 376.5,
+     "girth_ft": 83.93,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 382.5,
+     "girth_ft": 83.91,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 388.5,
+     "girth_ft": 83.87,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 394.5,
+     "girth_ft": 83.81,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 400.5,
+     "girth_ft": 83.77,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 406.5,
+     "girth_ft": 83.73,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 412.5,
+     "girth_ft": 83.67,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 418.5,
+     "girth_ft": 83.64,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 421.5,
+     "girth_ft": 83.6,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 427.5,
+     "girth_ft": 83.55,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 436.5,
+     "girth_ft": 83.49,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 445.5,
+     "girth_ft": 83.43,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 451.5,
+     "girth_ft": 83.35,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 460.5,
+     "girth_ft": 83.19,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 463.5,
+     "girth_ft": 83.11,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 469.5,
+     "girth_ft": 82.95,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 478.5,
+     "girth_ft": 82.65,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 487.5,
+     "girth_ft": 82.31,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 493.5,
+     "girth_ft": 82.07,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 499.5,
+     "girth_ft": 81.81,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 505.5,
+     "girth_ft": 81.55,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 520.5,
+     "girth_ft": 80.87,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 526.5,
+     "girth_ft": 80.61,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 529.5,
+     "girth_ft": 80.47,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 535.5,
+     "girth_ft": 80.19,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 538.5,
+     "girth_ft": 80.06,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 544.5,
+     "girth_ft": 79.74,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 550.5,
+     "girth_ft": 79.43,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 553.5,
+     "girth_ft": 79.27,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 556.5,
+     "girth_ft": 79.11,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 562.5,
+     "girth_ft": 78.79,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 568.5,
+     "girth_ft": 78.43,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 571.5,
+     "girth_ft": 78.25,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 577.5,
+     "girth_ft": 77.89,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 583.5,
+     "girth_ft": 77.47,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 589.5,
+     "girth_ft": 77.05,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 595.5,
+     "girth_ft": 76.63,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 598.5,
+     "girth_ft": 76.43,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 604.5,
+     "girth_ft": 75.99,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 610.5,
+     "girth_ft": 75.55,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 616.5,
+     "girth_ft": 75.07,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 622.5,
+     "girth_ft": 74.57,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 625.5,
+     "girth_ft": 74.32,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 631.5,
+     "girth_ft": 73.79,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 637.5,
+     "girth_ft": 73.29,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 643.5,
+     "girth_ft": 72.71,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 649.5,
+     "girth_ft": 72.15,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 655.5,
+     "girth_ft": 71.59,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 661.5,
+     "girth_ft": 70.95,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 667.5,
+     "girth_ft": 70.33,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 670.5,
+     "girth_ft": 70.03,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 676.5,
+     "girth_ft": 69.35,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 682.5,
+     "girth_ft": 68.67,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 688.5,
+     "girth_ft": 67.93,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 694.5,
+     "girth_ft": 67.19,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 700.5,
+     "girth_ft": 66.43,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 709.5,
+     "girth_ft": 65.23,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 715.5,
+     "girth_ft": 64.43,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 721.5,
+     "girth_ft": 63.57,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 730.5,
+     "girth_ft": 62.33,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 736.4,
+     "girth_ft": 61.46,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 742.5,
+     "girth_ft": 60.55,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 748.5,
+     "girth_ft": 59.61,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 754.5,
+     "girth_ft": 58.65,
+     "size_in": [
+      14,
+      14
+     ],
+     "rim_in": [
+      14,
+      14
+     ]
+    },
+    {
+     "x_ft": 763.2,
+     "girth_ft": 57.25,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 768.6,
+     "girth_ft": 56.35,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 774.1,
+     "girth_ft": 55.49,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 779.7,
+     "girth_ft": 54.67,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 785.1,
+     "girth_ft": 53.86,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 790.3,
+     "girth_ft": 53.12,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 795.2,
+     "girth_ft": 52.49,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 800.3,
+     "girth_ft": 51.86,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 805.3,
+     "girth_ft": 51.29,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 810.3,
+     "girth_ft": 50.73,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 815.2,
+     "girth_ft": 50.2,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 819.9,
+     "girth_ft": 49.7,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 826.6,
+     "girth_ft": 49.16,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    }
+   ],
+   "E": [
+    {
+     "x_ft": 38.3,
+     "girth_ft": 63.66,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 44.3,
+     "girth_ft": 63.86,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 48.4,
+     "girth_ft": 64.03,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 52.9,
+     "girth_ft": 64.21,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 59.6,
+     "girth_ft": 64.54,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 64.1,
+     "girth_ft": 64.74,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 70.9,
+     "girth_ft": 65.18,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 77.6,
+     "girth_ft": 65.77,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 84.8,
+     "girth_ft": 66.52,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 89.8,
+     "girth_ft": 67.16,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 94.8,
+     "girth_ft": 67.87,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 99.7,
+     "girth_ft": 68.6,
+     "size_in": [
+      10,
+      10
+     ],
+     "rim_in": [
+      10,
+      10
+     ]
+    },
+    {
+     "x_ft": 107.2,
+     "girth_ft": 69.71,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 115.1,
+     "girth_ft": 70.87,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 120.6,
+     "girth_ft": 71.71,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 126.1,
+     "girth_ft": 72.51,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 131.6,
+     "girth_ft": 73.35,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 137.1,
+     "girth_ft": 74.13,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 139.9,
+     "girth_ft": 74.55,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 148.5,
+     "girth_ft": 75.77,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 154.5,
+     "girth_ft": 76.61,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 160.5,
+     "girth_ft": 77.47,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 166.5,
+     "girth_ft": 78.27,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 178.5,
+     "girth_ft": 79.93,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 184.5,
+     "girth_ft": 80.77,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 190.5,
+     "girth_ft": 81.62,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 196.5,
+     "girth_ft": 82.43,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 202.5,
+     "girth_ft": 83.26,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 205.5,
+     "girth_ft": 83.7,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 211.5,
+     "girth_ft": 84.49,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 217.5,
+     "girth_ft": 85.29,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 223.5,
+     "girth_ft": 85.96,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 229.5,
+     "girth_ft": 86.67,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 232.5,
+     "girth_ft": 86.92,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 238.5,
+     "girth_ft": 87.61,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 244.5,
+     "girth_ft": 88.15,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 250.5,
+     "girth_ft": 88.64,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 256.5,
+     "girth_ft": 89.1,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 259.5,
+     "girth_ft": 89.31,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 265.5,
+     "girth_ft": 89.67,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 271.5,
+     "girth_ft": 90.0,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 277.5,
+     "girth_ft": 90.25,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 283.5,
+     "girth_ft": 90.53,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 286.5,
+     "girth_ft": 90.64,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 292.4,
+     "girth_ft": 90.88,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 298.5,
+     "girth_ft": 91.11,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 304.5,
+     "girth_ft": 91.27,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 310.5,
+     "girth_ft": 91.44,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 316.5,
+     "girth_ft": 91.61,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 322.5,
+     "girth_ft": 91.78,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 328.5,
+     "girth_ft": 91.88,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 334.5,
+     "girth_ft": 92.06,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 337.5,
+     "girth_ft": 92.13,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 343.4,
+     "girth_ft": 92.19,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 349.4,
+     "girth_ft": 92.28,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 355.5,
+     "girth_ft": 92.35,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 361.5,
+     "girth_ft": 92.37,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 364.5,
+     "girth_ft": 92.32,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 370.5,
+     "girth_ft": 92.36,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 376.5,
+     "girth_ft": 92.33,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 382.5,
+     "girth_ft": 92.28,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 388.5,
+     "girth_ft": 92.27,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 391.5,
+     "girth_ft": 92.25,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 397.5,
+     "girth_ft": 92.22,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 403.5,
+     "girth_ft": 92.17,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 409.5,
+     "girth_ft": 92.12,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ],
+     "size_source": "Read rev 9 closed path, X408.87 to 410.13, girth 91.51 to 92.73. TRMA star red 15 in, near pixel 1601 265.",
+     "glass_width_in": 15,
+     "glass_height_in": 15
+    },
+    {
+     "x_ft": 415.5,
+     "girth_ft": 92.04,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 418.5,
+     "girth_ft": 92.03,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 424.5,
+     "girth_ft": 92.0,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 430.5,
+     "girth_ft": 91.95,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 436.5,
+     "girth_ft": 91.89,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 442.5,
+     "girth_ft": 91.86,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 445.5,
+     "girth_ft": 91.85,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 451.5,
+     "girth_ft": 91.77,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 457.5,
+     "girth_ft": 91.71,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 463.5,
+     "girth_ft": 91.57,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 472.5,
+     "girth_ft": 91.31,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 478.5,
+     "girth_ft": 91.14,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 484.5,
+     "girth_ft": 90.91,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 490.5,
+     "girth_ft": 90.7,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 493.5,
+     "girth_ft": 90.6,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 499.5,
+     "girth_ft": 90.35,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 505.5,
+     "girth_ft": 90.08,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 511.5,
+     "girth_ft": 89.81,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 517.5,
+     "girth_ft": 89.55,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 523.5,
+     "girth_ft": 89.27,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 526.5,
+     "girth_ft": 89.12,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 529.5,
+     "girth_ft": 88.98,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 541.5,
+     "girth_ft": 88.4,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 547.5,
+     "girth_ft": 88.1,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 553.5,
+     "girth_ft": 87.74,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 559.5,
+     "girth_ft": 87.45,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 562.5,
+     "girth_ft": 87.25,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 568.5,
+     "girth_ft": 86.87,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 574.5,
+     "girth_ft": 86.5,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 580.5,
+     "girth_ft": 86.09,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 586.5,
+     "girth_ft": 85.67,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 592.5,
+     "girth_ft": 85.25,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 598.5,
+     "girth_ft": 84.78,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 601.5,
+     "girth_ft": 84.57,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 607.5,
+     "girth_ft": 84.04,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 613.5,
+     "girth_ft": 83.56,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 616.5,
+     "girth_ft": 83.31,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 622.5,
+     "girth_ft": 82.8,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 628.5,
+     "girth_ft": 82.24,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 634.5,
+     "girth_ft": 81.69,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 640.5,
+     "girth_ft": 81.08,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 643.5,
+     "girth_ft": 80.8,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 649.5,
+     "girth_ft": 80.2,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 655.5,
+     "girth_ft": 79.58,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 658.5,
+     "girth_ft": 79.27,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 667.5,
+     "girth_ft": 78.26,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 670.5,
+     "girth_ft": 77.94,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 679.5,
+     "girth_ft": 76.87,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 682.5,
+     "girth_ft": 76.5,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 688.5,
+     "girth_ft": 75.73,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 694.5,
+     "girth_ft": 75.0,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 706.5,
+     "girth_ft": 73.39,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 712.5,
+     "girth_ft": 72.55,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 718.5,
+     "girth_ft": 71.76,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 724.5,
+     "girth_ft": 70.93,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 730.5,
+     "girth_ft": 70.11,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 733.5,
+     "girth_ft": 69.7,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 739.5,
+     "girth_ft": 68.86,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 748.5,
+     "girth_ft": 67.64,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 754.5,
+     "girth_ft": 66.77,
+     "size_in": [
+      15,
+      15
+     ],
+     "rim_in": [
+      15,
+      15
+     ]
+    },
+    {
+     "x_ft": 763.2,
+     "girth_ft": 65.51,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 768.6,
+     "girth_ft": 64.71,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 774.1,
+     "girth_ft": 63.87,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 779.7,
+     "girth_ft": 63.11,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 785.1,
+     "girth_ft": 62.31,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 790.3,
+     "girth_ft": 61.61,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 795.2,
+     "girth_ft": 60.95,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 800.2,
+     "girth_ft": 60.33,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 805.3,
+     "girth_ft": 59.75,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 810.2,
+     "girth_ft": 59.27,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 815.2,
+     "girth_ft": 58.81,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 819.9,
+     "girth_ft": 58.45,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 826.6,
+     "girth_ft": 57.83,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    }
+   ],
+   "fcl": [
+    {
+     "x_ft": 24.2,
+     "girth_ft": 83.21,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 32.2,
+     "girth_ft": 83.51,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 38.3,
+     "girth_ft": 83.83,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 46.2,
+     "girth_ft": 84.27,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 55.1,
+     "girth_ft": 84.85,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 61.9,
+     "girth_ft": 85.35,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 68.6,
+     "girth_ft": 85.87,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 75.4,
+     "girth_ft": 86.49,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 79.9,
+     "girth_ft": 86.97,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 87.2,
+     "girth_ft": 87.81,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 94.8,
+     "girth_ft": 88.79,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 102.3,
+     "girth_ft": 89.85,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 107.2,
+     "girth_ft": 90.47,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 115.1,
+     "girth_ft": 91.61,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    },
+    {
+     "x_ft": 123.4,
+     "girth_ft": 92.75,
+     "size_in": [
+      12,
+      12
+     ],
+     "rim_in": [
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  "candidates": [
+   {
+    "row": "G",
+    "x_ft": 169.45,
+    "z_ft": 38.82,
+    "conf": "D",
+    "src": "Plate III p317.png at 8762.5,2407 and Giacobbe starboard at 2401,307. Read has no corresponding light. The class profile differs in pitch. Excluded from the installed count."
+   }
+  ],
+  "note": "The rows key \"fcl\" is the forecastle. Row C from x 780 aft is the poop. Girth is feet along the shell from the keel centre line; amidships z = girth - 42.4."
+ },
+ "port": {
+  "conf": "C",
+  "src": "TRMA sidelight sheet, port side, Beveridge and Giacobbe (refs/exterior/trma/sidelight-port.gif). The sheet states that it is a size reference and not exact placement",
+  "error_ft": "0.41 rms, measured by laying the starboard sheet of the same set over the Read drawing (566 of 663 lights matched within 3.5 ft)",
+  "known_gap": "Adjacent lights that touch on the scan can merge into one or be missed. Check a row for an even rhythm before cutting it.",
+  "rows": {
+   "C": [
+    {
+     "x_ft": 187.3,
+     "size_in": "17"
+    },
+    {
+     "x_ft": 193.4,
+     "size_in": "17"
+    },
+    {
+     "x_ft": 199.5,
+     "size_in": "17"
+    },
+    {
+     "x_ft": 205.3,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 211.2,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 217.2,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 223.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 229.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 235.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 241.3,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 247.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 253.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 259.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 266.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 272.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 277.9,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 283.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 289.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 295.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 301.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 307.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 313.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 319.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 328.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 334.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 340.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 343.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 352.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 355.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 361.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 367.7,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 370.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 376.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 382.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 388.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 394.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 398.0,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 400.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 406.3,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 412.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 418.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 424.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 430.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 436.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 442.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 445.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 448.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 454.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 460.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 466.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 472.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 478.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 481.7,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 484.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 490.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 496.3,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 502.3,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 508.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 514.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 520.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 523.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 529.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 532.9,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 538.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 544.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 550.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 553.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 559.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 562.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 568.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 574.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 581.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 587.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 592.9,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 596.0,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 601.8,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 605.1,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 610.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 617.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 623.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 625.9,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 632.2,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 640.8,
+     "size_in": "17"
+    },
+    {
+     "x_ft": 646.9,
+     "size_in": "17"
+    }
+   ],
+   "D": [
+    {
+     "x_ft": 38.1,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 44.0,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 50.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 57.0,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 63.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 70.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 77.2,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 84.5,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 89.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 94.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 101.5,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 109.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 115.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 123.3,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 128.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 134.3,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 139.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 145.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 151.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 157.5,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 163.5,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 169.4,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 175.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 184.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 190.4,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 196.3,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 202.3,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 205.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 211.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 217.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 223.5,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 229.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 232.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 238.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 244.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 250.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 256.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 259.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 266.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 272.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 277.9,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 283.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 319.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 319.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 326.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 326.0,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 331.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 331.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 337.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 337.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 346.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 346.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 352.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 352.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 358.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 359.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 365.1,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 365.1,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 374.3,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 374.4,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 377.1,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 377.1,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 385.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 385.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 388.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 388.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 391.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 391.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 400.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 400.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 403.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 403.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 412.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 412.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 415.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 416.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 418.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 419.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 424.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 424.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 427.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 427.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 433.7,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 433.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 436.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 436.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 439.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 439.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 449.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 449.0,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 452.0,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 452.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 460.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 460.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 464.2,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 464.2,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 466.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 467.1,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 475.7,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 475.7,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 478.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 478.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 487.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 487.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 493.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 493.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 499.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 499.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 505.6,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 505.7,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 511.6,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 511.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 517.7,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 517.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 523.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 523.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 529.7,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 529.7,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 535.5,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 535.7,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 541.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 541.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 547.8,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 548.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 553.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 553.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 562.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 563.0,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 566.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 566.0,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 571.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 571.9,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 587.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 587.1,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 593.1,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 593.2,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 598.9,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 599.0,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 607.8,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 608.1,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 617.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 617.0,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 620.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 620.1,
+     "size_in": "17",
+     "level": "upper"
+    },
+    {
+     "x_ft": 626.1,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 632.0,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 638.1,
+     "size_in": "19.75",
+     "level": "lower"
+    },
+    {
+     "x_ft": 643.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 649.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 652.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 658.7,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 661.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 667.6,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 676.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 682.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 685.8,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 692.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 695.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 701.0,
+     "size_in": "24x19"
+    },
+    {
+     "x_ft": 709.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 715.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 721.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 727.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 730.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 736.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 742.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 748.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 754.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 758.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 763.4,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 768.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 774.2,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 779.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 784.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 790.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 795.3,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 802.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 805.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 810.3,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 817.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 822.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 826.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 833.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 837.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 844.6,
+     "size_in": "12"
+    }
+   ],
+   "E": [
+    {
+     "x_ft": 38.3,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 44.0,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 48.3,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 52.8,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 59.4,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 63.8,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 70.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 77.3,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 84.7,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 89.8,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 94.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 99.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 102.2,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 107.2,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 112.2,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 115.2,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 120.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 125.9,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 134.3,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 139.9,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 148.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 154.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 160.5,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 166.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 178.5,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 184.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 190.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 196.5,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 202.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 205.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 211.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 217.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 220.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 232.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 241.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 247.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 254.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 259.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 268.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 271.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 280.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 289.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 295.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 304.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 308.1,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 316.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 319.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 328.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 331.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 337.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 343.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 349.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 355.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 361.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 370.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 376.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 382.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 388.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 397.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 403.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 412.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 419.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 424.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 433.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 439.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 445.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 451.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 460.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 466.5,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 469.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 475.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 481.5,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 484.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 490.5,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 496.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 502.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 505.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 511.2,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 514.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 517.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 523.5,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 526.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 529.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 538.6,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 544.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 553.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 559.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 568.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 577.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 587.1,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 592.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 599.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 605.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 607.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 614.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 617.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 622.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 628.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 631.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 638.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 646.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 655.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 658.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 667.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 670.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 676.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 682.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 688.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 694.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 710.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 712.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 718.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 721.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 727.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 731.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 736.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 739.9,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 745.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 751.8,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 758.0,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 763.5,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 769.0,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 774.2,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 779.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 784.9,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 790.2,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 795.3,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 800.3,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 805.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 810.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 815.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 820.2,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 826.0,
+     "size_in": "12"
+    }
+   ],
+   "poop (C)": [
+    {
+     "x_ft": 779.5,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 787.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 792.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 797.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 802.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 807.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 815.3,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 819.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 824.4,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 833.3,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 840.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 849.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 863.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 874.5,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 880.2,
+     "size_in": "14",
+     "registration": "Welch 1478,2405 and Cherbourg 2624,1384. See projected-counter.json for the fitted X880.997 Y-3.446 Z75.80. Size inferred."
+    },
+    {
+     "x_ft": 862.95,
+     "size_in": "14",
+     "registration": "Append as port poop 16 to keep the prior IDs. Cherbourg 2268,1409 and Giacobbe port 2923,182. This symbol was assigned to 13 before Welch separated the two positions. Port 16 lies between 12 and 13. See parts/exterior-ends/shell/counter.md.",
+     "conf": "D"
+    }
+   ],
+   "F": [
+    {
+     "x_ft": 50.6,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 57.3,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 63.9,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 70.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 77.3,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 84.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 89.3,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 94.9,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 99.6,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 104.9,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 109.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 115.2,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 120.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 126.8,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 131.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 139.8,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 145.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 151.7,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 160.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 163.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 169.4,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 172.5,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 175.7,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 190.7,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 196.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 202.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 208.9,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 217.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 220.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 226.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 232.5,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 238.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 241.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 259.9,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 283.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 289.8,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 295.9,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 301.7,
+     "size_in": "15"
+    },
+    {
+     "x_ft": 304.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 307.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 316.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 319.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 331.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 337.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 343.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 349.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 358.5,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 364.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 370.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 376.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 382.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 388.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 394.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 400.4,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 406.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 418.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 421.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 427.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 436.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 445.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 451.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 460.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 466.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 472.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 478.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 487.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 493.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 499.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 509.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 514.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 517.6,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 520.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 526.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 529.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 535.5,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 538.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 544.7,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 547.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 553.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 559.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 565.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 568.8,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 572.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 578.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 584.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 589.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 596.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 599.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 605.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 611.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 617.3,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 626.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 632.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 638.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 649.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 656.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 662.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 667.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 674.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 680.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 689.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 695.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 701.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 710.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 716.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 722.2,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 728.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 734.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 739.9,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 746.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 749.1,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 755.0,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 758.3,
+     "size_in": "14"
+    },
+    {
+     "x_ft": 763.5,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 768.8,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 773.9,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 779.8,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 785.2,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 790.2,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 795.2,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 800.5,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 805.1,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 810.3,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 815.6,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 820.0,
+     "size_in": "10"
+    },
+    {
+     "x_ft": 826.8,
+     "size_in": "10"
+    }
+   ],
+   "G": [
+    {
+     "x_ft": 50.6,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 57.5,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 63.9,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 70.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 77.5,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 84.8,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 89.8,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 94.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 99.9,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 104.6,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 109.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 115.1,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 120.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 125.9,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 131.6,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 137.1,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 145.6,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 151.6,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 157.5,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 163.5,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 169.4,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 175.5,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 184.1,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 187.4,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 193.8,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 710.2,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 713.0,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 719.1,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 728.2,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 734.2,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 740.0,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 746.1,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 749.1,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 755.3,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 763.7,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 769.1,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 774.2,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 779.8,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 785.2,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 790.3,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 798.0,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 802.9,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 810.4,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 822.2,
+     "size_in": "9"
+    },
+    {
+     "x_ft": 826.8,
+     "size_in": "9"
+    }
+   ],
+   "fcl": [
+    {
+     "x_ft": 24.5,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 32.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 38.1,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 46.1,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 54.9,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 61.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 68.4,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 75.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 85.3,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 92.6,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 99.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 102.1,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 107.0,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 112.7,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 114.9,
+     "size_in": "12"
+    },
+    {
+     "x_ft": 123.0,
+     "size_in": "12"
+    }
+   ]
+  }
+ },
+ "hull_windows": {
+  "conf": "C",
+  "src": "TRMA sidelight sheets, both sides. Olympic had a different B deck row, so do not copy Olympic photos here",
+  "size_note": "Sheet scale 3.355 px per ft. Outline of a narrow window is about 2 ft wide by 3.5 ft high, a wide one about 3 by 3.5 ft, a door about 4 by 6 ft. Widths are good to about 0.3 ft only.",
+  "identification": "B wide windows x 312 to 386: private promenade decks, both sides. B wide windows starboard x 572 to 645: Cafe Parisien. C wide windows x 655 to 719: second class enclosed promenade.",
+  "port_B": [
+   {
+    "x_ft": 221.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 226.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 229.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 235.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 242.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 248.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 254.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 256.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 263.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 269.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 275.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 281.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 286.7,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 292.6,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 298.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 304.5,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 312.4,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 317.3,
+    "type": "door"
+   },
+   {
+    "x_ft": 321.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 326.6,
+    "type": "door"
+   },
+   {
+    "x_ft": 331.3,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 335.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 340.1,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 344.6,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 349.0,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 353.6,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 357.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 362.7,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 367.0,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 371.3,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 375.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 380.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 384.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 392.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 397.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 404.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 410.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 415.7,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 421.6,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 427.6,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 434.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 439.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 445.7,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 452.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 457.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 463.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 470.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 475.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 481.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 488.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 494.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 499.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 505.7,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 515.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 520.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 526.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 533.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 541.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 551.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 560.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 572.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 577.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 586.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 596.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 599.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 607.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 610.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 613.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 622.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 626.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 629.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 637.7,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 640.6,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 643.6,
+    "type": "narrow window"
+   }
+  ],
+  "port_C": [
+   {
+    "x_ft": 655.4,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 660.0,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 664.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 669.1,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 673.7,
+    "type": "door"
+   },
+   {
+    "x_ft": 682.3,
+    "type": "door"
+   },
+   {
+    "x_ft": 686.8,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 691.4,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 695.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 700.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 705.0,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 709.4,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 713.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 718.2,
+    "type": "wide window"
+   }
+  ],
+  "starboard_B": [
+   {
+    "x_ft": 221.5,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 227.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 230.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 236.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 242.4,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 248.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 254.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 257.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 263.5,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 269.4,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 275.5,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 281.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 287.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 292.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 298.6,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 304.8,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 312.7,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 317.6,
+    "type": "door"
+   },
+   {
+    "x_ft": 322.2,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 326.9,
+    "type": "door"
+   },
+   {
+    "x_ft": 331.6,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 335.8,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 340.4,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 344.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 349.3,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 353.8,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 358.2,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 363.0,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 367.1,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 371.6,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 376.2,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 380.6,
+    "type": "door"
+   },
+   {
+    "x_ft": 385.2,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 392.4,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 398.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 404.4,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 410.6,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 416.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 421.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 427.9,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 434.4,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 440.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 446.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 452.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 458.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 464.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 470.5,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 476.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 482.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 488.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 494.4,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 500.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 506.0,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 515.5,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 521.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 527.1,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 533.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 542.2,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 551.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 560.3,
+    "type": "narrow window"
+   },
+   {
+    "x_ft": 568.1,
+    "type": "door"
+   },
+   {
+    "x_ft": 572.7,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 577.1,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 581.6,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 586.1,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 590.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 595.0,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 599.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 603.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 608.7,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 613.1,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 617.6,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 622.1,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 626.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 631.0,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 635.4,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 639.9,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 644.4,
+    "type": "wide window"
+   }
+  ],
+  "starboard_C": [
+   {
+    "x_ft": 655.7,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 660.3,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 664.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 668.8,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 673.4,
+    "type": "door"
+   },
+   {
+    "x_ft": 682.0,
+    "type": "door"
+   },
+   {
+    "x_ft": 686.5,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 691.0,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 695.6,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 700.2,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 704.8,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 709.1,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 713.6,
+    "type": "wide window"
+   },
+   {
+    "x_ft": 717.9,
+    "type": "wide window"
+   }
+  ]
+ },
+ "centre_height_above_deck_at_side_ft": {
+  "C": 5.35,
+  "D upper of pair": 7.35,
+  "D lower of pair": 4.75,
+  "E": 5.85,
+  "F": 5.85,
+  "conf": "C",
+  "src": "Read drawing, amidships"
+ }
+}

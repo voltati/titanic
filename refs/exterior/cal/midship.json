@@ -1,0 +1,129 @@
+{
+ "image": "../shipbuilder/sb-212.jpg",
+ "view": "SECTION-mid",
+ "model": "affine",
+ "extent": [
+  -5,
+  -2,
+  50,
+  110
+ ],
+ "x": 426,
+ "note": "Shipbuilder 1911 Fig 14, half midship section",
+ "points": [
+  {
+   "name": "y0 z0",
+   "px": [
+    547.3,
+    2549.5
+   ],
+   "ship": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "y40 z0",
+   "px": [
+    1460.0,
+    2549.5
+   ],
+   "ship": [
+    40,
+    0
+   ]
+  },
+  {
+   "name": "y0 z34.58",
+   "px": [
+    543.5,
+    1760.4
+   ],
+   "ship": [
+    0,
+    34.58
+   ]
+  },
+  {
+   "name": "y40 z34.58",
+   "px": [
+    1456.3,
+    1760.4
+   ],
+   "ship": [
+    40,
+    34.58
+   ]
+  },
+  {
+   "name": "y0 z73.75",
+   "px": [
+    539.2,
+    866.6
+   ],
+   "ship": [
+    0,
+    73.75
+   ]
+  },
+  {
+   "name": "y40 z73.75",
+   "px": [
+    1452.0,
+    866.6
+   ],
+   "ship": [
+    40,
+    73.75
+   ]
+  },
+  {
+   "name": "keel plate underside at centre",
+   "px": [
+    547,
+    2531
+   ],
+   "ship": [
+    0,
+    0
+   ],
+   "check": true
+  },
+  {
+   "name": "tank top at centre",
+   "px": [
+    547,
+    2410
+   ],
+   "ship": [
+    0,
+    5.25
+   ],
+   "check": true
+  },
+  {
+   "name": "B deck at side",
+   "px": [
+    1580,
+    864
+   ],
+   "ship": [
+    45.8,
+    73.75
+   ],
+   "check": true
+  },
+  {
+   "name": "F deck at side",
+   "px": [
+    1599,
+    1711
+   ],
+   "ship": [
+    46.2,
+    36.75
+   ],
+   "check": true
+  }
+ ]
+}

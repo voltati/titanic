@@ -1,0 +1,496 @@
+{
+ "room": "parlour-suites",
+ "title": "Parlour suites B 51 to B 56 with private promenades",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "starboard": {
+   "id": "stbd",
+   "what": "B 51, B 53, B 55, starboard, just abaft the forward entrance",
+   "conf": "C",
+   "src": [
+    "WFC",
+    "TRMA"
+   ]
+  },
+  "port": {
+   "id": "port",
+   "what": "B 52, B 54, B 56, port",
+   "conf": "C",
+   "src": [
+    "WFC",
+    "TRMA"
+   ]
+  }
+ },
+ "geometry": [
+  {
+   "id": "make-up",
+   "what": "each suite: one sitting room, two bedrooms, two wardrobe rooms, private bath and lavatory",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "promenade",
+   "what": "private promenade 50 ft long, outboard of each suite",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "promenade-port",
+   "what": "port private promenade",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     341.6,
+     390.0
+    ],
+    "y_ft": [
+     -45.2,
+     -31.2
+    ],
+    "x_m": [
+     104.12,
+     118.87
+    ],
+    "y_m": [
+     -13.78,
+     -9.51
+    ],
+    "length_ft": 48.4,
+    "breadth_ft": 14.0,
+    "floor_z_ft_at_centre_line": 74.23,
+    "floor_z_m": 22.63,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "promenade-starboard",
+   "what": "starboard private promenade",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     341.6,
+     390.0
+    ],
+    "y_ft": [
+     31.2,
+     45.3
+    ],
+    "x_m": [
+     104.12,
+     118.87
+    ],
+    "y_m": [
+     9.51,
+     13.81
+    ],
+    "length_ft": 48.4,
+    "breadth_ft": 14.1,
+    "floor_z_ft_at_centre_line": 74.23,
+    "floor_z_m": 22.63,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "B52",
+   "what": "B 52, port sitting room, fireplace on the forward wall",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     340.8,
+     357.1
+    ],
+    "y_ft": [
+     -30.7,
+     -14.7
+    ],
+    "x_m": [
+     103.88,
+     108.84
+    ],
+    "y_m": [
+     -9.36,
+     -4.48
+    ],
+    "length_ft": 16.3,
+    "breadth_ft": 16.0,
+    "floor_z_ft_at_centre_line": 74.38,
+    "floor_z_m": 22.67,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "B54",
+   "what": "B 54, port bedroom",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     357.1,
+     369.1
+    ],
+    "y_ft": [
+     -30.7,
+     -14.7
+    ],
+    "x_m": [
+     108.84,
+     112.5
+    ],
+    "y_m": [
+     -9.36,
+     -4.48
+    ],
+    "length_ft": 12.0,
+    "breadth_ft": 16.0,
+    "floor_z_ft_at_centre_line": 74.25,
+    "floor_z_m": 22.63,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "wardrobe-port",
+   "what": "port wardrobes, bath and lavatory",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     369.1,
+     378.1
+    ],
+    "y_ft": [
+     -30.7,
+     -14.7
+    ],
+    "x_m": [
+     112.5,
+     115.24
+    ],
+    "y_m": [
+     -9.36,
+     -4.48
+    ],
+    "length_ft": 9.0,
+    "breadth_ft": 16.0,
+    "floor_z_ft_at_centre_line": 74.17,
+    "floor_z_m": 22.61,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "B56",
+   "what": "B 56, port bedroom",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     378.1,
+     390.0
+    ],
+    "y_ft": [
+     -30.7,
+     -14.7
+    ],
+    "x_m": [
+     115.24,
+     118.87
+    ],
+    "y_m": [
+     -9.36,
+     -4.48
+    ],
+    "length_ft": 11.9,
+    "breadth_ft": 16.0,
+    "floor_z_ft_at_centre_line": 74.11,
+    "floor_z_m": 22.59,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "B51",
+   "what": "B 51, starboard sitting room, fireplace on the forward wall",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     340.8,
+     357.1
+    ],
+    "y_ft": [
+     14.8,
+     30.9
+    ],
+    "x_m": [
+     103.88,
+     108.84
+    ],
+    "y_m": [
+     4.51,
+     9.42
+    ],
+    "length_ft": 16.3,
+    "breadth_ft": 16.1,
+    "floor_z_ft_at_centre_line": 74.38,
+    "floor_z_m": 22.67,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "B53",
+   "what": "B 53, starboard bedroom",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     357.1,
+     369.1
+    ],
+    "y_ft": [
+     14.8,
+     30.9
+    ],
+    "x_m": [
+     108.84,
+     112.5
+    ],
+    "y_m": [
+     4.51,
+     9.42
+    ],
+    "length_ft": 12.0,
+    "breadth_ft": 16.1,
+    "floor_z_ft_at_centre_line": 74.25,
+    "floor_z_m": 22.63,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "wardrobe-starboard",
+   "what": "starboard wardrobes, bath and lavatory",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     369.1,
+     378.1
+    ],
+    "y_ft": [
+     14.8,
+     30.9
+    ],
+    "x_m": [
+     112.5,
+     115.24
+    ],
+    "y_m": [
+     4.51,
+     9.42
+    ],
+    "length_ft": 9.0,
+    "breadth_ft": 16.1,
+    "floor_z_ft_at_centre_line": 74.17,
+    "floor_z_m": 22.61,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "B55",
+   "what": "B 55, starboard bedroom",
+   "conf": "C",
+   "src": [
+    "BEV"
+   ],
+   "box": {
+    "deck": "B",
+    "x_ft": [
+     378.1,
+     390.0
+    ],
+    "y_ft": [
+     14.8,
+     30.9
+    ],
+    "x_m": [
+     115.24,
+     118.87
+    ],
+    "y_m": [
+     4.51,
+     9.42
+    ],
+    "length_ft": 11.9,
+    "breadth_ft": 16.1,
+    "floor_z_ft_at_centre_line": 74.11,
+    "floor_z_m": 22.59,
+    "error_ft": 1.5
+   }
+  },
+  {
+   "id": "promenade-check",
+   "what": "the plan makes the promenade 48.4 ft long, against the 50 ft in the text sources",
+   "conf": "C",
+   "src": [
+    "BEV",
+    "WFC"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "promenade-style",
+   "what": "promenade walls half timbered in the Tudor manner, seen on the wreck to port",
+   "conf": "C",
+   "src": [
+    "WFC",
+    "CAM"
+   ]
+  },
+  {
+   "id": "promenade-furniture",
+   "what": "cane deck chairs, sofas, tables and potted plants",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "promenade-floor",
+   "what": "wood deck",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "The Titanic promenade photograph, not obtained"
+  },
+  {
+   "id": "stbd-fire",
+   "what": "marble fireplace, Adam style, in the starboard sitting room",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "port-fire",
+   "what": "gilded fireplace in the port sitting room",
+   "conf": "C",
+   "src": [
+    "CAM"
+   ]
+  },
+  {
+   "id": "port-style",
+   "what": "port sitting room style",
+   "conf": "D",
+   "src": [
+    "WFC"
+   ],
+   "conflict": "Louis Quinze in one secondary account, Louis Seize in another",
+   "settle": "Wreck survey of B 52 or the Harland & Wolff fitting list"
+  },
+  {
+   "id": "olympic-pattern",
+   "what": "class pattern: sitting room B 38 Louis Seize, bedroom B 40 Empire, both on Olympic",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "note": "Olympic numbers do not match Titanic numbers"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "fittings",
+   "what": "gilt ceiling fitting and wall brackets",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "sitting",
+   "what": "round or oval table, four or five chairs, sofa, two armchairs, writing desk, sideboard",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "bedroom",
+   "what": "two brass or wood bedsteads, dressing table, wash basin, sofa, wardrobe",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-281.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-282.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-283.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-279.jpg",
+   "ship": "Olympic plan"
+  }
+ ],
+ "titanic_differences": [
+  "Private promenades exist on Titanic only.",
+  "Cabins reach further outboard on Titanic B deck, abaft the promenades."
+ ],
+ "gaps": [
+  "Door positions and wall thickness."
+ ],
+ "sources": {
+  "BEV": "Plan \"Titanic's B-deck as she was completed in 1912\", Bruce Beveridge collection, printed in M. Chirnside, Titanic's A-deck promenade enclosure, page 3 (markchirnside.co.uk). Modern reconstruction, copyright. Measured for positions only, not stored",
+  "CAM": "Accounts of the 2001 and 2005 Cameron dives, read at second hand",
+  "INF": "Inference by the rooms worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "TRMA": "Titanic general arrangement by B. Beveridge, preview at trmaarchive.com. Viewed only, copyright, not copied",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

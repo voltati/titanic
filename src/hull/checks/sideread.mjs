@@ -1,0 +1,18 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Turns window rows read by rowread.py on rms-titanic-3 (Titanic, April 1912, starboard) into ship feet.
+// The solved camera is corrected along the row with the 42 A deck screen windows (places from titanic-at-cobh). node sideread.mjs A.txt B.txt C.txt
+import { readFileSync } from 'node:fs'; import { rot } from './camera.mjs'; import { ROOT, S, OP, hullY } from '../model.mjs';
+const c = JSON.parse(readFileSync(ROOT + 'parts/hull/cameras.json'))['starboard-bow'], q = c.q4, [W, H] = c.size, R = rot(q.slice(3, 6)), f = Math.exp(q[6]) * W, dt = (d, i) => d[0] * R[0][i] + d[1] * R[1][i] + d[2] * R[2][i];
+export const pr = (x, y, z) => { const d = [x - q[0], y - q[1], z - q[2]], w = -dt(d, 2); return [W / 2 + q[7] * W + f * dt(d, 0) / w, H / 2 + q[8] * W - f * dt(d, 1) / w]; };
+const rd = i => readFileSync(process.argv[i], 'utf8').trim().split('\n').map(l => l.split(' ').map(Number)), za = (d, x) => S.deckSide(d, x);
+const ws = Array.from({ length: 42 }, (_, i) => i < 13 ? 224.15 + 4.54 * i : 286 + 4.497 * (i - 13));
+const A = rd(2).filter(r => r[0] > 1330 && r[1] > 8 && r[1] < 17).reverse(); console.log('A screen windows read', A.length);
+const cal = A.map((r, i) => { const p = pr(ws[i], 47, za('A', ws[i]) + 5.6), a = pr(ws[i], 47, za('A', ws[i]) + 4), b = pr(ws[i], 47, za('A', ws[i]) + 7.2); return [r[0], r[0] - p[0], (r[2] + r[3]) / 2 - p[1], (a[1] - b[1]) / 3.2, r[3] - r[2]]; });
+const poly = (P, k, n) => { const m = n + 1, M = Array.from({ length: m }, () => Array(m + 1).fill(0)); for (const p of P) { const t = (p[0] - 1800) / 600; for (let i = 0; i < m; i++) { for (let j = 0; j < m; j++) M[i][j] += t ** (i + j); M[i][m] += p[k] * t ** i; } } for (let i = 0; i < m; i++) for (let j = 0; j < m; j++) if (j !== i) { const g = M[j][i] / M[i][i]; for (let l = i; l <= m; l++) M[j][l] -= g * M[i][l]; } const e = M.map((r, i) => r[m] / r[i]); return u => e.reduce((s, v, i) => s + v * ((u - 1800) / 600) ** i, 0); };
+const du = poly(cal, 1, 2), dv = poly(cal, 2, 1), rms = (k, g) => Math.sqrt(cal.reduce((s, p) => s + (p[k] - g(p[0])) ** 2, 0) / cal.length);
+console.log('camera drift px at u 1350 1800 2300:', [1350, 1800, 2300].map(u => [du(u).toFixed(1), dv(u).toFixed(1)]).join(' | '), 'left over rms px', rms(1, du).toFixed(2), rms(2, dv).toFixed(2));
+export const X = (u, y, z) => { let a = 100, b = 800; const t = u - du(u); for (let i = 0; i < 40; i++) { const m = (a + b) / 2; pr(m, y(m), z(m))[0] > t ? a = m : b = m; } return (a + b) / 2; };
+const Zof = (x, y, u, v) => { let a = 40, b = 120; const t = v - dv(u); for (let i = 0; i < 40; i++) { const m = (a + b) / 2; pr(x, y, m)[1] > t ? a = m : b = m; } return (a + b) / 2; };
+for (const [i, d, h] of [[3, 'B', 5], [4, 'C', 5.2]]) { const M = OP.filter(o => o.owner === 'hull' && o.side === 'starboard' && o.deck === d && ['window', 'port', 'side light', 'sidelight'].includes(o.kind) || o.owner === 'hull' && o.side === 'starboard' && o.deck === d && /light/.test(o.kind)).map(o => o.x_ft).sort((a, b) => a - b); console.log('--', d, 'model count', M.length);
+  const L = rd(i).map(([u, w, t, b]) => { const y = x => hullY(x, za(d, x) + h), z = x => za(d, x) + h, x = X(u, y, z), x1 = X(u - w / 2, y, z), x0 = X(u + w / 2, y, z), Y = y(x); return { u, x, w: x1 - x0, t: Zof(x, Y, u, t) - za(d, x), b: Zof(x, Y, u, b) - za(d, x) }; }).filter(o => o.x < 720).reverse();
+  for (const o of L) { const n = M.reduce((a, b) => Math.abs(b - o.x) < Math.abs(a - o.x) ? b : a, 1e9); console.log(o.u, 'X', o.x.toFixed(1), 'w', o.w.toFixed(2), 'foot', o.b.toFixed(2), 'top', o.t.toFixed(2), 'model', n, (o.x - n).toFixed(1)); } }

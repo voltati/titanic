@@ -1,0 +1,124 @@
+{
+ "places": [
+  [
+   "ddeck-reception",
+   "Reception room, foot of the staircase",
+   330,
+   -6,
+   0
+  ],
+  [
+   "ddeck-reception",
+   "Reception room, port side",
+   350,
+   -20,
+   0
+  ],
+  [
+   "ddeck-entrance",
+   "Shell entrance, starboard",
+   305,
+   33,
+   0
+  ],
+  [
+   "ddeck-saloon",
+   "Dining saloon, forward end",
+   375,
+   14.5,
+   0
+  ],
+  [
+   "ddeck-saloon",
+   "Dining saloon, middle",
+   430,
+   0,
+   0
+  ],
+  [
+   "ddeck-second",
+   "Second class dining saloon",
+   691,
+   0,
+   180
+  ],
+  [
+   "ddeck-landing",
+   "Second class after stair landing",
+   715,
+   0,
+   0
+  ],
+  [
+   "ddeck-galley",
+   "First class pantry",
+   505,
+   -23,
+   0
+  ],
+  [
+   "ddeck-galley",
+   "Galley between the ranges",
+   555,
+   0,
+   90
+  ],
+  [
+   "ddeck-galley",
+   "Second class pantry",
+   619,
+   0,
+   90
+  ]
+ ],
+ "routes": {
+  "ddeck-second": [
+   [
+    673,
+    0
+   ],
+   [
+    703,
+    0
+   ],
+   [
+    708,
+    0
+   ],
+   [
+    715,
+    0
+   ]
+  ],
+  "ddeck-galley": [
+   [
+    539,
+    -20
+   ],
+   [
+    541,
+    -20
+   ],
+   [
+    541,
+    0
+   ],
+   [
+    571,
+    0
+   ],
+   [
+    571,
+    12.5
+   ],
+   [
+    578,
+    12.5
+   ],
+   [
+    578,
+    21
+   ]
+  ]
+ }
+}

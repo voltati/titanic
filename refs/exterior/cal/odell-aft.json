@@ -1,0 +1,29 @@
+{
+  "q": [
+    354.71065888369156,
+    -33.55895053530785,
+    98.80369192663336,
+    1.7178226597151802,
+    -0.03420044258895249,
+    -1.2985696360190206,
+    0.5789383171346125,
+    0,
+    0
+  ],
+  "size": [
+    960,
+    1202
+  ],
+  "image": "refs/exterior/photos/titanic-s-3rd-and-4rd-funnels.jpg",
+  "description": "Titanic, 11 April 1912. Odell looking aft from port at funnels 3 and 4. The 16 shell controls give 1.457 px RMS. Recheck the near roof against local points.",
+  "areas": [
+    [
+      "odell-aft",
+      0,
+      0,
+      960,
+      1202
+    ]
+  ],
+  "out": "parts/exterior-roofs/odell"
+}

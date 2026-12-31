@@ -1,0 +1,159 @@
+{
+ "image": "fig44-boiler-rooms-1-2.png",
+ "view": "SECTION-boiler",
+ "model": "affine",
+ "extent": [
+  -50,
+  -2,
+  50,
+  104
+ ],
+ "points": [
+  {
+   "name": "stbd side at E",
+   "px": [
+    1762,
+    1580
+   ],
+   "ship": [
+    46,
+    42
+   ],
+   "check": false
+  },
+  {
+   "name": "port edge at F",
+   "px": [
+    80,
+    1664
+   ],
+   "ship": [
+    -46,
+    36.8
+   ],
+   "check": false
+  },
+  {
+   "name": "keel",
+   "px": [
+    924,
+    2336
+   ],
+   "ship": [
+    0,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "boat deck stbd",
+   "px": [
+    1730,
+    642
+   ],
+   "ship": [
+    44.2,
+    92.25
+   ],
+   "check": false
+  },
+  {
+   "name": "A stbd",
+   "px": [
+    1736,
+    818
+   ],
+   "ship": [
+    44.4,
+    82.75
+   ],
+   "check": true
+  },
+  {
+   "name": "B stbd",
+   "px": [
+    1742,
+    982
+   ],
+   "ship": [
+    44.7,
+    73.75
+   ],
+   "check": true
+  },
+  {
+   "name": "C stbd",
+   "px": [
+    1748,
+    1148
+   ],
+   "ship": [
+    45,
+    64.75
+   ],
+   "check": true
+  },
+  {
+   "name": "D stbd",
+   "px": [
+    1754,
+    1342
+   ],
+   "ship": [
+    45.5,
+    54.25
+   ],
+   "check": true
+  },
+  {
+   "name": "F stbd",
+   "px": [
+    1760,
+    1664
+   ],
+   "ship": [
+    46,
+    36.75
+   ],
+   "check": true
+  },
+  {
+   "name": "G stbd",
+   "px": [
+    1762,
+    1812
+   ],
+   "ship": [
+    46,
+    28.75
+   ],
+   "check": true
+  },
+  {
+   "name": "boat deck port",
+   "px": [
+    90,
+    662
+   ],
+   "ship": [
+    -44.2,
+    92.25
+   ],
+   "check": false
+  },
+  {
+   "name": "D port",
+   "px": [
+    80,
+    1356
+   ],
+   "ship": [
+    -45.5,
+    54.25
+   ],
+   "check": true
+  }
+ ],
+ "note": "Shipbuilder June 1911 Fig 44. BOTH halves show the starboard side: left half is boiler room 1 at 24A looking aft (mirror it), right half boiler room 2 at 8A looking forward.",
+ "x": 450
+}

@@ -1,0 +1,1639 @@
+{
+ "room": "smoking-room",
+ "title": "First class smoking room",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "A",
+  "x_ft": [
+   572.8,
+   637.6
+  ],
+  "y_ft": [
+   -28.2,
+   27.7
+  ],
+  "x_m": [
+   174.59,
+   194.34
+  ],
+  "y_m": [
+   -8.6,
+   8.44
+  ],
+  "length_ft": 64.8,
+  "breadth_ft": 55.9,
+  "floor_z_ft_at_centre_line": 83.71,
+  "floor_z_m": 25.52,
+  "height_ft": 12.25,
+  "height_src": "SB"
+ },
+ "geometry": [
+  {
+   "id": "outline",
+   "what": "two bays a side round the casing. Shipbuilder gives 65 x 63 ft",
+   "conf": "B",
+   "src": [
+    "SB",
+    "GA"
+   ],
+   "port_side": [
+    [
+     637.6,
+     -28.3
+    ],
+    [
+     631.7,
+     -28.4
+    ],
+    [
+     627.5,
+     -32.8
+    ],
+    [
+     615.0,
+     -32.8
+    ],
+    [
+     610.9,
+     -28.4
+    ],
+    [
+     599.3,
+     -28.4
+    ],
+    [
+     595.4,
+     -32.9
+    ],
+    [
+     582.5,
+     -32.9
+    ],
+    [
+     578.8,
+     -28.5
+    ],
+    [
+     572.9,
+     -28.5
+    ]
+   ],
+   "starboard_side": [
+    [
+     637.6,
+     27.9
+    ],
+    [
+     630.6,
+     27.9
+    ],
+    [
+     627.1,
+     31.7
+    ],
+    [
+     614.7,
+     31.7
+    ],
+    [
+     611.4,
+     27.8
+    ],
+    [
+     598.7,
+     27.8
+    ],
+    [
+     595.2,
+     31.6
+    ],
+    [
+     582.0,
+     31.6
+    ],
+    [
+     579.0,
+     27.8
+    ],
+    [
+     572.9,
+     27.7
+    ]
+   ]
+  },
+  {
+   "id": "casing",
+   "what": "casing and gentlemen's lavatory island in the forward half",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "corners": [
+    [
+     603.0,
+     -10.9
+    ],
+    [
+     572.9,
+     10.0
+    ]
+   ]
+  },
+  {
+   "id": "fire-wall",
+   "what": "wall of the bar and fireplace",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "corners": [
+    [
+     632.8,
+     -10.7
+    ],
+    [
+     632.8,
+     10.2
+    ]
+   ]
+  },
+  {
+   "id": "screens",
+   "what": "one screen a side at mid length",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "lines": [
+    [
+     [
+      605.4,
+      -27.8
+     ],
+     [
+      605.4,
+      -20.4
+     ]
+    ],
+    [
+     [
+      605.4,
+      20.1
+     ],
+     [
+      605.4,
+      27.8
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "doors",
+   "what": "two doors forward to the aft entrance, revolving door aft on the port side to the verandah",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "forward": [
+    [
+     573.0,
+     -15.1
+    ],
+    [
+     573.0,
+     13.3
+    ]
+   ],
+   "revolving": [
+    [
+     637.6,
+     -17.9
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "posts",
+   "what": "square mahogany posts with carved capitals under the beams",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "glass-panel",
+   "what": "tall arched painted glass panel in a carved mahogany frame between columns, on a panelled base with carved brackets",
+   "conf": "B",
+   "src": [
+    "SB"
+   ],
+   "note": "Left foreground of Fig 82"
+  },
+  {
+   "id": "mantel-clock",
+   "what": "clock and ornaments on the white marble mantel",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "wall-candles",
+   "what": "candle bracket lights on the far side wall",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "table-legs",
+   "what": "small square tables with a raised edge and a shelf ring low on the legs",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "style",
+   "what": "early Georgian, about 1720. Mahogany panelling inlaid with mother of pearl",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "fireplace",
+   "what": "white marble fireplace on the AFT wall, a real coal fire",
+   "conf": "B",
+   "src": [
+    "SB",
+    "WFC"
+   ]
+  },
+  {
+   "id": "painting",
+   "what": "Norman Wilkinson, \"Plymouth Harbour\", over the fire",
+   "conf": "C",
+   "src": [
+    "LMQ"
+   ],
+   "conflict": "Olympic carried \"The Approach of the New World\" (SB). Many replicas show that one on Titanic. The letter in the Greenwich archive says Plymouth Harbour, so I chose it."
+  },
+  {
+   "id": "niches",
+   "what": "a lit painted glass panel in an arched mahogany frame each side of the fire",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "windows",
+   "what": "large painted and leaded windows with landscapes, old ships and figures, arched head lights over",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "what": "plaster with strapwork ribs, dark mahogany beams",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "lino tiles in a small geometric pattern",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "floor-colour",
+   "what": "red and blue tiles, seen on the wreck",
+   "conf": "C",
+   "src": [
+    "BRY",
+    "WFC"
+   ]
+  },
+  {
+   "id": "chairs",
+   "what": "tub armchairs in leather, studded edges",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "chair-colour",
+   "what": "burgundy leather",
+   "conf": "D",
+   "src": [
+    "BRY"
+   ],
+   "settle": "A recovered chair fragment"
+  },
+  {
+   "id": "swing-door",
+   "what": "revolving door on the port side only",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "fittings",
+   "what": "five arm gilt metal lights with hanging glass shades, at least eight in view",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "recovered",
+   "what": "two such lights were recovered from the wreck, gilt bronze",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "smoking-001",
+   "type": "settee",
+   "x_ft": 621.1,
+   "y_ft": -30.2,
+   "x_m": 189.3,
+   "y_m": -9.19,
+   "size_fore_aft_ft": 6.0,
+   "size_athwart_ft": 2.2,
+   "seats": 0,
+   "px": [
+    645,
+    241
+   ]
+  },
+  {
+   "id": "smoking-002",
+   "type": "settee",
+   "x_ft": 588.8,
+   "y_ft": -30.5,
+   "x_m": 179.46,
+   "y_m": -9.3,
+   "size_fore_aft_ft": 6.0,
+   "size_athwart_ft": 2.2,
+   "seats": 0,
+   "px": [
+    965,
+    239
+   ]
+  },
+  {
+   "id": "smoking-003",
+   "type": "settee",
+   "x_ft": 620.8,
+   "y_ft": 29.7,
+   "x_m": 189.22,
+   "y_m": 9.06,
+   "size_fore_aft_ft": 6.0,
+   "size_athwart_ft": 2.2,
+   "seats": 0,
+   "px": [
+    648,
+    825
+   ]
+  },
+  {
+   "id": "smoking-004",
+   "type": "settee",
+   "x_ft": 588.6,
+   "y_ft": 29.5,
+   "x_m": 179.41,
+   "y_m": 8.98,
+   "size_fore_aft_ft": 6.0,
+   "size_athwart_ft": 2.2,
+   "seats": 0,
+   "px": [
+    967,
+    823
+   ]
+  },
+  {
+   "id": "smoking-005",
+   "type": "settee",
+   "x_ft": 575.0,
+   "y_ft": -21.8,
+   "x_m": 175.25,
+   "y_m": -6.65,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 5.9,
+   "seats": 0,
+   "px": [
+    1102,
+    324
+   ]
+  },
+  {
+   "id": "smoking-006",
+   "type": "settee",
+   "x_ft": 604.4,
+   "y_ft": -0.2,
+   "x_m": 184.21,
+   "y_m": -0.06,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 5.9,
+   "seats": 0,
+   "px": [
+    811,
+    533
+   ]
+  },
+  {
+   "id": "smoking-007",
+   "type": "settee",
+   "x_ft": 635.7,
+   "y_ft": 19.3,
+   "x_m": 193.76,
+   "y_m": 5.87,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 5.9,
+   "seats": 0,
+   "px": [
+    500,
+    722
+   ]
+  },
+  {
+   "id": "smoking-008",
+   "type": "settee",
+   "x_ft": 575.0,
+   "y_ft": 20.7,
+   "x_m": 175.25,
+   "y_m": 6.31,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 5.9,
+   "seats": 0,
+   "px": [
+    1102,
+    738
+   ]
+  },
+  {
+   "id": "smoking-009",
+   "type": "settee set diagonally",
+   "x_ft": 584.8,
+   "y_ft": -19.2,
+   "x_m": 178.26,
+   "y_m": -5.86,
+   "size_fore_aft_ft": 4.2,
+   "size_athwart_ft": 4.6,
+   "seats": 0,
+   "px": [
+    1004,
+    349
+   ]
+  },
+  {
+   "id": "smoking-010",
+   "type": "settee set diagonally",
+   "x_ft": 615.3,
+   "y_ft": -3.7,
+   "x_m": 187.54,
+   "y_m": -1.14,
+   "size_fore_aft_ft": 4.2,
+   "size_athwart_ft": 4.6,
+   "seats": 0,
+   "px": [
+    702,
+    499
+   ]
+  },
+  {
+   "id": "smoking-011",
+   "type": "settee set diagonally",
+   "x_ft": 615.0,
+   "y_ft": 3.1,
+   "x_m": 187.46,
+   "y_m": 0.95,
+   "size_fore_aft_ft": 4.2,
+   "size_athwart_ft": 4.6,
+   "seats": 0,
+   "px": [
+    705,
+    565
+   ]
+  },
+  {
+   "id": "smoking-012",
+   "type": "settee set diagonally",
+   "x_ft": 584.5,
+   "y_ft": 18.2,
+   "x_m": 178.15,
+   "y_m": 5.56,
+   "size_fore_aft_ft": 4.2,
+   "size_athwart_ft": 4.6,
+   "seats": 0,
+   "px": [
+    1007,
+    714
+   ]
+  },
+  {
+   "id": "smoking-013",
+   "type": "curved settee beside the fire",
+   "x_ft": 628.7,
+   "y_ft": -7.3,
+   "x_m": 191.62,
+   "y_m": -2.22,
+   "size_fore_aft_ft": 7.5,
+   "size_athwart_ft": 5.2,
+   "seats": 0,
+   "px": [
+    570,
+    464
+   ]
+  },
+  {
+   "id": "smoking-014",
+   "type": "curved settee beside the fire",
+   "x_ft": 628.7,
+   "y_ft": 7.0,
+   "x_m": 191.62,
+   "y_m": 2.12,
+   "size_fore_aft_ft": 7.5,
+   "size_athwart_ft": 5.2,
+   "seats": 0,
+   "px": [
+    570,
+    603
+   ]
+  },
+  {
+   "id": "smoking-015",
+   "type": "rectangular table",
+   "x_ft": 621.1,
+   "y_ft": -27.7,
+   "x_m": 189.3,
+   "y_m": -8.43,
+   "size_fore_aft_ft": 3.2,
+   "size_athwart_ft": 1.6,
+   "seats": 0,
+   "px": [
+    645,
+    266
+   ]
+  },
+  {
+   "id": "smoking-016",
+   "type": "rectangular table",
+   "x_ft": 588.7,
+   "y_ft": -28.0,
+   "x_m": 179.43,
+   "y_m": -8.54,
+   "size_fore_aft_ft": 3.2,
+   "size_athwart_ft": 1.6,
+   "seats": 0,
+   "px": [
+    966,
+    263
+   ]
+  },
+  {
+   "id": "smoking-017",
+   "type": "rectangular table",
+   "x_ft": 620.9,
+   "y_ft": 27.2,
+   "x_m": 189.25,
+   "y_m": 8.3,
+   "size_fore_aft_ft": 3.2,
+   "size_athwart_ft": 1.6,
+   "seats": 0,
+   "px": [
+    647,
+    800
+   ]
+  },
+  {
+   "id": "smoking-018",
+   "type": "rectangular table",
+   "x_ft": 588.6,
+   "y_ft": 26.9,
+   "x_m": 179.41,
+   "y_m": 8.2,
+   "size_fore_aft_ft": 3.2,
+   "size_athwart_ft": 1.6,
+   "seats": 0,
+   "px": [
+    967,
+    798
+   ]
+  },
+  {
+   "id": "smoking-019",
+   "type": "rectangular table",
+   "x_ft": 577.3,
+   "y_ft": -22.0,
+   "x_m": 175.97,
+   "y_m": -6.7,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.0,
+   "seats": 0,
+   "px": [
+    1078,
+    322
+   ]
+  },
+  {
+   "id": "smoking-020",
+   "type": "rectangular table",
+   "x_ft": 633.2,
+   "y_ft": 19.1,
+   "x_m": 192.99,
+   "y_m": 5.82,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.0,
+   "seats": 0,
+   "px": [
+    526,
+    721
+   ]
+  },
+  {
+   "id": "smoking-021",
+   "type": "rectangular table",
+   "x_ft": 577.5,
+   "y_ft": 20.7,
+   "x_m": 176.02,
+   "y_m": 6.32,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.0,
+   "seats": 0,
+   "px": [
+    1077,
+    738
+   ]
+  },
+  {
+   "id": "smoking-022",
+   "type": "rectangular table",
+   "x_ft": 619.8,
+   "y_ft": -0.3,
+   "x_m": 188.9,
+   "y_m": -0.11,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.0,
+   "seats": 0,
+   "px": [
+    658,
+    532
+   ]
+  },
+  {
+   "id": "smoking-023",
+   "type": "small table set diagonally",
+   "x_ft": 586.8,
+   "y_ft": -20.9,
+   "x_m": 178.85,
+   "y_m": -6.37,
+   "size_fore_aft_ft": 2.1,
+   "size_athwart_ft": 2.5,
+   "seats": 1,
+   "px": [
+    985,
+    332
+   ]
+  },
+  {
+   "id": "smoking-024",
+   "type": "small table set diagonally",
+   "x_ft": 586.3,
+   "y_ft": 20.3,
+   "x_m": 178.71,
+   "y_m": 6.19,
+   "size_fore_aft_ft": 2.1,
+   "size_athwart_ft": 2.5,
+   "seats": 1,
+   "px": [
+    989,
+    734
+   ]
+  },
+  {
+   "id": "smoking-025",
+   "type": "round table",
+   "x_ft": 593.9,
+   "y_ft": -22.6,
+   "x_m": 181.03,
+   "y_m": -6.88,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 2.7,
+   "seats": 2,
+   "px": [
+    914,
+    316
+   ]
+  },
+  {
+   "id": "smoking-026",
+   "type": "round table",
+   "x_ft": 593.9,
+   "y_ft": 21.3,
+   "x_m": 181.03,
+   "y_m": 6.49,
+   "size_fore_aft_ft": 2.6,
+   "size_athwart_ft": 2.7,
+   "seats": 2,
+   "px": [
+    914,
+    743
+   ]
+  },
+  {
+   "id": "smoking-027",
+   "type": "square table set diagonally",
+   "x_ft": 622.7,
+   "y_ft": -21.9,
+   "x_m": 189.78,
+   "y_m": -6.67,
+   "size_fore_aft_ft": 2.5,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    630,
+    322
+   ]
+  },
+  {
+   "id": "smoking-028",
+   "type": "square table set diagonally",
+   "x_ft": 613.8,
+   "y_ft": -22.0,
+   "x_m": 187.09,
+   "y_m": -6.7,
+   "size_fore_aft_ft": 2.5,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    717,
+    321
+   ]
+  },
+  {
+   "id": "smoking-029",
+   "type": "square table set diagonally",
+   "x_ft": 622.7,
+   "y_ft": 20.7,
+   "x_m": 189.78,
+   "y_m": 6.3,
+   "size_fore_aft_ft": 2.5,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    630,
+    736
+   ]
+  },
+  {
+   "id": "smoking-030",
+   "type": "square table set diagonally",
+   "x_ft": 613.8,
+   "y_ft": 20.6,
+   "x_m": 187.09,
+   "y_m": 6.29,
+   "size_fore_aft_ft": 2.5,
+   "size_athwart_ft": 2.5,
+   "seats": 4,
+   "px": [
+    717,
+    736
+   ]
+  },
+  {
+   "id": "smoking-031",
+   "type": "square table",
+   "x_ft": 624.0,
+   "y_ft": -11.4,
+   "x_m": 190.18,
+   "y_m": -3.47,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 2.0,
+   "seats": 4,
+   "px": [
+    617,
+    424
+   ]
+  },
+  {
+   "id": "smoking-032",
+   "type": "square table",
+   "x_ft": 612.5,
+   "y_ft": -11.5,
+   "x_m": 186.69,
+   "y_m": -3.5,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 2.0,
+   "seats": 4,
+   "px": [
+    730,
+    423
+   ]
+  },
+  {
+   "id": "smoking-033",
+   "type": "square table",
+   "x_ft": 624.3,
+   "y_ft": 11.0,
+   "x_m": 190.29,
+   "y_m": 3.34,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 2.0,
+   "seats": 4,
+   "px": [
+    613,
+    642
+   ]
+  },
+  {
+   "id": "smoking-034",
+   "type": "square table",
+   "x_ft": 612.5,
+   "y_ft": 10.9,
+   "x_m": 186.69,
+   "y_m": 3.33,
+   "size_fore_aft_ft": 1.9,
+   "size_athwart_ft": 2.0,
+   "seats": 4,
+   "px": [
+    730,
+    642
+   ]
+  },
+  {
+   "id": "smoking-035",
+   "type": "double table between seats",
+   "x_ft": 607.3,
+   "y_ft": -24.3,
+   "x_m": 185.12,
+   "y_m": -7.41,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.4,
+   "seats": 2,
+   "px": [
+    781,
+    298
+   ]
+  },
+  {
+   "id": "smoking-036",
+   "type": "double table between seats",
+   "x_ft": 603.7,
+   "y_ft": -24.3,
+   "x_m": 184.02,
+   "y_m": -7.42,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.4,
+   "seats": 2,
+   "px": [
+    817,
+    298
+   ]
+  },
+  {
+   "id": "smoking-037",
+   "type": "double table between seats",
+   "x_ft": 607.1,
+   "y_ft": 23.6,
+   "x_m": 185.04,
+   "y_m": 7.18,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.4,
+   "seats": 2,
+   "px": [
+    784,
+    765
+   ]
+  },
+  {
+   "id": "smoking-038",
+   "type": "double table between seats",
+   "x_ft": 603.4,
+   "y_ft": 23.5,
+   "x_m": 183.92,
+   "y_m": 7.18,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 3.4,
+   "seats": 2,
+   "px": [
+    820,
+    765
+   ]
+  },
+  {
+   "id": "smoking-039",
+   "type": "armchair",
+   "x_ft": 625.7,
+   "y_ft": -30.4,
+   "x_m": 190.72,
+   "y_m": -9.27,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    599,
+    239
+   ]
+  },
+  {
+   "id": "smoking-040",
+   "type": "armchair",
+   "x_ft": 616.3,
+   "y_ft": -30.4,
+   "x_m": 187.84,
+   "y_m": -9.28,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    693,
+    239
+   ]
+  },
+  {
+   "id": "smoking-041",
+   "type": "armchair",
+   "x_ft": 629.0,
+   "y_ft": -27.7,
+   "x_m": 191.73,
+   "y_m": -8.45,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    566,
+    265
+   ]
+  },
+  {
+   "id": "smoking-042",
+   "type": "armchair",
+   "x_ft": 632.1,
+   "y_ft": -26.1,
+   "x_m": 192.66,
+   "y_m": -7.96,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    536,
+    280
+   ]
+  },
+  {
+   "id": "smoking-043",
+   "type": "armchair",
+   "x_ft": 613.1,
+   "y_ft": -28.0,
+   "x_m": 186.88,
+   "y_m": -8.55,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    724,
+    262
+   ]
+  },
+  {
+   "id": "smoking-044",
+   "type": "armchair",
+   "x_ft": 610.1,
+   "y_ft": -26.5,
+   "x_m": 185.97,
+   "y_m": -8.09,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    753,
+    277
+   ]
+  },
+  {
+   "id": "smoking-045",
+   "type": "armchair",
+   "x_ft": 604.4,
+   "y_ft": -8.7,
+   "x_m": 184.21,
+   "y_m": -2.64,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    811,
+    451
+   ]
+  },
+  {
+   "id": "smoking-046",
+   "type": "armchair",
+   "x_ft": 604.4,
+   "y_ft": -5.3,
+   "x_m": 184.21,
+   "y_m": -1.61,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    811,
+    484
+   ]
+  },
+  {
+   "id": "smoking-047",
+   "type": "armchair",
+   "x_ft": 604.4,
+   "y_ft": 4.8,
+   "x_m": 184.21,
+   "y_m": 1.45,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    811,
+    582
+   ]
+  },
+  {
+   "id": "smoking-048",
+   "type": "armchair",
+   "x_ft": 604.4,
+   "y_ft": 8.4,
+   "x_m": 184.21,
+   "y_m": 2.57,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    811,
+    617
+   ]
+  },
+  {
+   "id": "smoking-049",
+   "type": "armchair",
+   "x_ft": 593.5,
+   "y_ft": -30.7,
+   "x_m": 180.9,
+   "y_m": -9.35,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    918,
+    237
+   ]
+  },
+  {
+   "id": "smoking-050",
+   "type": "armchair",
+   "x_ft": 584.0,
+   "y_ft": -30.7,
+   "x_m": 177.99,
+   "y_m": -9.36,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    1013,
+    237
+   ]
+  },
+  {
+   "id": "smoking-051",
+   "type": "armchair",
+   "x_ft": 596.9,
+   "y_ft": -28.2,
+   "x_m": 181.94,
+   "y_m": -8.59,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    884,
+    261
+   ]
+  },
+  {
+   "id": "smoking-052",
+   "type": "armchair",
+   "x_ft": 580.8,
+   "y_ft": -28.5,
+   "x_m": 177.03,
+   "y_m": -8.68,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    1044,
+    259
+   ]
+  },
+  {
+   "id": "smoking-053",
+   "type": "armchair",
+   "x_ft": 577.5,
+   "y_ft": -26.8,
+   "x_m": 176.02,
+   "y_m": -8.17,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    1077,
+    275
+   ]
+  },
+  {
+   "id": "smoking-054",
+   "type": "armchair",
+   "x_ft": 575.0,
+   "y_ft": -26.5,
+   "x_m": 175.25,
+   "y_m": -8.09,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    1102,
+    278
+   ]
+  },
+  {
+   "id": "smoking-055",
+   "type": "armchair",
+   "x_ft": 631.7,
+   "y_ft": 15.8,
+   "x_m": 192.53,
+   "y_m": 4.81,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    540,
+    688
+   ]
+  },
+  {
+   "id": "smoking-056",
+   "type": "armchair",
+   "x_ft": 630.4,
+   "y_ft": 19.3,
+   "x_m": 192.13,
+   "y_m": 5.87,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    553,
+    722
+   ]
+  },
+  {
+   "id": "smoking-057",
+   "type": "armchair",
+   "x_ft": 631.1,
+   "y_ft": 23.0,
+   "x_m": 192.37,
+   "y_m": 7.01,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    545,
+    759
+   ]
+  },
+  {
+   "id": "smoking-058",
+   "type": "armchair",
+   "x_ft": 635.6,
+   "y_ft": 26.0,
+   "x_m": 193.73,
+   "y_m": 7.94,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    501,
+    788
+   ]
+  },
+  {
+   "id": "smoking-059",
+   "type": "armchair",
+   "x_ft": 629.0,
+   "y_ft": 27.5,
+   "x_m": 191.73,
+   "y_m": 8.39,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    566,
+    803
+   ]
+  },
+  {
+   "id": "smoking-060",
+   "type": "armchair",
+   "x_ft": 626.0,
+   "y_ft": 29.9,
+   "x_m": 190.8,
+   "y_m": 9.12,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    597,
+    826
+   ]
+  },
+  {
+   "id": "smoking-061",
+   "type": "armchair",
+   "x_ft": 615.7,
+   "y_ft": 29.9,
+   "x_m": 187.68,
+   "y_m": 9.11,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    698,
+    826
+   ]
+  },
+  {
+   "id": "smoking-062",
+   "type": "armchair",
+   "x_ft": 613.5,
+   "y_ft": 27.4,
+   "x_m": 186.98,
+   "y_m": 8.35,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    721,
+    802
+   ]
+  },
+  {
+   "id": "smoking-063",
+   "type": "armchair",
+   "x_ft": 596.5,
+   "y_ft": 27.6,
+   "x_m": 181.81,
+   "y_m": 8.42,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    889,
+    805
+   ]
+  },
+  {
+   "id": "smoking-064",
+   "type": "armchair",
+   "x_ft": 593.4,
+   "y_ft": 29.8,
+   "x_m": 180.87,
+   "y_m": 9.1,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    919,
+    826
+   ]
+  },
+  {
+   "id": "smoking-065",
+   "type": "armchair",
+   "x_ft": 583.6,
+   "y_ft": 30.0,
+   "x_m": 177.89,
+   "y_m": 9.14,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    1016,
+    828
+   ]
+  },
+  {
+   "id": "smoking-066",
+   "type": "armchair",
+   "x_ft": 580.7,
+   "y_ft": 27.0,
+   "x_m": 177.01,
+   "y_m": 8.22,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    1045,
+    799
+   ]
+  },
+  {
+   "id": "smoking-067",
+   "type": "armchair",
+   "x_ft": 578.0,
+   "y_ft": 26.1,
+   "x_m": 176.18,
+   "y_m": 7.94,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    1072,
+    790
+   ]
+  },
+  {
+   "id": "smoking-068",
+   "type": "armchair",
+   "x_ft": 575.0,
+   "y_ft": 25.5,
+   "x_m": 175.25,
+   "y_m": 7.78,
+   "size_fore_aft_ft": 1.8,
+   "size_athwart_ft": 1.8,
+   "seats": 0,
+   "px": [
+    1102,
+    785
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-273.jpg",
+   "ship": "Olympic"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-274.jpg",
+   "ship": "class plan and Olympic windows"
+  }
+ ],
+ "grids": {
+  "plan": {
+   "cal": "refs/rooms/cal/smoking-plan.json",
+   "image": "refs/rooms/grids/smoking-plan.png",
+   "error": {
+    "rms_fit_ft": 0.065,
+    "max_fit_ft": 0.065,
+    "rms_check_ft": 1.349,
+    "max_check_ft": 1.619,
+    "n_fit": 4,
+    "n_check": 4
+   },
+   "cells": {
+    "ROOM-smoking/PLAN/A2": [
+     "armchair",
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/A3": [
+     "settee",
+     "rectangular table"
+    ],
+    "ROOM-smoking/PLAN/A11": [
+     "settee",
+     "rectangular table"
+    ],
+    "ROOM-smoking/PLAN/A12": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/B1": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/B12": [
+     "armchair",
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/C1": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/C3": [
+     "settee set diagonally",
+     "small table set diagonally (1 seats)"
+    ],
+    "ROOM-smoking/PLAN/C11": [
+     "settee set diagonally",
+     "small table set diagonally (1 seats)"
+    ],
+    "ROOM-smoking/PLAN/C13": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/D1": [
+     "settee",
+     "rectangular table"
+    ],
+    "ROOM-smoking/PLAN/D12": [
+     "rectangular table"
+    ],
+    "ROOM-smoking/PLAN/D13": [
+     "settee"
+    ],
+    "ROOM-smoking/PLAN/E1": [
+     "armchair",
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/E2": [
+     "round table (2 seats)"
+    ],
+    "ROOM-smoking/PLAN/E11": [
+     "round table (2 seats)"
+    ],
+    "ROOM-smoking/PLAN/E13": [
+     "armchair",
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/G2": [
+     "double table between seats (2 seats)",
+     "double table between seats (2 seats)"
+    ],
+    "ROOM-smoking/PLAN/G5": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/G6": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/G7": [
+     "settee"
+    ],
+    "ROOM-smoking/PLAN/G8": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/G9": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/G12": [
+     "double table between seats (2 seats)",
+     "double table between seats (2 seats)"
+    ],
+    "ROOM-smoking/PLAN/H2": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/H5": [
+     "square table (4 seats)"
+    ],
+    "ROOM-smoking/PLAN/H9": [
+     "square table (4 seats)"
+    ],
+    "ROOM-smoking/PLAN/I1": [
+     "armchair",
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/I3": [
+     "square table set diagonally (4 seats)"
+    ],
+    "ROOM-smoking/PLAN/I6": [
+     "settee set diagonally"
+    ],
+    "ROOM-smoking/PLAN/I8": [
+     "settee set diagonally"
+    ],
+    "ROOM-smoking/PLAN/I11": [
+     "square table set diagonally (4 seats)"
+    ],
+    "ROOM-smoking/PLAN/I12": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/I13": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/J1": [
+     "settee",
+     "rectangular table"
+    ],
+    "ROOM-smoking/PLAN/J3": [
+     "square table set diagonally (4 seats)"
+    ],
+    "ROOM-smoking/PLAN/J7": [
+     "rectangular table"
+    ],
+    "ROOM-smoking/PLAN/J11": [
+     "square table set diagonally (4 seats)"
+    ],
+    "ROOM-smoking/PLAN/J12": [
+     "rectangular table"
+    ],
+    "ROOM-smoking/PLAN/J13": [
+     "settee"
+    ],
+    "ROOM-smoking/PLAN/K1": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/K5": [
+     "square table (4 seats)"
+    ],
+    "ROOM-smoking/PLAN/K9": [
+     "square table (4 seats)"
+    ],
+    "ROOM-smoking/PLAN/K13": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/L1": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/L2": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/L6": [
+     "curved settee beside the fire"
+    ],
+    "ROOM-smoking/PLAN/L8": [
+     "curved settee beside the fire"
+    ],
+    "ROOM-smoking/PLAN/L10": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/L11": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/L12": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/L13": [
+     "armchair"
+    ],
+    "ROOM-smoking/PLAN/M11": [
+     "settee",
+     "rectangular table"
+    ],
+    "ROOM-smoking/PLAN/M12": [
+     "armchair"
+    ]
+   }
+  },
+  "photo": {
+   "cal": "refs/rooms/cal/smoking-elev.json",
+   "image": "refs/rooms/grids/smoking-elev.png",
+   "error": {
+    "rms_fit_ft": 0.0,
+    "max_fit_ft": 0.0,
+    "rms_check_ft": 1.385,
+    "max_check_ft": 1.385,
+    "n_fit": 4,
+    "n_check": 1
+   },
+   "note": "Approximate wall grid. Camera looks aft, starboard at left. Corners from Fig 83, height 12 ft 3 in from the text. Floor line partly hidden by chairs.",
+   "cells": {
+    "ROOM-smoking/ELEV-aft/E3": [
+     "niche with painted glass, port"
+    ],
+    "ROOM-smoking/ELEV-aft/F1": [
+     "fire opening"
+    ],
+    "ROOM-smoking/ELEV-aft/F2": [
+     "white marble mantel and clock"
+    ],
+    "ROOM-smoking/ELEV-aft/F3": [
+     "painting over the fire"
+    ],
+    "ROOM-smoking/ELEV-aft/G4": [
+     "column in front of the wall"
+    ],
+    "ROOM-smoking/ELEV-aft/H3": [
+     "niche with painted glass, starboard"
+    ]
+   }
+  }
+ },
+ "titanic_differences": [
+  "Painting over the fire differs from Olympic.",
+  "No Titanic photograph found."
+ ],
+ "gaps": [
+  "Subjects of each painted window."
+ ],
+ "sources": {
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "LMQ": "Royal Museums Greenwich catalogue, LMQ/7/2/41, letter Forsyth to Lord, 14 June 1996",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

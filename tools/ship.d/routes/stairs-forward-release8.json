@@ -1,0 +1,70 @@
+[
+ {
+  "name": "B to A forward starboard",
+  "points": [
+   [
+    "B",
+    206.1,
+    33.3,
+    0
+   ],
+   [
+    "A",
+    196.0,
+    33.3,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "A to Boat forward starboard",
+  "points": [
+   [
+    "A",
+    217.8,
+    33.3,
+    0
+   ],
+   [
+    "boat",
+    207.7,
+    33.3,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "B to A forward port",
+  "points": [
+   [
+    "B",
+    206.1,
+    -33.3,
+    0
+   ],
+   [
+    "A",
+    196.0,
+    -33.3,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "A to Boat forward port",
+  "points": [
+   [
+    "A",
+    217.8,
+    -33.3,
+    0
+   ],
+   [
+    "boat",
+    207.7,
+    -33.3,
+    0
+   ]
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "image": "fig113-second-dining.png",
+ "view": "ROOM-second-dining/ELEV-aft",
+ "model": "homography",
+ "origin": [
+  -45,
+  0
+ ],
+ "extent": [
+  -31,
+  0,
+  43,
+  9.4097755283947
+ ],
+ "points": [
+  {
+   "name": "43,0",
+   "px": [
+    301.9,
+    1248.6
+   ],
+   "ship": [
+    43,
+    0
+   ]
+  },
+  {
+   "name": "-31,0",
+   "px": [
+    2318.9,
+    1145.6
+   ],
+   "ship": [
+    -31,
+    0
+   ]
+  },
+  {
+   "name": "-31,9.4097755283947",
+   "px": [
+    2307.7,
+    938.1
+   ],
+   "ship": [
+    -31,
+    9.4097755283947
+   ]
+  },
+  {
+   "name": "43,9.4097755283947",
+   "px": [
+    325.6,
+    838.5
+   ],
+   "ship": [
+    43,
+    9.4097755283947
+   ]
+  }
+ ],
+ "note": "Shipbuilder 1911 Fig 113 (Olympic, retouched). Camera solved from plan positions on PLAN-D by tools/roomcam.py, rms 7.7 px on a 2268 px view. Plane X 695.3, the face of the No 4 hatch blocks. u = Y."
+}

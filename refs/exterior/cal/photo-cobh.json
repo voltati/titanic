@@ -1,0 +1,117 @@
+{
+ "image": "../photos/titanic-at-cobh.jpg",
+ "view": "PROFILE",
+ "model": "homography",
+ "plane": "Y=0, the centre plane of the ship. Things on the hull side or the boat deck edge read offset by parallax.",
+ "extent": [
+  -5,
+  20,
+  890,
+  245
+ ],
+ "note": "Starboard side, Queenstown, 11 April 1912. Horizon view, close to a side elevation.",
+ "points": [
+  {
+   "name": "fore truck",
+   "px": [
+    3258,
+    384
+   ],
+   "ship": [
+    142,
+    239.5
+   ]
+  },
+  {
+   "name": "main truck",
+   "px": [
+    756,
+    238
+   ],
+   "ship": [
+    740.5,
+    239.5
+   ]
+  },
+  {
+   "name": "funnel 1 rim",
+   "px": [
+    2848,
+    674
+   ],
+   "ship": [
+    257.3,
+    165
+   ]
+  },
+  {
+   "name": "funnel 2 rim",
+   "px": [
+    2400,
+    656
+   ],
+   "ship": [
+    375.0,
+    165
+   ],
+   "check": true
+  },
+  {
+   "name": "funnel 3 rim",
+   "px": [
+    1912,
+    638
+   ],
+   "ship": [
+    493.5,
+    165
+   ],
+   "check": true
+  },
+  {
+   "name": "funnel 4 rim",
+   "px": [
+    1394,
+    628
+   ],
+   "ship": [
+    609.9,
+    165
+   ]
+  },
+  {
+   "name": "stem head",
+   "px": [
+    3750,
+    1004
+   ],
+   "ship": [
+    0,
+    86
+   ]
+  },
+  {
+   "name": "stem at water",
+   "px": [
+    3740,
+    1216
+   ],
+   "ship": [
+    1.5,
+    33.5
+   ]
+  },
+  {
+   "name": "stern end, poop deck",
+   "px": [
+    16,
+    1022
+   ],
+   "ship": [
+    882.75,
+    78.5
+   ],
+   "check": true
+  }
+ ]
+}

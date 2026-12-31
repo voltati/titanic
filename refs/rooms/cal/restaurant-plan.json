@@ -1,0 +1,78 @@
+{
+ "image": "../work/plan-restaurant.png",
+ "view": "ROOM-restaurant/PLAN",
+ "model": "affine",
+ "origin": [
+  602,
+  -37.5
+ ],
+ "extent": [
+  540,
+  -37.5,
+  658,
+  37.5
+ ],
+ "points": [
+  {
+   "name": "plate point 0",
+   "px": [
+    0,
+    0
+   ],
+   "ship": [
+    660.25,
+    -36.02
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 1",
+   "px": [
+    2900,
+    0
+   ],
+   "ship": [
+    537.11,
+    -34.9
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 2",
+   "px": [
+    0,
+    1640
+   ],
+   "ship": [
+    660.25,
+    34.55
+   ],
+   "check": false
+  },
+  {
+   "name": "plate point 3",
+   "px": [
+    2900,
+    1640
+   ],
+   "ship": [
+    537.11,
+    35.66
+   ],
+   "check": false
+  },
+  {
+   "name": "plate centre",
+   "px": [
+    1450,
+    820
+   ],
+   "ship": [
+    598.68,
+    -0.17
+   ],
+   "check": true
+  }
+ ],
+ "note": "Crop at 2x of the 1911 general arrangement plate (both ships). The fit restates the plate calibration in rooms_plan.py, so its residual is not an independent error. Use +-1 ft in X."
+}

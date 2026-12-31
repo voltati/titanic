@@ -1,0 +1,110 @@
+{
+ "image": "plate6-boiler-rooms-1-2.png",
+ "view": "PROFILE",
+ "model": "affine",
+ "extent": [
+  428,
+  -2,
+  520,
+  96
+ ],
+ "points": [
+  {
+   "name": "J 18A F",
+   "px": [
+    1190,
+    1696
+   ],
+   "ship": [
+    480,
+    37.05
+   ],
+   "check": false
+  },
+  {
+   "name": "K 30A F",
+   "px": [
+    315,
+    1702
+   ],
+   "ship": [
+    516,
+    37.2
+   ],
+   "check": true
+  },
+  {
+   "name": "H 2A F",
+   "px": [
+    2338,
+    1693
+   ],
+   "ship": [
+    432,
+    37
+   ],
+   "check": true
+  },
+  {
+   "name": "J 18A A",
+   "px": [
+    1190,
+    562
+   ],
+   "ship": [
+    480,
+    83.06
+   ],
+   "check": false
+  },
+  {
+   "name": "A at 30A",
+   "px": [
+    309,
+    574
+   ],
+   "ship": [
+    516,
+    83.2
+   ],
+   "check": false
+  },
+  {
+   "name": "C at 30A",
+   "px": [
+    309,
+    1017
+   ],
+   "ship": [
+    516,
+    65.2
+   ],
+   "check": true
+  },
+  {
+   "name": "H 2A E",
+   "px": [
+    2335,
+    1479
+   ],
+   "ship": [
+    432,
+    45.5
+   ],
+   "check": false
+  },
+  {
+   "name": "tank top J",
+   "px": [
+    1190,
+    2463
+   ],
+   "ship": [
+    480,
+    5.25
+   ],
+   "check": false
+  }
+ ],
+ "note": "Shipbuilder June 1911 Plate VI, left half: elevation of boiler rooms 1 and 2."
+}

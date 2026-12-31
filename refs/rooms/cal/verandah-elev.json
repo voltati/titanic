@@ -1,0 +1,78 @@
+{
+ "image": "../work/verandah-elev-src.png",
+ "view": "ROOM-verandah/ELEV-port",
+ "model": "affine",
+ "origin": [
+  637,
+  0
+ ],
+ "extent": [
+  638,
+  0,
+  668,
+  12.5
+ ],
+ "points": [
+  {
+   "name": "flat bay window aft, ceiling",
+   "px": [
+    350.0,
+    250.0
+   ],
+   "ship": [
+    655.2952556906768,
+    12.25
+   ],
+   "check": false
+  },
+  {
+   "name": "flat bay window fwd, ceiling",
+   "px": [
+    606.2,
+    250.0
+   ],
+   "ship": [
+    646.5434627377613,
+    12.25
+   ],
+   "check": false
+  },
+  {
+   "name": "flat bay window aft, floor",
+   "px": [
+    350.0,
+    606.2
+   ],
+   "ship": [
+    655.2952556906768,
+    0
+   ],
+   "check": false
+  },
+  {
+   "name": "angled window fwd",
+   "px": [
+    837.5,
+    262.5
+   ],
+   "ship": [
+    639.8045821640163,
+    12.25
+   ],
+   "check": true
+  },
+  {
+   "name": "angled window aft",
+   "px": [
+    87.5,
+    231.2
+   ],
+   "ship": [
+    661.2464748986594,
+    12.25
+   ],
+   "check": true
+  }
+ ],
+ "note": "Approximate wall grid. The caption only says \"one of the verandahs\". The port side is assumed because a dark doorway stands beyond the bay. Floor line hidden, set from the scale. Image is sb-275.jpg cropped to [70, 185, 1330, 940] and enlarged 1.25x."
+}

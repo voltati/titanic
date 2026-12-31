@@ -1,0 +1,16 @@
+{"image":"../../earlier-film/refship/plan.png","view":"PROFILE","model":"affine","extent":[-8,-4,900,215],
+"note":"1911 side plan, starboard side, stem to the right. z set from the drawn 34 ft 7 in waterline and the keel line. The drawing shows about 2 ft less sheer at the bow than the builder lines and the British report, so deck rows sit up to 2 ft above the drawn decks near the stem.",
+"points":[
+{"name":"FP at the waterline","px":[3618,820],"ship":[1,34.58]},
+{"name":"rudder post AP at the waterline","px":[241.5,844],"ship":[851,34.58]},
+{"name":"keel bottom amidships","px":[1930,969.5],"ship":[426,0]},
+{"name":"keel bottom aft","px":[630,977.5],"ship":[753,0]},
+{"name":"keel bottom fwd","px":[3000,961.5],"ship":[156.6,0]},
+{"name":"bulkhead D 78F","px":[2854.5,825],"ship":[192,34.58],"check":true},
+{"name":"bulkhead G 21F","px":[2180.5,830],"ship":[363,34.58],"check":true},
+{"name":"bulkhead J 18A","px":[1713.5,834.5],"ship":[480,34.58],"check":true},
+{"name":"C deck at side amidships","px":[1950,707.5],"ship":[421,64.75],"check":true},
+{"name":"D deck at side amidships","px":[1950,747.5],"ship":[421,54.25],"check":true},
+{"name":"E deck at side amidships","px":[1950,783.5],"ship":[421,45.25],"check":true},
+{"name":"stem head foremost","px":[3629,612],"ship":[0,86.8],"check":true},
+{"name":"stern end","px":[123,668],"ship":[882.75,77],"check":true}]}

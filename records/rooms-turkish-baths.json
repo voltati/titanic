@@ -1,0 +1,407 @@
+{
+ "room": "turkish-baths",
+ "title": "Turkish baths",
+ "date_state": "RMS Titanic, 10 to 15 April 1912",
+ "location": {
+  "deck": "F",
+  "x_ft": [
+   303.0,
+   364.7
+  ],
+  "y_ft": [
+   12.3,
+   45.5
+  ],
+  "x_m": [
+   92.35,
+   111.16
+  ],
+  "y_m": [
+   3.75,
+   13.87
+  ],
+  "length_ft": 61.7,
+  "breadth_ft": 33.2,
+  "floor_z_ft_at_centre_line": 37.61,
+  "floor_z_m": 11.46
+ },
+ "geometry": [
+  {
+   "id": "cooling",
+   "what": "cooling room on the 1911 plan, out to the shell",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "F",
+    "x_ft": [
+     319.3,
+     338.6
+    ],
+    "y_ft": [
+     12.8,
+     45.5
+    ],
+    "x_m": [
+     97.32,
+     103.21
+    ],
+    "y_m": [
+     3.9,
+     13.87
+    ],
+    "length_ft": 19.3,
+    "breadth_ft": 32.7,
+    "floor_z_ft_at_centre_line": 37.68,
+    "floor_z_m": 11.48
+   }
+  },
+  {
+   "id": "temperate",
+   "what": "temperate room",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "F",
+    "x_ft": [
+     338.6,
+     353.1
+    ],
+    "y_ft": [
+     20.8,
+     45.3
+    ],
+    "x_m": [
+     103.21,
+     107.62
+    ],
+    "y_m": [
+     6.34,
+     13.81
+    ],
+    "length_ft": 14.5,
+    "breadth_ft": 24.5,
+    "floor_z_ft_at_centre_line": 37.46,
+    "floor_z_m": 11.42
+   }
+  },
+  {
+   "id": "hot",
+   "what": "hot room",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "F",
+    "x_ft": [
+     353.1,
+     364.7
+    ],
+    "y_ft": [
+     29.7,
+     38.5
+    ],
+    "x_m": [
+     107.62,
+     111.16
+    ],
+    "y_m": [
+     9.05,
+     11.73
+    ],
+    "length_ft": 11.6,
+    "breadth_ft": 8.8,
+    "floor_z_ft_at_centre_line": 37.32,
+    "floor_z_m": 11.38
+   }
+  },
+  {
+   "id": "steam",
+   "what": "steam room",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "F",
+    "x_ft": [
+     353.1,
+     364.7
+    ],
+    "y_ft": [
+     38.9,
+     45.1
+    ],
+    "x_m": [
+     107.62,
+     111.16
+    ],
+    "y_m": [
+     11.86,
+     13.75
+    ],
+    "length_ft": 11.6,
+    "breadth_ft": 6.2,
+    "floor_z_ft_at_centre_line": 37.32,
+    "floor_z_m": 11.38
+   }
+  },
+  {
+   "id": "shampoo",
+   "what": "two shampooing rooms",
+   "conf": "B",
+   "src": [
+    "GA"
+   ],
+   "box": {
+    "deck": "F",
+    "x_ft": [
+     303.0,
+     319.3
+    ],
+    "y_ft": [
+     17.8,
+     29.9
+    ],
+    "x_m": [
+     92.35,
+     97.32
+    ],
+    "y_m": [
+     5.43,
+     9.11
+    ],
+    "length_ft": 16.3,
+    "breadth_ft": 12.1,
+    "floor_z_ft_at_centre_line": 37.95,
+    "floor_z_m": 11.57
+   }
+  },
+  {
+   "id": "titanic-inboard",
+   "what": "on Titanic the cooling room lay inboard, with false sidelights behind the pierced screens",
+   "conf": "D",
+   "src": [
+    "WFC"
+   ],
+   "settle": "Titanic F deck plan as built, or the 2005 dive film"
+  }
+ ],
+ "items": [
+  {
+   "id": "style",
+   "what": "Arabian, seventeenth century",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "walls",
+   "what": "large panels of blue and green tiles in a broad band of darker tile, teak dado and doors",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "what": "gilt beams with dull red panels between",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "screens",
+   "what": "carved Cairo screens over the sidelights, on brackets",
+   "conf": "B",
+   "src": [
+    "SB",
+    "TURKC"
+   ]
+  },
+  {
+   "id": "columns",
+   "what": "teak cased columns with carved, gilt stalactite capitals",
+   "conf": "B",
+   "src": [
+    "SB",
+    "TURKC"
+   ]
+  },
+  {
+   "id": "floor",
+   "what": "small square tiles laid in a dark pattern",
+   "conf": "C",
+   "src": [
+    "TURKC"
+   ]
+  },
+  {
+   "id": "floor-colour",
+   "what": "dark blue",
+   "conf": "C",
+   "src": [
+    "BRY"
+   ]
+  },
+  {
+   "id": "fountain",
+   "what": "marble drinking fountain against a tiled panel",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "survival",
+   "what": "found in good order by the 2005 dive, teak and tiles in place",
+   "conf": "C",
+   "src": [
+    "CAM"
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "id": "lanterns",
+   "what": "bronze Arab lanterns hung from the beams",
+   "conf": "B",
+   "src": [
+    "SB",
+    "TURKC"
+   ]
+  },
+  {
+   "id": "table-lamps",
+   "what": "no bronze table lamps on Titanic",
+   "conf": "C",
+   "src": [
+    "WFC"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "couches",
+   "what": "low couches with inlaid sides and patterned borders",
+   "conf": "C",
+   "src": [
+    "TURKC",
+    "SB"
+   ]
+  },
+  {
+   "id": "chairs",
+   "what": "folding canvas or cane lounge chairs",
+   "conf": "C",
+   "src": [
+    "TURKC"
+   ]
+  },
+  {
+   "id": "tables",
+   "what": "small inlaid Damascus tables",
+   "conf": "B",
+   "src": [
+    "SB"
+   ]
+  },
+  {
+   "id": "dressing-table",
+   "what": "dressing table with a tilting eight sided mirror",
+   "conf": "C",
+   "src": [
+    "TURKC"
+   ]
+  },
+  {
+   "id": "cubicles",
+   "what": "curtained dressing cubicles at the end wall, at least three",
+   "conf": "C",
+   "src": [
+    "TURKC"
+   ]
+  },
+  {
+   "id": "places",
+   "what": "furniture positions",
+   "conf": "D",
+   "src": [
+    "INF"
+   ],
+   "settle": "The 2005 dive film"
+  }
+ ],
+ "photos": [
+  {
+   "file": "refs/rooms/commons/Titanic's_Turkish_Baths.jpg",
+   "ship": "Titanic, by secondary sources"
+  },
+  {
+   "file": "refs/rooms/shipbuilder1911/sb-276.jpg",
+   "ship": "Olympic"
+  }
+ ],
+ "grids": {
+  "plan": {
+   "cal": "refs/rooms/cal/turkish-plan.json",
+   "image": "refs/rooms/grids/turkish-plan.png",
+   "error": {
+    "rms_fit_ft": 0.0,
+    "max_fit_ft": 0.0,
+    "rms_check_ft": 0.007,
+    "max_check_ft": 0.007,
+    "n_fit": 4,
+    "n_check": 1
+   },
+   "cells": {
+    "ROOM-turkish/PLAN": "cooling room X 324 to 344, temperate room X 343 to 358, hot and steam rooms X 358 to 366, shampooing rooms X 304 to 324. Olympic layout"
+   }
+  },
+  "photo": {
+   "cal": "refs/rooms/cal/turkish-elev.json",
+   "image": "refs/rooms/grids/turkish-elev.png",
+   "error": {
+    "rms_fit_ft": 0.0,
+    "max_fit_ft": 0.0,
+    "rms_check_ft": null,
+    "max_check_ft": null,
+    "n_fit": 3,
+    "n_check": 0
+   },
+   "note": "Approximate wall grid. u runs along the front of the dressing cubicles from the left post. The rail height of 6.5 ft is assumed. Which wall this is has not been settled. Relative sizes only.",
+   "cells": {
+    "ROOM-turkish/ELEV-fore/A2": [
+     "open cubicle, curtain drawn back",
+     "cubicle side panel",
+     "curtain",
+     "cubicle post"
+    ],
+    "ROOM-turkish/ELEV-fore/A4": [
+     "top rail"
+    ]
+   }
+  }
+ },
+ "titanic_differences": [
+  "Cooling room inboard, by one secondary source."
+ ],
+ "gaps": [
+  "Which wall the photograph shows."
+ ],
+ "sources": {
+  "BRY": "N. Bryant colour research, at trmaarchive.com and titanicpages.com, secondary",
+  "CAM": "Accounts of the 2001 and 2005 Cameron dives, read at second hand",
+  "GA": "1911 general arrangement plates, one drawing for both ships (refs/below/plates/p317, p319, p321), measured with tools/rooms_plan.py, +-1 ft",
+  "INF": "Inference by the rooms worker",
+  "SB": "The Shipbuilder, special number, June 1911, text on Olympic and Titanic (refs/below/shipbuilder/the_shipbuilder_special_numbers.pdf; page scans refs/rooms/shipbuilder1911/)",
+  "TURKC": "Photograph captioned Titanic, Turkish bath cooling room (Wikimedia Commons). Wikipedia calls it the only known authentic picture of the Titanic cooling room. I could not check that against a negative list",
+  "WFC": "Wikipedia, First-class facilities of the Titanic (en.wikipedia.org), secondary"
+ }
+}

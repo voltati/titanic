@@ -1,0 +1,114 @@
+{
+ "image": "../work/verandah-plan-src.png",
+ "view": "ROOM-verandah/PLAN",
+ "model": "affine",
+ "origin": [
+  637,
+  -37.5
+ ],
+ "extent": [
+  636,
+  -37.5,
+  669,
+  37.5
+ ],
+ "points": [
+  {
+   "name": "smoking room fwd wall, port line",
+   "px": [
+    2286.5,
+    236.6
+   ],
+   "ship": [
+    572.85,
+    -28.57
+   ],
+   "check": false
+  },
+  {
+   "name": "smoking room aft wall, port line",
+   "px": [
+    747.1,
+    236.6
+   ],
+   "ship": [
+    637.62,
+    -28.27
+   ],
+   "check": false
+  },
+  {
+   "name": "smoking room fwd wall, stbd line",
+   "px": [
+    2286.5,
+    1551.1
+   ],
+   "ship": [
+    572.85,
+    27.8
+   ],
+   "check": false
+  },
+  {
+   "name": "smoking room aft wall, stbd line",
+   "px": [
+    747.1,
+    1551.1
+   ],
+   "ship": [
+    637.62,
+    27.84
+   ],
+   "check": false
+  },
+  {
+   "name": "verandah aft wall, port corner",
+   "px": [
+    50.4,
+    147.1
+   ],
+   "ship": [
+    667.94,
+    -32.37
+   ],
+   "check": true
+  },
+  {
+   "name": "verandah aft wall, stbd corner",
+   "px": [
+    50.4,
+    1634.4
+   ],
+   "ship": [
+    667.94,
+    32.17
+   ],
+   "check": true
+  },
+  {
+   "name": "port verandah bay face",
+   "px": [
+    424.8,
+    53.5
+   ],
+   "ship": [
+    652.52,
+    -35.53
+   ],
+   "check": true
+  },
+  {
+   "name": "stbd verandah bay face",
+   "px": [
+    424.8,
+    1738.3
+   ],
+   "ship": [
+    652.52,
+    35.04
+   ],
+   "check": true
+  }
+ ],
+ "note": "Olympic class plan, The Shipbuilder special number 1911. Ship coordinates come from the 1911 general arrangement plate (see records/rooms-spec.md, calibration). Image is sb-274.jpg cropped to [170, 160, 510, 900] and enlarged 2.4x."
+}

@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# overlay PAIR.png OUT_PREFIX
+# PAIR.png is what viewer/shot.mjs --pair writes: photograph above, render below, same size.
+# Writes three pictures with a grid (a line every 100 px, numbered):
+#   PREFIX-edges.png   photograph in grey, outlines of the render in red
+#   PREFIX-colour.png  dark parts of the render are red, dark parts of the photograph are cyan, both together grey or black
+#   PREFIX-half.png    50 percent photograph, 50 percent render
+set -euo pipefail
+[ $# = 2 ] || { sed -n 2,8p "$0"; exit 2; }
+pair=$1 out=$2
+read -r w h < <(magick identify -format '%w %h\n' "$pair")
+hh=$((h/2)); t=$(mktemp -d); trap 'rm -rf "$t"' EXIT
+magick "$pair" -crop "${w}x${hh}+0+0" +repage -colorspace Gray -contrast-stretch 1%x1% "$t/p.png"
+magick "$pair" -crop "${w}x${hh}+0+$((h-hh))" +repage -colorspace Gray -contrast-stretch 1%x1% "$t/r.png"
+magick "$t/r.png" -blur 0x0.7 -canny 0x1+6%+16% "$t/e.png"
+grid=()
+for ((x=100;x<w;x+=100)); do grid+=(-draw "line $x,0 $x,$hh" -draw "text $((x+2)),10 '$x'"); done
+for ((y=100;y<hh;y+=100)); do grid+=(-draw "line 0,$y $w,$y" -draw "text 2,$((y-2)) '$y'"); done
+g() { magick "$1" -colorspace sRGB -type TrueColor -stroke none -fill '#ffd00090' -pointsize 11 "${grid[@]}" "$2"; }
+magick "$t/p.png" -colorspace sRGB -type TrueColor \( -size "${w}x${hh}" xc:red "$t/e.png" -alpha off -compose CopyOpacity -composite \) -compose over -composite "$t/1.png"
+magick "$t/p.png" "$t/r.png" "$t/r.png" -combine -set colorspace sRGB "$t/2.png"
+magick "$t/p.png" "$t/r.png" -evaluate-sequence mean "$t/3.png"
+g "$t/1.png" "$out-edges.png"; g "$t/2.png" "$out-colour.png"; g "$t/3.png" "$out-half.png"
+echo "$out-edges.png $out-colour.png $out-half.png  ${w}x${hh}"
